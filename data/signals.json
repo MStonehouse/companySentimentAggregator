@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T02:32:05.656043+00:00",
+    "generated_at": "2026-12-06T21:23:46.375544+00:00",
     "companies_scanned": 78,
     "sources_enabled": {
       "sec_edgar": true,
@@ -20,12 +20,12 @@
       "AMZN",
       "NTHI",
       "IGC",
-      "CRL",
       "EVRLW",
+      "CRL",
+      "ATO",
       "ADT",
       "WAFDP",
       "BLRKU",
-      "ATO",
       "TCXB",
       "FFAI",
       "CNTY",
@@ -58,9 +58,9 @@
       "IGC",
       "EVRLW",
       "NTHI",
+      "ATO",
       "CRL",
       "FFAI",
-      "ATO",
       "WKSP",
       "KUST",
       "GROVW",
@@ -95,13 +95,13 @@
     "accelerating": [
       {
         "ticker": "AMZN",
-        "delta": 36.4
+        "delta": 34.7
       }
     ],
     "cooling": [
       {
         "ticker": "ATO",
-        "delta": -24.8
+        "delta": -24.5
       },
       {
         "ticker": "GROVW",
@@ -134,6 +134,11 @@
     ],
     "major_catalysts": [
       {
+        "ticker": "AMZN",
+        "category": "Major contract",
+        "headline": "AMAZON COM INC (0001018724) (Filer)"
+      },
+      {
         "ticker": "NTHI",
         "category": "Regulatory / FDA",
         "headline": "NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)"
@@ -142,11 +147,6 @@
         "ticker": "IGC",
         "category": "Regulatory / FDA",
         "headline": "IGC Pharma, Inc. (0001326205) (Filer)"
-      },
-      {
-        "ticker": "AMZN",
-        "category": "Major contract",
-        "headline": "AMAZON COM INC (0001018724) (Filer)"
       },
       {
         "ticker": "EVRLW",
@@ -189,8 +189,8 @@
     {
       "sector": "Retail",
       "company_count": 1,
-      "discovery_intensity": 69.3,
-      "signal_intensity": 73.9,
+      "discovery_intensity": 67.6,
+      "signal_intensity": 82.4,
       "tickers": [
         "AMZN"
       ]
@@ -307,41 +307,41 @@
     {
       "theme": "AI infrastructure",
       "company_count": 7,
-      "intensity": 50.8,
+      "intensity": 50.6,
       "tickers": [
         "AMZN",
         "BLRKU",
         "IGC",
         "EVRLW",
-        "FFAI",
         "ATO",
+        "FFAI",
         "DVLT"
       ]
     },
     {
-      "theme": "Biotech & therapeutics",
-      "company_count": 3,
-      "intensity": 55.0,
+      "theme": "Cloud & software",
+      "company_count": 4,
+      "intensity": 53.1,
       "tickers": [
         "AMZN",
-        "IGC",
-        "CRL"
-      ]
-    },
-    {
-      "theme": "Cloud & software",
-      "company_count": 3,
-      "intensity": 48.3,
-      "tickers": [
         "BLRKU",
         "EVRLW",
         "SKYX"
       ]
     },
     {
+      "theme": "Biotech & therapeutics",
+      "company_count": 2,
+      "intensity": 47.8,
+      "tickers": [
+        "IGC",
+        "CRL"
+      ]
+    },
+    {
       "theme": "Semiconductors",
       "company_count": 1,
-      "intensity": 69.3,
+      "intensity": 67.6,
       "tickers": [
         "AMZN"
       ]
@@ -349,7 +349,7 @@
     {
       "theme": "Cybersecurity",
       "company_count": 1,
-      "intensity": 69.3,
+      "intensity": 67.6,
       "tickers": [
         "AMZN"
       ]
@@ -381,7 +381,7 @@
     {
       "theme": "Power & grid",
       "company_count": 1,
-      "intensity": 46.1,
+      "intensity": 46.4,
       "tickers": [
         "ATO"
       ]
@@ -392,49 +392,49 @@
     {
       "ticker": "AMZN",
       "company_name": "AMAZON COM INC",
-      "signal_score": 73.9,
+      "signal_score": 82.4,
       "market_attention_score": 44.8,
-      "discovery_score": 69.3,
-      "confidence_score": 79.8,
+      "discovery_score": 67.6,
+      "confidence_score": 93.8,
       "primary_catalyst": "AMAZON COM INC (0001018724) (Filer)",
       "catalyst_category": "Major contract",
-      "why_it_matters": "31 unique credible information items from 2 independent sources. Coverage is 3.2× the stored baseline.",
+      "why_it_matters": "31 unique credible information items from 4 independent sources. Coverage is 2.8× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Emerging",
-      "article_count_24h": 16,
-      "latest_event_at": "2026-12-05T23:35:53+00:00",
+      "article_count_24h": 14,
+      "latest_event_at": "2026-12-06T18:50:02+00:00",
       "new_to_radar": false,
       "days_on_radar": 111,
       "change": {
-        "signal_delta": 27.1,
-        "discovery_delta": 36.4
+        "signal_delta": 35.6,
+        "discovery_delta": 34.7
       },
       "evidence": {
         "primary_source_count": 1,
-        "independent_sources": 2,
+        "independent_sources": 4,
         "unique_story_clusters": 31
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 13.4,
+        "coverage_acceleration": 11.9,
         "catalyst_strength": 18,
-        "corroboration": 5.0,
+        "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 3.2,
-        "weighted_coverage_24h": 1.6,
-        "weighted_source_breadth": 1.1
+        "coverage_ratio_vs_baseline": 2.8,
+        "weighted_coverage_24h": 1.4,
+        "weighted_source_breadth": 1.3
       },
       "discovery_metrics": {
-        "attention_lift": 20.1,
+        "attention_lift": 17.8,
         "novelty": 19.8,
-        "source_breadth": 3.3,
+        "source_breadth": 3.9,
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 3.2,
-        "weighted_coverage_24h": 1.6,
-        "weighted_source_breadth": 1.1
+        "coverage_ratio_vs_baseline": 2.8,
+        "weighted_coverage_24h": 1.4,
+        "weighted_source_breadth": 1.3
       },
       "baseline": {
         "avg_items_24h": 0.07,
@@ -483,7 +483,7 @@
         "AI infrastructure",
         "Semiconductors",
         "Cybersecurity",
-        "Biotech & therapeutics"
+        "Cloud & software"
       ],
       "stories": [
         {
@@ -503,12 +503,6 @@
       ],
       "history": [
         {
-          "date": "2026-10-06",
-          "discovery_score": 32.9,
-          "market_attention_score": 78.8,
-          "signal_score": 46.8
-        },
-        {
           "date": "2026-10-07",
           "discovery_score": 32.9,
           "market_attention_score": 62.0,
@@ -516,8 +510,153 @@
         },
         {
           "date": "2026-12-06",
-          "signal_score": 73.9,
-          "discovery_score": 69.3
+          "discovery_score": 69.3,
+          "market_attention_score": 44.8,
+          "signal_score": 73.9
+        },
+        {
+          "date": "2026-12-06",
+          "signal_score": 82.4,
+          "discovery_score": 67.6
+        }
+      ]
+    },
+    {
+      "ticker": "ATO",
+      "company_name": "ATMOS ENERGY CORP",
+      "signal_score": 66.5,
+      "market_attention_score": 25.9,
+      "discovery_score": 46.4,
+      "confidence_score": 93.8,
+      "primary_catalyst": "ATMOS ENERGY CORP (0000731802) (Filer)",
+      "catalyst_category": "Earnings / guidance",
+      "why_it_matters": "5 unique credible information items from 4 independent sources. Coverage is 0.0× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-05T19:35:37+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 111,
+      "change": {
+        "signal_delta": -6.0,
+        "discovery_delta": -24.5
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 4,
+        "unique_story_clusters": 5
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 14,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.3
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 19.5,
+        "source_breadth": 3.9,
+        "catalyst_strength": 10.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.3
+      },
+      "baseline": {
+        "avg_items_24h": 0.2,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Atmos Energy Corporation",
+        "industry": "Utilities",
+        "country": "US",
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "ipo_date": "1983-12-28",
+        "weburl": "https://www.atmosenergy.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/ATO.png",
+        "market_cap": 29385175241.023033,
+        "pe_ttm": 20.7208,
+        "ps_ttm": 5.9352,
+        "pb_annual": 1.7132,
+        "revenue_growth_ttm_yoy": 5.9,
+        "eps_growth_ttm_yoy": 13.74,
+        "gross_margin_ttm": 48.14283,
+        "net_margin_ttm": 28.64,
+        "current_ratio": 0.4866,
+        "debt_equity": 0.683,
+        "beta": 0.54257715
+      },
+      "profile": {
+        "name": "Atmos Energy Corporation",
+        "description": "Atmos Energy Corporation, headquartered in Dallas, Texas, is one of the United States' largest natural-gas-only distributors.",
+        "industry": "UTILITIES - REGULATED GAS",
+        "sector": "UTILITIES",
+        "country": "USA",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "products_markets": [
+          "Energy"
+        ],
+        "source": "Alpha Vantage Company Overview"
+      },
+      "themes": [
+        "AI infrastructure",
+        "Power & grid"
+      ],
+      "stories": [
+        {
+          "ticker": "ATO",
+          "company_name": "ATMOS ENERGY CORP",
+          "source": "SEC EDGAR",
+          "title": "ATMOS ENERGY CORP (0000731802) (Filer)",
+          "summary": "Filed: 2026-12-04 AccNo: 0001193125-26-488536 Size: 199 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm",
+          "published_at": "2026-12-04T17:15:36-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "57907bd8de75",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-10-09",
+          "discovery_score": 53.3,
+          "market_attention_score": 30.4,
+          "signal_score": 67.2
+        },
+        {
+          "date": "2026-12-05",
+          "discovery_score": 70.9,
+          "market_attention_score": 30.8,
+          "signal_score": 72.5
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 46.1,
+          "market_attention_score": 25.6,
+          "signal_score": 61.5
+        },
+        {
+          "date": "2026-12-06",
+          "signal_score": 66.5,
+          "discovery_score": 46.4
         }
       ]
     },
@@ -525,15 +664,15 @@
       "ticker": "NTHI",
       "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "signal_score": 65.5,
-      "market_attention_score": 28.4,
+      "market_attention_score": 27.6,
       "discovery_score": 48.6,
       "confidence_score": 87.8,
       "primary_catalyst": "NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)",
       "catalyst_category": "Regulatory / FDA",
-      "why_it_matters": "5 unique credible information items from 3 independent sources. Coverage is 0.4× the stored baseline.",
+      "why_it_matters": "5 unique credible information items from 3 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 2,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-05T16:16:00+00:00",
       "new_to_radar": false,
       "days_on_radar": 111,
@@ -553,8 +692,8 @@
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.4,
-        "weighted_coverage_24h": 0.2,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
@@ -564,8 +703,8 @@
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.4,
-        "weighted_coverage_24h": 0.2,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -659,6 +798,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 48.6,
+          "market_attention_score": 28.4,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 65.5,
           "discovery_score": 48.6
         }
@@ -668,15 +813,15 @@
       "ticker": "IGC",
       "company_name": "IGC Pharma, Inc.",
       "signal_score": 65.5,
-      "market_attention_score": 27.2,
+      "market_attention_score": 26.8,
       "discovery_score": 49.4,
       "confidence_score": 83.8,
       "primary_catalyst": "IGC Pharma, Inc. (0001326205) (Filer)",
       "catalyst_category": "Regulatory / FDA",
-      "why_it_matters": "4 unique credible information items from 3 independent sources. Coverage is 0.2× the stored baseline.",
+      "why_it_matters": "4 unique credible information items from 3 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-05T08:03:00+00:00",
       "new_to_radar": false,
       "days_on_radar": 70,
@@ -696,8 +841,8 @@
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
@@ -707,8 +852,8 @@
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -779,6 +924,12 @@
       "history": [
         {
           "date": "2026-12-06",
+          "discovery_score": 49.4,
+          "market_attention_score": 27.2,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 65.5,
           "discovery_score": 49.4
         }
@@ -788,15 +939,15 @@
       "ticker": "ADT",
       "company_name": "ADT Inc.",
       "signal_score": 62.5,
-      "market_attention_score": 26.3,
+      "market_attention_score": 25.9,
       "discovery_score": 50.6,
       "confidence_score": 67.8,
       "primary_catalyst": "ADT Inc. (0001703056) (Filer)",
       "catalyst_category": "M&A",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 0.2× the stored baseline.",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-05T02:48:37+00:00",
       "new_to_radar": false,
       "days_on_radar": 104,
@@ -816,8 +967,8 @@
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
@@ -827,8 +978,8 @@
         "catalyst_strength": 15.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -893,12 +1044,6 @@
       ],
       "history": [
         {
-          "date": "2026-10-06",
-          "discovery_score": 67.8,
-          "market_attention_score": 28.6,
-          "signal_score": 56.4
-        },
-        {
           "date": "2026-10-29",
           "discovery_score": 67.1,
           "market_attention_score": 33.7,
@@ -909,6 +1054,12 @@
           "discovery_score": 69.2,
           "market_attention_score": 38.7,
           "signal_score": 84.4
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 50.6,
+          "market_attention_score": 26.3,
+          "signal_score": 62.5
         },
         {
           "date": "2026-12-06",
@@ -1027,6 +1178,12 @@
         }
       ],
       "history": [
+        {
+          "date": "2026-12-06",
+          "discovery_score": 50.6,
+          "market_attention_score": 25.9,
+          "signal_score": 62.5
+        },
         {
           "date": "2026-12-06",
           "signal_score": 62.5,
@@ -1154,6 +1311,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 50.6,
+          "market_attention_score": 25.9,
+          "signal_score": 62.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 62.5,
           "discovery_score": 50.6
         }
@@ -1163,15 +1326,15 @@
       "ticker": "CRL",
       "company_name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
       "signal_score": 61.5,
-      "market_attention_score": 26.7,
+      "market_attention_score": 26.3,
       "discovery_score": 46.3,
       "confidence_score": 87.8,
       "primary_catalyst": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer)",
       "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "6 unique credible information items from 3 independent sources. Coverage is 0.2× the stored baseline.",
+      "why_it_matters": "6 unique credible information items from 3 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-05T03:28:33+00:00",
       "new_to_radar": false,
       "days_on_radar": 111,
@@ -1191,8 +1354,8 @@
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
@@ -1202,8 +1365,8 @@
         "catalyst_strength": 10.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -1282,141 +1445,14 @@
         },
         {
           "date": "2026-12-06",
-          "signal_score": 61.5,
-          "discovery_score": 46.3
-        }
-      ]
-    },
-    {
-      "ticker": "ATO",
-      "company_name": "ATMOS ENERGY CORP",
-      "signal_score": 61.5,
-      "market_attention_score": 25.6,
-      "discovery_score": 46.1,
-      "confidence_score": 83.8,
-      "primary_catalyst": "ATMOS ENERGY CORP (0000731802) (Filer)",
-      "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "4 unique credible information items from 3 independent sources. Coverage is 0.4× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 2,
-      "latest_event_at": "2026-12-05T19:35:37+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 111,
-      "change": {
-        "signal_delta": -11.0,
-        "discovery_delta": -24.8
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 4
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 0.0,
-        "catalyst_strength": 14,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.4,
-        "weighted_coverage_24h": 0.2,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 0.0,
-        "novelty": 19.5,
-        "source_breadth": 3.6,
-        "catalyst_strength": 10.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.4,
-        "weighted_coverage_24h": 0.2,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.2,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Atmos Energy Corporation",
-        "industry": "Utilities",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "1983-12-28",
-        "weburl": "https://www.atmosenergy.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/ATO.png",
-        "market_cap": 29385175241.023033,
-        "pe_ttm": 20.7208,
-        "ps_ttm": 5.9352,
-        "pb_annual": 1.7132,
-        "revenue_growth_ttm_yoy": 5.9,
-        "eps_growth_ttm_yoy": 13.74,
-        "gross_margin_ttm": 48.14283,
-        "net_margin_ttm": 28.64,
-        "current_ratio": 0.4866,
-        "debt_equity": 0.683,
-        "beta": 0.54257715
-      },
-      "profile": {
-        "name": "Atmos Energy Corporation",
-        "description": "Atmos Energy Corporation, headquartered in Dallas, Texas, is one of the United States' largest natural-gas-only distributors.",
-        "industry": "UTILITIES - REGULATED GAS",
-        "sector": "UTILITIES",
-        "country": "USA",
-        "exchange": "NYSE",
-        "currency": "USD",
-        "products_markets": [
-          "Energy"
-        ],
-        "source": "Alpha Vantage Company Overview"
-      },
-      "themes": [
-        "AI infrastructure",
-        "Power & grid"
-      ],
-      "stories": [
-        {
-          "ticker": "ATO",
-          "company_name": "ATMOS ENERGY CORP",
-          "source": "SEC EDGAR",
-          "title": "ATMOS ENERGY CORP (0000731802) (Filer)",
-          "summary": "Filed: 2026-12-04 AccNo: 0001193125-26-488536 Size: 199 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm",
-          "published_at": "2026-12-04T17:15:36-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "57907bd8de75",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-10-09",
-          "discovery_score": 53.3,
-          "market_attention_score": 30.4,
-          "signal_score": 67.2
-        },
-        {
-          "date": "2026-12-05",
-          "discovery_score": 70.9,
-          "market_attention_score": 30.8,
-          "signal_score": 72.5
+          "discovery_score": 46.3,
+          "market_attention_score": 26.7,
+          "signal_score": 61.5
         },
         {
           "date": "2026-12-06",
           "signal_score": 61.5,
-          "discovery_score": 46.1
+          "discovery_score": 46.3
         }
       ]
     },
@@ -1558,6 +1594,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 46.3,
+          "market_attention_score": 24.8,
+          "signal_score": 61.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 61.5,
           "discovery_score": 46.3
         }
@@ -1680,6 +1722,12 @@
           "discovery_score": 57.3,
           "market_attention_score": 30.4,
           "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 49.1,
+          "market_attention_score": 26.4,
+          "signal_score": 60.5
         },
         {
           "date": "2026-12-06",
@@ -1815,6 +1863,12 @@
           "discovery_score": 53.9,
           "market_attention_score": 28.3,
           "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.7,
+          "market_attention_score": 24.3,
+          "signal_score": 60.5
         },
         {
           "date": "2026-12-06",
@@ -1954,6 +2008,12 @@
           "discovery_score": 58.5,
           "market_attention_score": 28.8,
           "signal_score": 65.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
         },
         {
           "date": "2026-12-06",
@@ -2114,6 +2174,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 50.2,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 60.0,
           "discovery_score": 50.2
         }
@@ -2123,15 +2189,15 @@
       "ticker": "EGP",
       "company_name": "EASTGROUP PROPERTIES INC",
       "signal_score": 58.5,
-      "market_attention_score": 22.9,
+      "market_attention_score": 22.6,
       "discovery_score": 44.0,
       "confidence_score": 79.8,
       "primary_catalyst": "EASTGROUP PROPERTIES INC (0000049600) (Filer)",
       "catalyst_category": "Financing",
-      "why_it_matters": "3 unique credible information items from 3 independent sources. Coverage is 0.2× the stored baseline.",
+      "why_it_matters": "3 unique credible information items from 3 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-05T03:38:29+00:00",
       "new_to_radar": false,
       "days_on_radar": 108,
@@ -2151,8 +2217,8 @@
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
@@ -2162,8 +2228,8 @@
         "catalyst_strength": 8.2,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -2233,6 +2299,12 @@
           "discovery_score": 60.6,
           "market_attention_score": 28.9,
           "signal_score": 69.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 44.0,
+          "market_attention_score": 22.9,
+          "signal_score": 58.5
         },
         {
           "date": "2026-12-06",
@@ -2349,6 +2421,12 @@
         }
       ],
       "history": [
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.4,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
+        },
         {
           "date": "2026-12-06",
           "signal_score": 55.5,
@@ -2469,6 +2547,12 @@
           "discovery_score": 66.8,
           "market_attention_score": 31.1,
           "signal_score": 68.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.2,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
         },
         {
           "date": "2026-12-06",
@@ -2602,6 +2686,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 45.2,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 55.5,
           "discovery_score": 45.2
         }
@@ -2726,6 +2816,12 @@
           "discovery_score": 57.4,
           "market_attention_score": 26.4,
           "signal_score": 63.5
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.2,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
         },
         {
           "date": "2026-12-06",
@@ -2874,6 +2970,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 40.3,
+          "market_attention_score": 22.3,
+          "signal_score": 53.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.5,
           "discovery_score": 40.3
         }
@@ -3015,6 +3117,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 40.3,
+          "market_attention_score": 20.1,
+          "signal_score": 53.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.5,
           "discovery_score": 40.3
         }
@@ -3142,6 +3250,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 43.9,
+          "market_attention_score": 22.1,
+          "signal_score": 53.5
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.5,
           "discovery_score": 43.9
         }
@@ -3265,6 +3379,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.0,
           "discovery_score": 45.1
         }
@@ -3385,6 +3505,12 @@
           "discovery_score": 53.2,
           "market_attention_score": 25.2,
           "signal_score": 58.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
         },
         {
           "date": "2026-12-06",
@@ -3515,6 +3641,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.0,
           "discovery_score": 45.1
         }
@@ -3608,6 +3740,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.0,
           "discovery_score": 45.1
         }
@@ -3698,6 +3836,12 @@
           "discovery_score": 53.5,
           "market_attention_score": 26.4,
           "signal_score": 60.5
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
         },
         {
           "date": "2026-12-06",
@@ -3851,6 +3995,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.0,
           "discovery_score": 45.1
         }
@@ -3941,6 +4091,12 @@
           "discovery_score": 53.2,
           "market_attention_score": 25.2,
           "signal_score": 58.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
         },
         {
           "date": "2026-12-06",
@@ -4103,6 +4259,12 @@
         },
         {
           "date": "2026-12-06",
+          "discovery_score": 44.8,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-06",
           "signal_score": 53.0,
           "discovery_score": 44.8
         }
@@ -4233,6 +4395,12 @@
           "discovery_score": 57.1,
           "market_attention_score": 25.2,
           "signal_score": 61.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 44.9,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
         },
         {
           "date": "2026-12-06",
