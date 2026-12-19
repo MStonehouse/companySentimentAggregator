@@ -4853,7 +4853,7 @@
       "CGABL": 1,
       "CLF": 1,
       "CPRT": 2,
-      "CSPI": 2,
+      "CSPI": 6,
       "CTTH": 2,
       "CVI": 1,
       "DARE": 1,
@@ -4862,7 +4862,7 @@
       "DTST": 2,
       "DXLG": 1,
       "ETD": 1,
-      "FFR": 1,
+      "FFR": 2,
       "FGCPP": 1,
       "FULC": 1,
       "GNPX": 1,
@@ -4870,17 +4870,17 @@
       "GPUS-PD": 1,
       "HCKT": 1,
       "HCTI": 1,
-      "HESM": 2,
+      "HESM": 5,
       "HSCSW": 1,
       "INGM": 1,
       "JOB": 1,
       "JUNS": 7,
-      "KOD": 2,
+      "KOD": 4,
       "KULR": 1,
       "KUST": 1,
       "LBRX": 1,
       "LGCY": 4,
-      "LIS": 1,
+      "LIS": 2,
       "LNT": 1,
       "LOAR": 1,
       "MBOT": 1,
@@ -4891,11 +4891,11 @@
       "OMDA": 1,
       "OXSQG": 1,
       "PLBY": 1,
-      "PRLD": 3,
+      "PRLD": 2,
       "PZZA": 1,
       "RTB": 1,
       "SAJ": 1,
-      "SCHL": 1,
+      "SCHL": 2,
       "SESCW": 1,
       "SOARW": 1,
       "SPRO": 1,
@@ -14854,36 +14854,36 @@
     "2026-12-19": {
       "emerging_signals": [
         "JUNS",
-        "LGCY",
-        "PRLD",
-        "DTST",
         "HESM",
         "CSPI",
+        "LGCY",
+        "DTST",
         "CTTH",
-        "NTHI",
         "KOD",
+        "NTHI",
+        "SCHL",
+        "PRLD",
         "BYNOW",
         "FULC",
+        "LIS",
+        "FFR",
         "CPRT",
         "SOARW",
         "WINVR",
         "YHNUF",
         "VBIO",
-        "BHLL",
-        "INGM",
-        "SCHL",
-        "TE"
+        "BHLL"
       ],
       "market_leaders": [
         "SCHL",
-        "JUNS",
         "KOD",
+        "JUNS",
+        "HESM",
+        "CSPI",
         "VBIO",
         "TE",
-        "HESM",
         "LGCY",
         "PRLD",
-        "CSPI",
         "BHLL",
         "NTHI",
         "DTST",
@@ -14893,8 +14893,8 @@
         "WINVR",
         "YHNUF",
         "BYNOW",
-        "CPRT",
-        "INGM"
+        "LIS",
+        "CPRT"
       ]
     }
   },
@@ -24581,9 +24581,9 @@
         "signal_score": 65.0
       },
       "CSPI": {
-        "discovery_score": 65.9,
-        "market_attention_score": 31.6,
-        "signal_score": 76.0
+        "discovery_score": 84.9,
+        "market_attention_score": 36.2,
+        "signal_score": 78.0
       },
       "CTTH": {
         "discovery_score": 65.3,
@@ -24601,9 +24601,9 @@
         "signal_score": 68.0
       },
       "FFR": {
-        "discovery_score": 53.2,
-        "market_attention_score": 25.2,
-        "signal_score": 58.0
+        "discovery_score": 61.5,
+        "market_attention_score": 26.8,
+        "signal_score": 61.0
       },
       "FGCPP": {
         "discovery_score": 53.5,
@@ -24616,9 +24616,9 @@
         "signal_score": 68.0
       },
       "HESM": {
-        "discovery_score": 65.9,
-        "market_attention_score": 32.4,
-        "signal_score": 76.0
+        "discovery_score": 85.2,
+        "market_attention_score": 36.2,
+        "signal_score": 77.5
       },
       "INGM": {
         "discovery_score": 56.6,
@@ -24631,9 +24631,9 @@
         "signal_score": 75.5
       },
       "KOD": {
-        "discovery_score": 62.3,
-        "market_attention_score": 35.2,
-        "signal_score": 73.6
+        "discovery_score": 65.2,
+        "market_attention_score": 37.5,
+        "signal_score": 75.5
       },
       "KULR": {
         "discovery_score": 52.8,
@@ -24651,9 +24651,9 @@
         "signal_score": 72.0
       },
       "LIS": {
-        "discovery_score": 53.5,
-        "market_attention_score": 27.1,
-        "signal_score": 60.5
+        "discovery_score": 61.9,
+        "market_attention_score": 28.7,
+        "signal_score": 66.0
       },
       "NTHI": {
         "discovery_score": 64.1,
@@ -24666,9 +24666,9 @@
         "signal_score": 56.5
       },
       "PRLD": {
-        "discovery_score": 70.6,
-        "market_attention_score": 31.9,
-        "signal_score": 67.5
+        "discovery_score": 62.6,
+        "market_attention_score": 31.4,
+        "signal_score": 67.0
       },
       "RTB": {
         "discovery_score": 48.3,
@@ -24676,9 +24676,9 @@
         "signal_score": 53.5
       },
       "SCHL": {
-        "discovery_score": 55.2,
-        "market_attention_score": 37.9,
-        "signal_score": 71.5
+        "discovery_score": 63.2,
+        "market_attention_score": 39.0,
+        "signal_score": 72.0
       },
       "SOARW": {
         "discovery_score": 58.8,
