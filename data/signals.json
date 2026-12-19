@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T17:43:56.339924+00:00",
+    "generated_at": "2026-12-19T23:55:48.218159+00:00",
     "companies_scanned": 80,
     "sources_enabled": {
       "sec_edgar": true,
@@ -20,15 +20,13 @@
       "SCHL",
       "JUNS",
       "TE",
-      "KOD",
       "HESM",
-      "CSPI",
       "VBIO",
+      "CSPI",
       "PRLD",
-      "LGCY",
       "BHLL",
       "DTST",
-      "NTHI",
+      "LGCY",
       "SOARW",
       "CTTH",
       "FULC",
@@ -37,7 +35,6 @@
       "BYNOW",
       "LIS",
       "CPRT",
-      "INGM",
       "FFR",
       "KULR",
       "TELO",
@@ -46,63 +43,79 @@
       "PLBY",
       "DRTTF",
       "RTB",
-      "ADIS"
+      "DARE",
+      "ADIS",
+      "OXSQG",
+      "HCTI"
     ],
     "emerging_signals": [
       "HESM",
-      "JUNS",
       "SCHL",
-      "CSPI",
-      "LGCY",
-      "TE",
-      "KOD",
-      "BYNOW",
-      "FULC",
-      "LIS",
-      "FFR",
-      "CPRT",
-      "NTHI",
+      "JUNS",
       "DTST",
       "SOARW",
       "WINVR",
       "YHNUF",
+      "BYNOW",
+      "FULC",
       "VBIO",
+      "CSPI",
+      "LGCY",
       "BHLL",
       "CTTH",
-      "INGM",
+      "TE",
       "PRLD",
-      "FGCPP",
+      "LIS",
+      "FFR",
       "TELO",
       "ABOS",
+      "CPRT",
       "KULR",
+      "FGCPP",
+      "DRTTF",
+      "RTB",
+      "DARE",
       "PLBY",
-      "KUST",
-      "WHR-PA",
-      "CFTR-PA"
+      "ADIS",
+      "OXSQG",
+      "HCTI"
     ]
   },
   "briefing": {
     "new_emerging": [
       "HESM",
-      "JUNS",
       "SCHL",
-      "CSPI",
-      "LGCY",
-      "TE",
-      "KOD",
+      "JUNS",
+      "DTST",
+      "SOARW",
+      "WINVR",
+      "YHNUF",
       "BYNOW"
     ],
     "accelerating": [
       {
         "ticker": "DTST",
-        "delta": 18.7
-      },
-      {
-        "ticker": "TE",
-        "delta": 13.8
+        "delta": 10.7
       }
     ],
-    "cooling": [],
+    "cooling": [
+      {
+        "ticker": "FFR",
+        "delta": -21.3
+      },
+      {
+        "ticker": "FGCPP",
+        "delta": -20.5
+      },
+      {
+        "ticker": "VBIO",
+        "delta": -17.6
+      },
+      {
+        "ticker": "KULR",
+        "delta": -16.9
+      }
+    ],
     "major_catalysts": [
       {
         "ticker": "JUNS",
@@ -115,19 +128,14 @@
         "headline": "Hess Midstream LP (0001789832) (Filer)"
       },
       {
-        "ticker": "CSPI",
-        "category": "Major contract",
-        "headline": "CSP INC /MA/ (0000356037) (Filer)"
-      },
-      {
         "ticker": "VBIO",
         "category": "Major contract",
         "headline": "Valion Bio, Inc. (0001787740) (Filer)"
       },
       {
-        "ticker": "KOD",
-        "category": "Clinical trial",
-        "headline": "Kodiak Sciences Inc. (0001468748) (Filer)"
+        "ticker": "CSPI",
+        "category": "Major contract",
+        "headline": "CSP INC /MA/ (0000356037) (Filer)"
       },
       {
         "ticker": "LGCY",
@@ -135,14 +143,19 @@
         "headline": "Legacy Education Inc. (0001836754) (Filer)"
       },
       {
-        "ticker": "NTHI",
-        "category": "Regulatory / FDA",
-        "headline": "NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)"
-      },
-      {
         "ticker": "DTST",
         "category": "M&A",
         "headline": "Data Storage Corp (0001419951) (Filer)"
+      },
+      {
+        "ticker": "BHLL",
+        "category": "Major contract",
+        "headline": "Bunker Hill Silver Corp. (0001407583) (Filer)"
+      },
+      {
+        "ticker": "SOARW",
+        "category": "M&A",
+        "headline": "SOAR AI, Inc. (0001853070) (Filer)"
       }
     ],
     "left_emerging_top20": [
@@ -160,8 +173,8 @@
     {
       "sector": "Energy",
       "company_count": 1,
-      "discovery_intensity": 82.2,
-      "signal_intensity": 77.0,
+      "discovery_intensity": 58.2,
+      "signal_intensity": 71.0,
       "tickers": [
         "HESM"
       ]
@@ -169,165 +182,149 @@
     {
       "sector": "Media",
       "company_count": 1,
-      "discovery_intensity": 71.2,
-      "signal_intensity": 72.5,
+      "discovery_intensity": 55.2,
+      "signal_intensity": 67.0,
       "tickers": [
         "SCHL"
       ]
     },
     {
-      "sector": "Diversified Consumer Services",
-      "company_count": 1,
-      "discovery_intensity": 65.6,
-      "signal_intensity": 71.0,
-      "tickers": [
-        "LGCY"
-      ]
-    },
-    {
-      "sector": "Pharmaceuticals",
-      "company_count": 4,
-      "discovery_intensity": 64.0,
-      "signal_intensity": 71.4,
-      "tickers": [
-        "JUNS",
-        "FULC",
-        "NTHI",
-        "CTTH"
-      ]
-    },
-    {
-      "sector": "Semiconductors",
-      "company_count": 1,
-      "discovery_intensity": 63.2,
-      "signal_intensity": 72.0,
-      "tickers": [
-        "TE"
-      ]
-    },
-    {
       "sector": "Technology",
       "company_count": 2,
-      "discovery_intensity": 62.5,
-      "signal_intensity": 74.2,
+      "discovery_intensity": 50.5,
+      "signal_intensity": 69.0,
       "tickers": [
-        "CSPI",
-        "DTST"
-      ]
-    },
-    {
-      "sector": "Commercial Services & Supplies",
-      "company_count": 1,
-      "discovery_intensity": 61.1,
-      "signal_intensity": 65.0,
-      "tickers": [
-        "CPRT"
-      ]
-    },
-    {
-      "sector": "Biotechnology",
-      "company_count": 4,
-      "discovery_intensity": 59.1,
-      "signal_intensity": 69.2,
-      "tickers": [
-        "KOD",
-        "FFR",
-        "VBIO",
-        "PRLD"
+        "DTST",
+        "CSPI"
       ]
     },
     {
       "sector": "N/A",
       "company_count": 1,
-      "discovery_intensity": 58.5,
-      "signal_intensity": 65.0,
+      "discovery_intensity": 50.5,
+      "signal_intensity": 60.0,
       "tickers": [
         "WINVR"
       ]
     },
     {
+      "sector": "Diversified Consumer Services",
+      "company_count": 1,
+      "discovery_intensity": 49.6,
+      "signal_intensity": 65.5,
+      "tickers": [
+        "LGCY"
+      ]
+    },
+    {
       "sector": "Metals & Mining",
       "company_count": 1,
-      "discovery_intensity": 57.3,
-      "signal_intensity": 65.5,
+      "discovery_intensity": 49.3,
+      "signal_intensity": 60.5,
       "tickers": [
         "BHLL"
       ]
     },
     {
-      "sector": "Unclassified",
-      "company_count": 11,
-      "discovery_intensity": 54.5,
-      "signal_intensity": 59.2,
+      "sector": "Pharmaceuticals",
+      "company_count": 4,
+      "discovery_intensity": 47.8,
+      "signal_intensity": 60.4,
       "tickers": [
-        "BYNOW",
-        "LIS",
-        "SOARW",
-        "YHNUF",
-        "TELO",
-        "ABOS"
+        "JUNS",
+        "FULC",
+        "CTTH",
+        "DARE"
+      ]
+    },
+    {
+      "sector": "Biotechnology",
+      "company_count": 3,
+      "discovery_intensity": 47.3,
+      "signal_intensity": 62.5,
+      "tickers": [
+        "VBIO",
+        "PRLD",
+        "FFR"
+      ]
+    },
+    {
+      "sector": "Semiconductors",
+      "company_count": 1,
+      "discovery_intensity": 47.2,
+      "signal_intensity": 66.5,
+      "tickers": [
+        "TE"
+      ]
+    },
+    {
+      "sector": "Commercial Services & Supplies",
+      "company_count": 1,
+      "discovery_intensity": 45.1,
+      "signal_intensity": 59.5,
+      "tickers": [
+        "CPRT"
       ]
     },
     {
       "sector": "Electrical Equipment",
-      "company_count": 3,
-      "discovery_intensity": 53.7,
-      "signal_intensity": 58.7,
+      "company_count": 1,
+      "discovery_intensity": 44.8,
+      "signal_intensity": 54.5,
       "tickers": [
-        "INGM",
-        "KULR",
-        "KUST"
+        "KULR"
+      ]
+    },
+    {
+      "sector": "Unclassified",
+      "company_count": 11,
+      "discovery_intensity": 44.4,
+      "signal_intensity": 53.1,
+      "tickers": [
+        "SOARW",
+        "YHNUF",
+        "BYNOW",
+        "LIS",
+        "TELO",
+        "ABOS"
       ]
     }
   ],
   "themes": [
     {
       "theme": "Biotech & therapeutics",
-      "company_count": 6,
-      "intensity": 62.2,
+      "company_count": 4,
+      "intensity": 49.5,
       "tickers": [
         "JUNS",
-        "KOD",
         "FULC",
-        "NTHI",
         "VBIO",
         "PRLD"
       ]
     },
     {
       "theme": "AI infrastructure",
-      "company_count": 4,
-      "intensity": 62.0,
+      "company_count": 3,
+      "intensity": 50.5,
       "tickers": [
         "SCHL",
-        "FFR",
         "SOARW",
-        "INGM"
+        "FFR"
       ]
     },
     {
       "theme": "Cybersecurity",
-      "company_count": 3,
-      "intensity": 60.5,
-      "tickers": [
-        "CSPI",
-        "DTST",
-        "INGM"
-      ]
-    },
-    {
-      "theme": "Cloud & software",
       "company_count": 2,
-      "intensity": 59.2,
+      "intensity": 50.5,
       "tickers": [
-        "LIS",
-        "INGM"
+        "DTST",
+        "CSPI"
       ]
     },
     {
       "theme": "Semiconductors",
       "company_count": 1,
-      "intensity": 71.2,
+      "intensity": 55.2,
       "tickers": [
         "SCHL"
       ]
@@ -335,7 +332,15 @@
     {
       "theme": "Nuclear & uranium",
       "company_count": 1,
-      "intensity": 61.9,
+      "intensity": 45.9,
+      "tickers": [
+        "LIS"
+      ]
+    },
+    {
+      "theme": "Cloud & software",
+      "company_count": 1,
+      "intensity": 45.9,
       "tickers": [
         "LIS"
       ]
@@ -343,7 +348,7 @@
     {
       "theme": "Robotics & automation",
       "company_count": 1,
-      "intensity": 61.5,
+      "intensity": 45.5,
       "tickers": [
         "FFR"
       ]
@@ -352,141 +357,18 @@
   "general_news": [],
   "companies": [
     {
-      "ticker": "HESM",
-      "company_name": "Hess Midstream LP",
-      "signal_score": 77.0,
-      "market_attention_score": 35.8,
-      "discovery_score": 82.2,
-      "confidence_score": 93.8,
-      "primary_catalyst": "Hess Midstream LP (0001789832) (Filer)",
-      "catalyst_category": "Major contract",
-      "why_it_matters": "8 unique credible information items from 5 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Accelerating leader",
-      "article_count_24h": 4,
-      "latest_event_at": "2026-12-19T04:48:33+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 72,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 5,
-        "unique_story_clusters": 8
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 6.5,
-        "catalyst_strength": 18,
-        "corroboration": 15.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.3,
-        "weighted_coverage_24h": 1.3,
-        "weighted_source_breadth": 1.4
-      },
-      "discovery_metrics": {
-        "attention_lift": 32.0,
-        "novelty": 20.0,
-        "source_breadth": 4.2,
-        "catalyst_strength": 13.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.3,
-        "weighted_coverage_24h": 1.3,
-        "weighted_source_breadth": 1.4
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Hess Midstream LP",
-        "industry": "Energy",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "2017-04-05",
-        "weburl": "https://hessmidstream.gcs-web.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/HESM.png",
-        "market_cap": 6123497333.188307,
-        "pe_ttm": 16.1297,
-        "ps_ttm": 3.7895,
-        "pb_annual": 12.6074,
-        "revenue_growth_ttm_yoy": -0.6,
-        "eps_growth_ttm_yoy": 3.84,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": 23.49,
-        "current_ratio": 0.8466,
-        "debt_equity": 6.6373,
-        "beta": 0.71782357
-      },
-      "profile": {
-        "name": "Hess Midstream LP",
-        "description": "The Investor Relations website contains information about Hess Midstream Partners LP's business for stockholders, potential investors, and financial analysts.",
-        "industry": "Energy",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "website": "https://hessmidstream.gcs-web.com/",
-        "products_markets": [
-          "Energy"
-        ],
-        "source": "Company website"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "HESM",
-          "company_name": "Hess Midstream LP",
-          "source": "SEC EDGAR",
-          "title": "Hess Midstream LP (0001789832) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503450 Size: 193 KB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/0001193125-26-503450-index.htm",
-          "published_at": "2026-12-18T17:27:43-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "7b417473d5d2",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 85.2,
-          "market_attention_score": 36.2,
-          "signal_score": 77.5
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 77.0,
-          "discovery_score": 82.2
-        }
-      ]
-    },
-    {
       "ticker": "JUNS",
       "company_name": "JUPITER NEUROSCIENCES, INC.",
-      "signal_score": 78.5,
-      "market_attention_score": 38.2,
-      "discovery_score": 75.4,
+      "signal_score": 72.5,
+      "market_attention_score": 33.5,
+      "discovery_score": 51.4,
       "confidence_score": 93.8,
       "primary_catalyst": "JUPITER NEUROSCIENCES, INC. (0001679628) (Filer)",
       "catalyst_category": "M&A",
       "why_it_matters": "11 unique credible information items from 4 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Breaking out",
-      "article_count_24h": 3,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T22:28:00+00:00",
       "new_to_radar": false,
       "days_on_radar": 121,
@@ -501,24 +383,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 6.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 20,
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.3
       },
       "discovery_metrics": {
-        "attention_lift": 24.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.9,
         "catalyst_strength": 15.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.3
       },
       "baseline": {
@@ -588,63 +470,63 @@
       "history": [
         {
           "date": "2026-12-19",
-          "discovery_score": 86.1,
-          "market_attention_score": 36.5,
-          "signal_score": 75.5
+          "discovery_score": 75.4,
+          "market_attention_score": 38.2,
+          "signal_score": 78.5
         },
         {
           "date": "2026-12-19",
-          "signal_score": 78.5,
-          "discovery_score": 75.4
+          "signal_score": 72.5,
+          "discovery_score": 51.4
         }
       ]
     },
     {
-      "ticker": "CSPI",
-      "company_name": "CSP INC /MA/",
-      "signal_score": 76.0,
-      "market_attention_score": 35.4,
-      "discovery_score": 65.9,
+      "ticker": "HESM",
+      "company_name": "Hess Midstream LP",
+      "signal_score": 71.0,
+      "market_attention_score": 31.0,
+      "discovery_score": 58.2,
       "confidence_score": 93.8,
-      "primary_catalyst": "CSP INC /MA/ (0000356037) (Filer)",
+      "primary_catalyst": "Hess Midstream LP (0001789832) (Filer)",
       "catalyst_category": "Major contract",
-      "why_it_matters": "9 unique credible information items from 4 independent sources. This company is new to the stored baseline.",
+      "why_it_matters": "8 unique credible information items from 5 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
-      "latest_event_at": "2026-12-18T21:44:48+00:00",
+      "attention_status": "Normal",
+      "article_count_24h": 1,
+      "latest_event_at": "2026-12-19T04:48:33+00:00",
       "new_to_radar": false,
-      "days_on_radar": 95,
+      "days_on_radar": 72,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
       },
       "evidence": {
         "primary_source_count": 1,
-        "independent_sources": 4,
-        "unique_story_clusters": 9
+        "independent_sources": 5,
+        "unique_story_clusters": 8
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
+        "coverage_acceleration": 0.5,
         "catalyst_strength": 18,
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.3
+        "coverage_ratio_vs_baseline": 0.1,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.4
       },
       "discovery_metrics": {
-        "attention_lift": 16.0,
+        "attention_lift": 8.0,
         "novelty": 20.0,
-        "source_breadth": 3.9,
+        "source_breadth": 4.2,
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.3
+        "coverage_ratio_vs_baseline": 0.1,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.4
       },
       "baseline": {
         "avg_items_24h": 0.0,
@@ -652,58 +534,58 @@
         "maturity": "established"
       },
       "materiality": {
-        "estimated_event_value": 14800000.0,
-        "market_cap_ratio": 0.2128,
-        "score": 17,
-        "label": "Very material",
-        "basis": "CSP Q4 Earnings Call Highlights",
-        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
       },
       "fundamentals": {
-        "name": "CSP Inc",
-        "industry": "Technology",
+        "name": "Hess Midstream LP",
+        "industry": "Energy",
         "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "1982-02-01",
-        "weburl": "https://www.cspi.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959058236.png",
-        "market_cap": 69556448.73315364,
-        "pe_ttm": null,
-        "ps_ttm": 1.3143,
-        "pb_annual": 2.5566,
-        "revenue_growth_ttm_yoy": -22.64,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 33.08,
-        "net_margin_ttm": -1.2,
-        "current_ratio": 2.3586,
-        "debt_equity": 0.0203,
-        "beta": 0.95236677
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "ipo_date": "2017-04-05",
+        "weburl": "https://hessmidstream.gcs-web.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/HESM.png",
+        "market_cap": 6123497333.188307,
+        "pe_ttm": 16.1297,
+        "ps_ttm": 3.7895,
+        "pb_annual": 12.6074,
+        "revenue_growth_ttm_yoy": -0.6,
+        "eps_growth_ttm_yoy": 3.84,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": 23.49,
+        "current_ratio": 0.8466,
+        "debt_equity": 6.6373,
+        "beta": 0.71782357
       },
       "profile": {
-        "name": "CSP Inc",
-        "description": "CSPi delivers network adapters, multicomputer systems, IT managed professional services and security offerings to address complex and demanding technical challenges",
-        "industry": "Technology",
+        "name": "Hess Midstream LP",
+        "description": "The Investor Relations website contains information about Hess Midstream Partners LP's business for stockholders, potential investors, and financial analysts.",
+        "industry": "Energy",
         "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.cspi.com/",
-        "products_markets": [],
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "website": "https://hessmidstream.gcs-web.com/",
+        "products_markets": [
+          "Energy"
+        ],
         "source": "Company website"
       },
-      "themes": [
-        "Cybersecurity"
-      ],
+      "themes": [],
       "stories": [
         {
-          "ticker": "CSPI",
-          "company_name": "CSP INC /MA/",
+          "ticker": "HESM",
+          "company_name": "Hess Midstream LP",
           "source": "SEC EDGAR",
-          "title": "CSP INC /MA/ (0000356037) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139197 Size: 282 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/0001104659-26-139197-index.htm",
-          "published_at": "2026-12-18T17:06:50-05:00",
+          "title": "Hess Midstream LP (0001789832) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503450 Size: 193 KB Item 1.01: Entry into a Material Definitive Agreement Item 1.02: Termination of a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/0001193125-26-503450-index.htm",
+          "published_at": "2026-12-18T17:27:43-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "12edde846b2d",
+          "fingerprint": "7b417473d5d2",
           "display_relevance": 1.0,
           "display_relevant": true
         }
@@ -711,36 +593,36 @@
       "history": [
         {
           "date": "2026-12-19",
-          "discovery_score": 84.9,
-          "market_attention_score": 36.2,
-          "signal_score": 78.0
+          "discovery_score": 82.2,
+          "market_attention_score": 35.8,
+          "signal_score": 77.0
         },
         {
           "date": "2026-12-19",
-          "signal_score": 76.0,
-          "discovery_score": 65.9
+          "signal_score": 71.0,
+          "discovery_score": 58.2
         }
       ]
     },
     {
       "ticker": "VBIO",
       "company_name": "Valion Bio, Inc.",
-      "signal_score": 75.5,
-      "market_attention_score": 35.0,
-      "discovery_score": 57.9,
+      "signal_score": 70.5,
+      "market_attention_score": 30.9,
+      "discovery_score": 49.9,
       "confidence_score": 93.8,
       "primary_catalyst": "Valion Bio, Inc. (0001787740) (Filer)",
       "catalyst_category": "Major contract",
       "why_it_matters": "9 unique credible information items from 4 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:15:37-05:00",
       "new_to_radar": false,
       "days_on_radar": 110,
       "change": {
-        "signal_delta": -3.0,
-        "discovery_delta": -9.6
+        "signal_delta": -8.0,
+        "discovery_delta": -17.6
       },
       "evidence": {
         "primary_source_count": 1,
@@ -749,24 +631,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 18,
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.3
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.9,
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.3
       },
       "baseline": {
@@ -852,377 +734,57 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 75.5,
-          "discovery_score": 57.9
+          "signal_score": 70.5,
+          "discovery_score": 49.9
         }
       ]
     },
     {
-      "ticker": "KOD",
-      "company_name": "Kodiak Sciences Inc.",
-      "signal_score": 73.6,
-      "market_attention_score": 36.7,
-      "discovery_score": 62.3,
-      "confidence_score": 87.8,
-      "primary_catalyst": "Kodiak Sciences Inc. (0001468748) (Filer)",
-      "catalyst_category": "Clinical trial",
-      "why_it_matters": "12 unique credible information items from 3 independent sources. Coverage is 2.2× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
-      "latest_event_at": "2026-12-18T21:00:00+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 93,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 12
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 9.1,
-        "catalyst_strength": 17,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.2,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 13.7,
-        "novelty": 19.8,
-        "source_breadth": 3.6,
-        "catalyst_strength": 12.8,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.2,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Kodiak Sciences Inc.",
-        "industry": "Biotechnology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2018-10-04",
-        "weburl": "https://kodiak.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/KOD.png",
-        "market_cap": 7918093268.774107,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": 10.8456,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": 4.7178,
-        "debt_equity": 0,
-        "beta": 1.7734611
-      },
-      "profile": {
-        "name": "Kodiak Sciences Inc.",
-        "description": "Kodiak Sciences develops next-generation therapies for retinal diseases. Explore our late-phase pipeline across a broad spectrum of diseases.",
-        "industry": "Biotechnology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://kodiak.com/",
-        "products_markets": [
-          "Biotechnology"
-        ],
-        "source": "Company website"
-      },
-      "themes": [
-        "Biotech & therapeutics"
-      ],
-      "stories": [
-        {
-          "ticker": "KOD",
-          "company_name": "Kodiak Sciences Inc.",
-          "source": "SEC EDGAR",
-          "title": "Kodiak Sciences Inc. (0001468748) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503338 Size: 415 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/0001193125-26-503338-index.htm",
-          "published_at": "2026-12-18T16:36:24-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "aa25acf7fbee",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        },
-        {
-          "ticker": "KOD",
-          "company_name": "Kodiak Sciences Inc.",
-          "source": "Yahoo",
-          "title": "Kodiak Sciences Announces Pricing of Upsized Public Offering of Common Stock",
-          "summary": "Kodiak Sciences Inc. (Nasdaq: KOD), a precommercial retina-focused biotechnology company committed to researching, developing and commercializing transformative therapeutics, today announced the pricing of an upsized underwritten public offering of 3,478,261 shares of its common stock at a price to the public of $126.00 per share. The gross proceeds to Kodiak Sciences from the offering are expected to be approximate…",
-          "url": "https://finnhub.io/api/news?id=e5fe41f808edbc41bfcb10f61bae38f7ceb6a583b5949cc7fd962afb0c6993f1",
-          "published_at": "2026-12-17T03:45:00+00:00",
-          "sentiment": 0.0,
-          "evidence_type": "Professional reporting",
-          "fingerprint": "e5214e9ac895",
-          "display_relevance": 0.62,
-          "display_relevant": true
-        },
-        {
-          "ticker": "KOD",
-          "company_name": "Kodiak Sciences Inc.",
-          "source": "Yahoo",
-          "title": "Kodiak Sciences (KOD) Board Member Richard Levy To Exit And Stay On As Adviser",
-          "summary": "Kodiak Sciences (NasdaqGM:KOD) disclosed that board member Richard S. Levy, M.D., will resign effective 31 December 2026. Levy is also stepping down from the Nominating and Corporate Governance Committee at the same time as his board departure. The company stated that Levy's resignation does not stem from any disagreement with Kodiak Sciences or its management. Following his resignation, Levy is expected to keep adv…",
-          "url": "https://finnhub.io/api/news?id=8d148c0573a9d63b155ce41e4aaf1a97cf1a5eb6558d4905190b05ffe3e2d06c",
-          "published_at": "2026-12-16T23:23:25+00:00",
-          "sentiment": 0.0,
-          "evidence_type": "Professional reporting",
-          "fingerprint": "c515c080a426",
-          "display_relevance": 0.62,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 65.2,
-          "market_attention_score": 37.5,
-          "signal_score": 75.5
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 73.6,
-          "discovery_score": 62.3
-        }
-      ]
-    },
-    {
-      "ticker": "NTHI",
-      "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-      "signal_score": 73.5,
-      "market_attention_score": 30.1,
-      "discovery_score": 60.9,
-      "confidence_score": 79.8,
-      "primary_catalyst": "NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)",
-      "catalyst_category": "Regulatory / FDA",
-      "why_it_matters": "3 unique credible information items from 3 independent sources. Coverage is 2.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:00:42-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 124,
-      "change": {
-        "signal_delta": -1.1,
-        "discovery_delta": -1.7
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 3
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
-        "catalyst_strength": 18,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 12.0,
-        "novelty": 19.3,
-        "source_breadth": 3.6,
-        "catalyst_strength": 13.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.27,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "NeOnc Technologies Holdings Inc",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2025-03-26",
-        "weburl": "https://neonc.com",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950866517026.png",
-        "market_cap": 94341421.125,
-        "pe_ttm": null,
-        "ps_ttm": 1096.3224,
-        "pb_annual": null,
-        "revenue_growth_ttm_yoy": 25.99,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": -48876.25,
-        "current_ratio": 0.0693,
-        "debt_equity": null,
-        "beta": 1.1968137
-      },
-      "profile": {
-        "name": "NeOnc Technologies Holdings Inc",
-        "description": "NeOnc is a clinical-stage life sciences company developing a novel intranasal drug delivery system and platform technology to treat brain cancers and other central nervous system (CNS) diseases by bypassing the Blood-Brain Barrier (BBB).",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://neonc.com",
-        "products_markets": [
-          "Therapeutics"
-        ],
-        "source": "Company website"
-      },
-      "themes": [
-        "Biotech & therapeutics"
-      ],
-      "stories": [
-        {
-          "ticker": "NTHI",
-          "company_name": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-          "source": "SEC EDGAR",
-          "title": "NEONC TECHNOLOGIES HOLDINGS, INC. (0001979414) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001829126-26-013618 Size: 211 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013618/0001829126-26-013618-index.htm",
-          "published_at": "2026-12-18T17:00:42-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "585b5adcd600",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-18",
-          "discovery_score": 58.4,
-          "market_attention_score": 28.8,
-          "signal_score": 69.5
-        },
-        {
-          "date": "2026-11-24",
-          "discovery_score": 62.6,
-          "market_attention_score": 29.3,
-          "signal_score": 69.6
-        },
-        {
-          "date": "2026-12-03",
-          "discovery_score": 62.5,
-          "market_attention_score": 29.3,
-          "signal_score": 69.6
-        },
-        {
-          "date": "2026-12-05",
-          "discovery_score": 62.6,
-          "market_attention_score": 31.2,
-          "signal_score": 74.6
-        },
-        {
-          "date": "2026-12-06",
-          "discovery_score": 48.6,
-          "market_attention_score": 27.6,
-          "signal_score": 65.5
-        },
-        {
-          "date": "2026-12-07",
-          "discovery_score": 39.3,
-          "market_attention_score": 19.6,
-          "signal_score": 48.5
-        },
-        {
-          "date": "2026-12-11",
-          "discovery_score": 62.6,
-          "market_attention_score": 32.7,
-          "signal_score": 74.6
-        },
-        {
-          "date": "2026-12-19",
-          "discovery_score": 64.1,
-          "market_attention_score": 30.9,
-          "signal_score": 75.6
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 73.5,
-          "discovery_score": 60.9
-        }
-      ]
-    },
-    {
-      "ticker": "SCHL",
-      "company_name": "SCHOLASTIC CORP",
-      "signal_score": 72.5,
-      "market_attention_score": 40.1,
-      "discovery_score": 71.2,
+      "ticker": "CSPI",
+      "company_name": "CSP INC /MA/",
+      "signal_score": 70.5,
+      "market_attention_score": 30.9,
+      "discovery_score": 49.9,
       "confidence_score": 93.8,
-      "primary_catalyst": "SCHOLASTIC CORP (0000866729) (Filer)",
-      "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "17 unique credible information items from 5 independent sources. This company is new to the stored baseline.",
+      "primary_catalyst": "CSP INC /MA/ (0000356037) (Filer)",
+      "catalyst_category": "Major contract",
+      "why_it_matters": "9 unique credible information items from 4 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 3,
-      "latest_event_at": "2026-12-19T02:49:35+00:00",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T21:44:48+00:00",
       "new_to_radar": false,
-      "days_on_radar": 115,
+      "days_on_radar": 95,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
       },
       "evidence": {
         "primary_source_count": 1,
-        "independent_sources": 5,
-        "unique_story_clusters": 17
+        "independent_sources": 4,
+        "unique_story_clusters": 9
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 6.0,
-        "catalyst_strength": 14,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 18,
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.4
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.3
       },
       "discovery_metrics": {
-        "attention_lift": 24.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
-        "source_breadth": 4.2,
-        "catalyst_strength": 10.5,
+        "source_breadth": 3.9,
+        "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.4
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.3
       },
       "baseline": {
         "avg_items_24h": 0.0,
@@ -1230,59 +792,58 @@
         "maturity": "established"
       },
       "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
+        "estimated_event_value": 14800000.0,
+        "market_cap_ratio": 0.2128,
+        "score": 17,
+        "label": "Very material",
+        "basis": "CSP Q4 Earnings Call Highlights",
+        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
       },
       "fundamentals": {
-        "name": "Scholastic Corporation",
-        "industry": "Media",
+        "name": "CSP Inc",
+        "industry": "Technology",
         "country": "US",
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "1992-02-25",
-        "weburl": "https://www.scholastic.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SCHL.png",
-        "market_cap": 607879835.0662999,
-        "pe_ttm": 11.6799,
-        "ps_ttm": 0.4202,
-        "pb_annual": 1.2386,
-        "revenue_growth_ttm_yoy": -2.53,
-        "eps_growth_ttm_yoy": -1.97,
-        "gross_margin_ttm": 56.32,
-        "net_margin_ttm": 3.6,
-        "current_ratio": 1.2319,
-        "debt_equity": 0.1498,
-        "beta": 1.1708528
+        "ipo_date": "1982-02-01",
+        "weburl": "https://www.cspi.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959058236.png",
+        "market_cap": 69556448.73315364,
+        "pe_ttm": null,
+        "ps_ttm": 1.3143,
+        "pb_annual": 2.5566,
+        "revenue_growth_ttm_yoy": -22.64,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": 33.08,
+        "net_margin_ttm": -1.2,
+        "current_ratio": 2.3586,
+        "debt_equity": 0.0203,
+        "beta": 0.95236677
       },
       "profile": {
-        "name": "Scholastic Corporation",
-        "description": "Find the best kids books, learning resources, and educational solutions at Scholastic, promoting literacy development for over 100 years.",
-        "industry": "Media",
+        "name": "CSP Inc",
+        "description": "CSPi delivers network adapters, multicomputer systems, IT managed professional services and security offerings to address complex and demanding technical challenges",
+        "industry": "Technology",
         "country": "US",
         "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.scholastic.com/",
+        "website": "https://www.cspi.com/",
         "products_markets": [],
         "source": "Company website"
       },
       "themes": [
-        "AI infrastructure",
-        "Semiconductors"
+        "Cybersecurity"
       ],
       "stories": [
         {
-          "ticker": "SCHL",
-          "company_name": "SCHOLASTIC CORP",
+          "ticker": "CSPI",
+          "company_name": "CSP INC /MA/",
           "source": "SEC EDGAR",
-          "title": "SCHOLASTIC CORP (0000866729) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503438 Size: 138 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/866729/000119312526503438/0001193125-26-503438-index.htm",
-          "published_at": "2026-12-18T17:18:00-05:00",
+          "title": "CSP INC /MA/ (0000356037) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139197 Size: 282 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/0001104659-26-139197-index.htm",
+          "published_at": "2026-12-18T17:06:50-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "0e88644134ef",
+          "fingerprint": "12edde846b2d",
           "display_relevance": 1.0,
           "display_relevant": true
         }
@@ -1290,36 +851,36 @@
       "history": [
         {
           "date": "2026-12-19",
-          "discovery_score": 63.2,
-          "market_attention_score": 39.0,
-          "signal_score": 72.0
+          "discovery_score": 65.9,
+          "market_attention_score": 35.4,
+          "signal_score": 76.0
         },
         {
           "date": "2026-12-19",
-          "signal_score": 72.5,
-          "discovery_score": 71.2
+          "signal_score": 70.5,
+          "discovery_score": 49.9
         }
       ]
     },
     {
       "ticker": "DTST",
       "company_name": "Data Storage Corp",
-      "signal_score": 72.5,
-      "market_attention_score": 31.1,
-      "discovery_score": 59.1,
+      "signal_score": 67.5,
+      "market_attention_score": 27.1,
+      "discovery_score": 51.1,
       "confidence_score": 79.8,
       "primary_catalyst": "Data Storage Corp (0001419951) (Filer)",
       "catalyst_category": "M&A",
       "why_it_matters": "3 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:06:51-05:00",
       "new_to_radar": false,
       "days_on_radar": 103,
       "change": {
-        "signal_delta": 19.0,
-        "discovery_delta": 18.7
+        "signal_delta": 14.0,
+        "discovery_delta": 10.7
       },
       "evidence": {
         "primary_source_count": 1,
@@ -1328,24 +889,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 20,
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.6,
         "catalyst_strength": 15.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -1419,36 +980,160 @@
         },
         {
           "date": "2026-12-19",
-          "discovery_score": 66.8,
-          "market_attention_score": 30.3,
-          "signal_score": 68.0
+          "discovery_score": 59.1,
+          "market_attention_score": 31.1,
+          "signal_score": 72.5
         },
         {
           "date": "2026-12-19",
-          "signal_score": 72.5,
-          "discovery_score": 59.1
+          "signal_score": 67.5,
+          "discovery_score": 51.1
+        }
+      ]
+    },
+    {
+      "ticker": "SCHL",
+      "company_name": "SCHOLASTIC CORP",
+      "signal_score": 67.0,
+      "market_attention_score": 35.8,
+      "discovery_score": 55.2,
+      "confidence_score": 93.8,
+      "primary_catalyst": "SCHOLASTIC CORP (0000866729) (Filer)",
+      "catalyst_category": "Earnings / guidance",
+      "why_it_matters": "17 unique credible information items from 5 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 1,
+      "latest_event_at": "2026-12-19T02:49:35+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 115,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 5,
+        "unique_story_clusters": 17
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.5,
+        "catalyst_strength": 14,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.1,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.4
+      },
+      "discovery_metrics": {
+        "attention_lift": 8.0,
+        "novelty": 20.0,
+        "source_breadth": 4.2,
+        "catalyst_strength": 10.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.1,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.4
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Scholastic Corporation",
+        "industry": "Media",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "1992-02-25",
+        "weburl": "https://www.scholastic.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/SCHL.png",
+        "market_cap": 607879835.0662999,
+        "pe_ttm": 11.6799,
+        "ps_ttm": 0.4202,
+        "pb_annual": 1.2386,
+        "revenue_growth_ttm_yoy": -2.53,
+        "eps_growth_ttm_yoy": -1.97,
+        "gross_margin_ttm": 56.32,
+        "net_margin_ttm": 3.6,
+        "current_ratio": 1.2319,
+        "debt_equity": 0.1498,
+        "beta": 1.1708528
+      },
+      "profile": {
+        "name": "Scholastic Corporation",
+        "description": "Find the best kids books, learning resources, and educational solutions at Scholastic, promoting literacy development for over 100 years.",
+        "industry": "Media",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.scholastic.com/",
+        "products_markets": [],
+        "source": "Company website"
+      },
+      "themes": [
+        "AI infrastructure",
+        "Semiconductors"
+      ],
+      "stories": [
+        {
+          "ticker": "SCHL",
+          "company_name": "SCHOLASTIC CORP",
+          "source": "SEC EDGAR",
+          "title": "SCHOLASTIC CORP (0000866729) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503438 Size: 138 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/866729/000119312526503438/0001193125-26-503438-index.htm",
+          "published_at": "2026-12-18T17:18:00-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "0e88644134ef",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 71.2,
+          "market_attention_score": 40.1,
+          "signal_score": 72.5
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 67.0,
+          "discovery_score": 55.2
         }
       ]
     },
     {
       "ticker": "TE",
       "company_name": "T1 Energy Inc.",
-      "signal_score": 72.0,
-      "market_attention_score": 36.8,
-      "discovery_score": 63.2,
+      "signal_score": 66.5,
+      "market_attention_score": 32.4,
+      "discovery_score": 47.2,
       "confidence_score": 93.8,
       "primary_catalyst": "T1 Energy Inc. (0001992243) (Filer)",
       "catalyst_category": "Earnings / guidance",
       "why_it_matters": "13 unique credible information items from 5 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T19:00:15+00:00",
       "new_to_radar": false,
       "days_on_radar": 122,
       "change": {
-        "signal_delta": 6.5,
-        "discovery_delta": 13.8
+        "signal_delta": 1.0,
+        "discovery_delta": -2.2
       },
       "evidence": {
         "primary_source_count": 1,
@@ -1457,24 +1142,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 14,
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.4
       },
       "discovery_metrics": {
-        "attention_lift": 16.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 4.2,
         "catalyst_strength": 10.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.4
       },
       "baseline": {
@@ -1548,30 +1233,30 @@
         },
         {
           "date": "2026-12-19",
-          "discovery_score": 55.2,
-          "market_attention_score": 34.9,
-          "signal_score": 71.5
+          "discovery_score": 63.2,
+          "market_attention_score": 36.8,
+          "signal_score": 72.0
         },
         {
           "date": "2026-12-19",
-          "signal_score": 72.0,
-          "discovery_score": 63.2
+          "signal_score": 66.5,
+          "discovery_score": 47.2
         }
       ]
     },
     {
       "ticker": "LGCY",
       "company_name": "Legacy Education Inc.",
-      "signal_score": 71.0,
-      "market_attention_score": 31.2,
-      "discovery_score": 65.6,
+      "signal_score": 65.5,
+      "market_attention_score": 26.8,
+      "discovery_score": 49.6,
       "confidence_score": 83.8,
       "primary_catalyst": "Legacy Education Inc. (0001836754) (Filer)",
       "catalyst_category": "Regulatory / FDA",
       "why_it_matters": "4 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T21:57:27+00:00",
       "new_to_radar": false,
       "days_on_radar": 101,
@@ -1586,24 +1271,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 18,
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
-        "attention_lift": 16.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.6,
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -1683,36 +1368,681 @@
       "history": [
         {
           "date": "2026-12-19",
-          "discovery_score": 81.6,
-          "market_attention_score": 32.0,
-          "signal_score": 72.0
+          "discovery_score": 65.6,
+          "market_attention_score": 31.2,
+          "signal_score": 71.0
         },
         {
           "date": "2026-12-19",
-          "signal_score": 71.0,
-          "discovery_score": 65.6
+          "signal_score": 65.5,
+          "discovery_score": 49.6
+        }
+      ]
+    },
+    {
+      "ticker": "SOARW",
+      "company_name": "SOAR AI, Inc.",
+      "signal_score": 62.5,
+      "market_attention_score": 25.9,
+      "discovery_score": 50.8,
+      "confidence_score": 67.8,
+      "primary_catalyst": "SOAR AI, Inc. (0001853070) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:28:42-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 114,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 2,
+        "unique_story_clusters": 2
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 20,
+        "corroboration": 5.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.3,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "ipo_date": "",
+        "weburl": "",
+        "logo": "",
+        "market_cap": null,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": null,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": null,
+        "debt_equity": null,
+        "beta": null
+      },
+      "profile": {
+        "name": "SOARW",
+        "description": "SOARW is a publicly traded company.",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "website": "",
+        "products_markets": [],
+        "source": "Structured company profile"
+      },
+      "themes": [
+        "AI infrastructure"
+      ],
+      "stories": [
+        {
+          "ticker": "SOARW",
+          "company_name": "SOAR AI, Inc.",
+          "source": "SEC EDGAR",
+          "title": "SOAR AI, Inc. (0001853070) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057509 Size: 271 KB Item 4.01: Changes in Registrant's Certifying Accountant Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm",
+          "published_at": "2026-12-18T17:28:42-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "774692076fc0",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 58.8,
+          "market_attention_score": 29.9,
+          "signal_score": 67.5
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 62.5,
+          "discovery_score": 50.8
+        }
+      ]
+    },
+    {
+      "ticker": "PRLD",
+      "company_name": "Prelude Therapeutics Inc",
+      "signal_score": 61.5,
+      "market_attention_score": 27.8,
+      "discovery_score": 46.6,
+      "confidence_score": 87.8,
+      "primary_catalyst": "Prelude Therapeutics Inc (0001678660) (Filer)",
+      "catalyst_category": "Earnings / guidance",
+      "why_it_matters": "8 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:17:26-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 121,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 3,
+        "unique_story_clusters": 8
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 14,
+        "corroboration": 10.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.2
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.6,
+        "catalyst_strength": 10.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": 35000000.0,
+        "market_cap_ratio": 0.0911,
+        "score": 14,
+        "label": "Material",
+        "basis": "Prelude Therapeutics Announces Pricing of $35.0 Million Public Offering",
+        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
+      },
+      "fundamentals": {
+        "name": "Prelude Therapeutics Incorporated",
+        "industry": "Biotechnology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2020-09-25",
+        "weburl": "https://preludetx.com",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950579893386.png",
+        "market_cap": 384339172.8229666,
+        "pe_ttm": null,
+        "ps_ttm": 17.1307,
+        "pb_annual": 2.3921,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": -247.12,
+        "current_ratio": 1.9944,
+        "debt_equity": 0,
+        "beta": 1.1111013
+      },
+      "profile": {
+        "name": "Prelude Therapeutics Incorporated",
+        "description": "Prelude Therapeutics is a leading precision oncology company developing innovative medicines in areas of high unmet need for cancer patients. Our pipeline features highly selective KAT6A degraders and mutant selective JAK2V617F JH2 inhibitors – new approaches to clinically validated targets with transformative potential for patients. We are also leveraging our expertise in targeted protein degradation to […]",
+        "industry": "Biotechnology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://preludetx.com",
+        "products_markets": [
+          "Biotechnology",
+          "Therapeutics"
+        ],
+        "source": "Company website"
+      },
+      "themes": [
+        "Biotech & therapeutics"
+      ],
+      "stories": [
+        {
+          "ticker": "PRLD",
+          "company_name": "Prelude Therapeutics Inc",
+          "source": "SEC EDGAR",
+          "title": "Prelude Therapeutics Inc (0001678660) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503436 Size: 524 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503436/0001193125-26-503436-index.htm",
+          "published_at": "2026-12-18T17:17:26-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "d382e70f1cb8",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 54.6,
+          "market_attention_score": 31.8,
+          "signal_score": 66.5
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 61.5,
+          "discovery_score": 46.6
+        }
+      ]
+    },
+    {
+      "ticker": "BHLL",
+      "company_name": "Bunker Hill Silver Corp.",
+      "signal_score": 60.5,
+      "market_attention_score": 27.1,
+      "discovery_score": 49.3,
+      "confidence_score": 79.8,
+      "primary_catalyst": "Bunker Hill Silver Corp. (0001407583) (Filer)",
+      "catalyst_category": "Major contract",
+      "why_it_matters": "5 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:21:23-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 118,
+      "change": {
+        "signal_delta": -7.0,
+        "discovery_delta": -9.5
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 2,
+        "unique_story_clusters": 5
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 18,
+        "corroboration": 5.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.3,
+        "catalyst_strength": 13.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Bunker Hill Mining Corp",
+        "industry": "Metals & Mining",
+        "country": "CA",
+        "exchange": "TORONTO STOCK EXCHANGE",
+        "ipo_date": "2008-09-22",
+        "weburl": "https://bunkerhillmining.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942978038726.png",
+        "market_cap": 86142604.0,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": null,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": 1.3835,
+        "debt_equity": 11.683,
+        "beta": 3.4778178
+      },
+      "profile": {
+        "name": "Bunker Hill Mining Corp",
+        "description": "TSX:BNKR | OTCQB:BHLL | Bunker Hill is a U.S. silver and critical minerals company anchored by the historic Bunker Hill Mine in Idaho’s Silver Valley.",
+        "industry": "Metals & Mining",
+        "country": "CA",
+        "exchange": "TORONTO STOCK EXCHANGE",
+        "website": "https://bunkerhillmining.com/",
+        "products_markets": [
+          "Mining"
+        ],
+        "source": "Company website"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "BHLL",
+          "company_name": "Bunker Hill Silver Corp.",
+          "source": "SEC EDGAR",
+          "title": "Bunker Hill Silver Corp. (0001407583) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057499 Size: 710 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1407583/000149315226057499/0001493152-26-057499-index.htm",
+          "published_at": "2026-12-18T17:21:23-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "b724186f2f00",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-11",
+          "discovery_score": 58.8,
+          "market_attention_score": 30.6,
+          "signal_score": 67.5
+        },
+        {
+          "date": "2026-12-19",
+          "discovery_score": 57.3,
+          "market_attention_score": 31.1,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 60.5,
+          "discovery_score": 49.3
+        }
+      ]
+    },
+    {
+      "ticker": "LIS",
+      "company_name": "LIS Technologies Inc",
+      "signal_score": 60.5,
+      "market_attention_score": 24.3,
+      "discovery_score": 45.9,
+      "confidence_score": 83.8,
+      "primary_catalyst": "LIS Technologies Inc (0001973276) (Filer)",
+      "catalyst_category": "IPO / listing",
+      "why_it_matters": "4 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T22:20:00+00:00",
+      "new_to_radar": true,
+      "days_on_radar": 1,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 3,
+        "unique_story_clusters": 4
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 13,
+        "corroboration": 10.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.2
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.6,
+        "catalyst_strength": 9.8,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "ipo_date": "",
+        "weburl": "",
+        "logo": "",
+        "market_cap": null,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": null,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": null,
+        "debt_equity": null,
+        "beta": null
+      },
+      "profile": {
+        "name": "LIS",
+        "description": "LIS is a publicly traded company.",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "website": "",
+        "products_markets": [],
+        "source": "Structured company profile"
+      },
+      "themes": [
+        "Nuclear & uranium",
+        "Cloud & software"
+      ],
+      "stories": [
+        {
+          "ticker": "LIS",
+          "company_name": "LIS Technologies Inc",
+          "source": "SEC EDGAR",
+          "title": "LIS Technologies Inc (0001973276) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057491 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057491/0001493152-26-057491-index.htm",
+          "published_at": "2026-12-18T17:15:46-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "b79ccdf2fce9",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        },
+        {
+          "ticker": "LIS",
+          "company_name": "LIS Technologies Inc",
+          "source": "Yahoo",
+          "title": "LIS Technologies Announces Closing of its Initial Public Offering",
+          "summary": "LIS Technologies Inc. The Company’s common stock began trading on the Nasdaq Capital Market under the symbol “LIS” on December 16, 2026 Oak Ridge, T.N., Dec. 17, 2026 (GLOBE NEWSWIRE) -- LIS Technologies Inc. (NASDAQ: LIS) (“LIS” or the “Company”), a U.S.-based nuclear fuel technology company advancing its patented, U.S.-origin CRISLA laser-based uranium enrichment platform and associated proprietary capabilities to…",
+          "url": "https://finnhub.io/api/news?id=65651bae2b500c8f1f143f151ef173e06007bb6ac10d226fdc7e0aa42844eea5",
+          "published_at": "2026-12-17T21:00:00+00:00",
+          "sentiment": 0.0,
+          "evidence_type": "Professional reporting",
+          "fingerprint": "0235a3d6ceb0",
+          "display_relevance": 0.62,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 61.9,
+          "market_attention_score": 28.7,
+          "signal_score": 66.0
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 60.5,
+          "discovery_score": 45.9
+        }
+      ]
+    },
+    {
+      "ticker": "CTTH",
+      "company_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+      "signal_score": 60.5,
+      "market_attention_score": 24.9,
+      "discovery_score": 49.3,
+      "confidence_score": 67.8,
+      "primary_catalyst": "CTT PHARMACEUTICAL HOLDINGS, INC. (0001035422) (Filer)",
+      "catalyst_category": "Major contract",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:08:16-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 88,
+      "change": {
+        "signal_delta": 9.5,
+        "discovery_delta": 1.3
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 2,
+        "unique_story_clusters": 2
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 18,
+        "corroboration": 5.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.3,
+        "catalyst_strength": 13.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "CTT Pharmaceutical Holdings Inc",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "OTC MARKETS",
+        "ipo_date": "1997-04-18",
+        "weburl": "https://www.cttpharmaceuticals.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959017226.png",
+        "market_cap": 6151667.0,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": 6.1132,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": 6.1935,
+        "debt_equity": 0,
+        "beta": 0.53753066
+      },
+      "profile": {
+        "name": "CTT Pharmaceutical Holdings Inc",
+        "description": "CTT Pharmaceutical Holdings Inc is a publicly traded company operating in the Pharmaceuticals industry with company information identifying US as its home market.",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "OTC MARKETS",
+        "website": "https://www.cttpharmaceuticals.com/",
+        "products_markets": [
+          "Therapeutics"
+        ],
+        "source": "Structured company profile"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "CTTH",
+          "company_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+          "source": "SEC EDGAR",
+          "title": "CTT PHARMACEUTICAL HOLDINGS, INC. (0001035422) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007634 Size: 126 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226007634/0001477932-26-007634-index.htm",
+          "published_at": "2026-12-18T17:08:16-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "82d2e9418f76",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-10-30",
+          "discovery_score": 48.0,
+          "market_attention_score": 21.8,
+          "signal_score": 51.0
+        },
+        {
+          "date": "2026-12-19",
+          "discovery_score": 57.3,
+          "market_attention_score": 28.9,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 60.5,
+          "discovery_score": 49.3
         }
       ]
     },
     {
       "ticker": "FULC",
       "company_name": "Fulcrum Therapeutics, Inc.",
-      "signal_score": 68.0,
-      "market_attention_score": 28.8,
-      "discovery_score": 62.2,
+      "signal_score": 60.0,
+      "market_attention_score": 24.8,
+      "discovery_score": 50.2,
       "confidence_score": 62,
       "primary_catalyst": "Fulcrum Therapeutics, Inc. (0001680581) (Filer)",
       "catalyst_category": "M&A",
-      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 2.0× the stored baseline.",
+      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 1,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:08:15-05:00",
       "new_to_radar": false,
       "days_on_radar": 122,
       "change": {
-        "signal_delta": 10.4,
-        "discovery_delta": 8.4
+        "signal_delta": 2.4,
+        "discovery_delta": -3.6
       },
       "evidence": {
         "primary_source_count": 1,
@@ -1721,24 +2051,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 20,
         "corroboration": 0.0,
         "source_quality": 10.0,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.0
       },
       "discovery_metrics": {
-        "attention_lift": 12.0,
+        "attention_lift": 0.0,
         "novelty": 19.7,
         "source_breadth": 3.0,
         "catalyst_strength": 15.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.0
       },
       "baseline": {
@@ -1820,30 +2150,30 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 68.0,
-          "discovery_score": 62.2
+          "signal_score": 60.0,
+          "discovery_score": 50.2
         }
       ]
     },
     {
-      "ticker": "BYNOW",
-      "company_name": "byNordic Acquisition Corp",
-      "signal_score": 68.0,
-      "market_attention_score": 28.8,
-      "discovery_score": 62.3,
+      "ticker": "WINVR",
+      "company_name": "WinVest Acquisition Corp.",
+      "signal_score": 60.0,
+      "market_attention_score": 24.8,
+      "discovery_score": 50.5,
       "confidence_score": 62,
-      "primary_catalyst": "byNordic Acquisition Corp (0001801417) (Filer)",
+      "primary_catalyst": "WinVest Acquisition Corp. (0001854463) (Filer)",
       "catalyst_category": "M&A",
-      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 2.0× the stored baseline.",
+      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T16:30:15-05:00",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:06:51-05:00",
       "new_to_radar": false,
-      "days_on_radar": 97,
+      "days_on_radar": 93,
       "change": {
-        "signal_delta": 3.0,
-        "discovery_delta": 3.8
+        "signal_delta": 0.0,
+        "discovery_delta": 0.2
       },
       "evidence": {
         "primary_source_count": 1,
@@ -1852,24 +2182,284 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 20,
         "corroboration": 0.0,
         "source_quality": 10.0,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.0
       },
       "discovery_metrics": {
-        "attention_lift": 12.0,
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.0,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "WinVest Acquisition Corp",
+        "industry": "N/A",
+        "country": "US",
+        "exchange": "OTC MARKETS",
+        "ipo_date": "2021-09-15",
+        "weburl": "",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950811766696.png",
+        "market_cap": 39320000.0,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": 7.9672,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": 0.0125,
+        "debt_equity": 0.2629,
+        "beta": 0.021353396
+      },
+      "profile": {
+        "name": "WinVest Acquisition Corp",
+        "description": "WinVest Acquisition Corp is a publicly traded company operating in the N/A industry with company information identifying US as its home market.",
+        "industry": "N/A",
+        "country": "US",
+        "exchange": "OTC MARKETS",
+        "website": "",
+        "products_markets": [],
+        "source": "Structured company profile"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "WINVR",
+          "company_name": "WinVest Acquisition Corp.",
+          "source": "SEC EDGAR",
+          "title": "WinVest Acquisition Corp. (0001854463) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057474 Size: 269 KB Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226057474/0001493152-26-057474-index.htm",
+          "published_at": "2026-12-18T17:06:51-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "beb68c6445da",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-14",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
+        {
+          "date": "2026-11-15",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-11-16",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-19",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 60.0,
+          "discovery_score": 50.5
+        }
+      ]
+    },
+    {
+      "ticker": "YHNUF",
+      "company_name": "YHN Acquisition I Ltd",
+      "signal_score": 60.0,
+      "market_attention_score": 24.8,
+      "discovery_score": 50.5,
+      "confidence_score": 62,
+      "primary_catalyst": "YHN Acquisition I Ltd (0002020987) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:00:44-05:00",
+      "new_to_radar": true,
+      "days_on_radar": 1,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 1,
+        "unique_story_clusters": 1
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 20,
+        "corroboration": 0.0,
+        "source_quality": 10.0,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.0,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "ipo_date": "",
+        "weburl": "",
+        "logo": "",
+        "market_cap": null,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": null,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": null,
+        "debt_equity": null,
+        "beta": null
+      },
+      "profile": {
+        "name": "YHNUF",
+        "description": "YHNUF is a publicly traded company.",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "website": "",
+        "products_markets": [],
+        "source": "Structured company profile"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "YHNUF",
+          "company_name": "YHN Acquisition I Ltd",
+          "source": "SEC EDGAR",
+          "title": "YHN Acquisition I Ltd (0002020987) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001683168-26-009672 Size: 266 KB Item 1.02: Termination of a Material Definitive Agreement Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 8.01: Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/0001683168-26-009672-index.htm",
+          "published_at": "2026-12-18T17:00:44-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "92c46900b1e8",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 60.0,
+          "discovery_score": 50.5
+        }
+      ]
+    },
+    {
+      "ticker": "BYNOW",
+      "company_name": "byNordic Acquisition Corp",
+      "signal_score": 60.0,
+      "market_attention_score": 24.8,
+      "discovery_score": 50.3,
+      "confidence_score": 62,
+      "primary_catalyst": "byNordic Acquisition Corp (0001801417) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 0.0× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T16:30:15-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 97,
+      "change": {
+        "signal_delta": -5.0,
+        "discovery_delta": -8.2
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 1,
+        "unique_story_clusters": 1
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 20,
+        "corroboration": 0.0,
+        "source_quality": 10.0,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
         "novelty": 19.8,
         "source_breadth": 3.0,
         "catalyst_strength": 15.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.0
       },
       "baseline": {
@@ -1965,669 +2555,24 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 68.0,
-          "discovery_score": 62.3
-        }
-      ]
-    },
-    {
-      "ticker": "SOARW",
-      "company_name": "SOAR AI, Inc.",
-      "signal_score": 67.5,
-      "market_attention_score": 29.9,
-      "discovery_score": 58.8,
-      "confidence_score": 67.8,
-      "primary_catalyst": "SOAR AI, Inc. (0001853070) (Filer)",
-      "catalyst_category": "M&A",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:28:42-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 114,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 2
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 20,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 15.0,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "ipo_date": "",
-        "weburl": "",
-        "logo": "",
-        "market_cap": null,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": null,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": null,
-        "debt_equity": null,
-        "beta": null
-      },
-      "profile": {
-        "name": "SOARW",
-        "description": "SOARW is a publicly traded company.",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "website": "",
-        "products_markets": [],
-        "source": "Structured company profile"
-      },
-      "themes": [
-        "AI infrastructure"
-      ],
-      "stories": [
-        {
-          "ticker": "SOARW",
-          "company_name": "SOAR AI, Inc.",
-          "source": "SEC EDGAR",
-          "title": "SOAR AI, Inc. (0001853070) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057509 Size: 271 KB Item 4.01: Changes in Registrant's Certifying Accountant Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm",
-          "published_at": "2026-12-18T17:28:42-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "774692076fc0",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 58.8,
-          "market_attention_score": 29.9,
-          "signal_score": 67.5
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 67.5,
-          "discovery_score": 58.8
-        }
-      ]
-    },
-    {
-      "ticker": "PRLD",
-      "company_name": "Prelude Therapeutics Inc",
-      "signal_score": 66.5,
-      "market_attention_score": 31.8,
-      "discovery_score": 54.6,
-      "confidence_score": 87.8,
-      "primary_catalyst": "Prelude Therapeutics Inc (0001678660) (Filer)",
-      "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "8 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:17:26-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 121,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 8
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 14,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.6,
-        "catalyst_strength": 10.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": 35000000.0,
-        "market_cap_ratio": 0.0911,
-        "score": 14,
-        "label": "Material",
-        "basis": "Prelude Therapeutics Announces Pricing of $35.0 Million Public Offering",
-        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
-      },
-      "fundamentals": {
-        "name": "Prelude Therapeutics Incorporated",
-        "industry": "Biotechnology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2020-09-25",
-        "weburl": "https://preludetx.com",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950579893386.png",
-        "market_cap": 384339172.8229666,
-        "pe_ttm": null,
-        "ps_ttm": 17.1307,
-        "pb_annual": 2.3921,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": -247.12,
-        "current_ratio": 1.9944,
-        "debt_equity": 0,
-        "beta": 1.1111013
-      },
-      "profile": {
-        "name": "Prelude Therapeutics Incorporated",
-        "description": "Prelude Therapeutics is a leading precision oncology company developing innovative medicines in areas of high unmet need for cancer patients. Our pipeline features highly selective KAT6A degraders and mutant selective JAK2V617F JH2 inhibitors – new approaches to clinically validated targets with transformative potential for patients. We are also leveraging our expertise in targeted protein degradation to […]",
-        "industry": "Biotechnology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://preludetx.com",
-        "products_markets": [
-          "Biotechnology",
-          "Therapeutics"
-        ],
-        "source": "Company website"
-      },
-      "themes": [
-        "Biotech & therapeutics"
-      ],
-      "stories": [
-        {
-          "ticker": "PRLD",
-          "company_name": "Prelude Therapeutics Inc",
-          "source": "SEC EDGAR",
-          "title": "Prelude Therapeutics Inc (0001678660) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503436 Size: 524 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1678660/000119312526503436/0001193125-26-503436-index.htm",
-          "published_at": "2026-12-18T17:17:26-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "d382e70f1cb8",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 62.6,
-          "market_attention_score": 31.4,
-          "signal_score": 67.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 66.5,
-          "discovery_score": 54.6
-        }
-      ]
-    },
-    {
-      "ticker": "LIS",
-      "company_name": "LIS Technologies Inc",
-      "signal_score": 66.0,
-      "market_attention_score": 28.7,
-      "discovery_score": 61.9,
-      "confidence_score": 83.8,
-      "primary_catalyst": "LIS Technologies Inc (0001973276) (Filer)",
-      "catalyst_category": "IPO / listing",
-      "why_it_matters": "4 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
-      "latest_event_at": "2026-12-18T22:20:00+00:00",
-      "new_to_radar": true,
-      "days_on_radar": 1,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 4
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
-        "catalyst_strength": 13,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 16.0,
-        "novelty": 20.0,
-        "source_breadth": 3.6,
-        "catalyst_strength": 9.8,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "ipo_date": "",
-        "weburl": "",
-        "logo": "",
-        "market_cap": null,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": null,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": null,
-        "debt_equity": null,
-        "beta": null
-      },
-      "profile": {
-        "name": "LIS",
-        "description": "LIS is a publicly traded company.",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "website": "",
-        "products_markets": [],
-        "source": "Structured company profile"
-      },
-      "themes": [
-        "Nuclear & uranium",
-        "Cloud & software"
-      ],
-      "stories": [
-        {
-          "ticker": "LIS",
-          "company_name": "LIS Technologies Inc",
-          "source": "SEC EDGAR",
-          "title": "LIS Technologies Inc (0001973276) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057491 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057491/0001493152-26-057491-index.htm",
-          "published_at": "2026-12-18T17:15:46-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "b79ccdf2fce9",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        },
-        {
-          "ticker": "LIS",
-          "company_name": "LIS Technologies Inc",
-          "source": "Yahoo",
-          "title": "LIS Technologies Announces Closing of its Initial Public Offering",
-          "summary": "LIS Technologies Inc. The Company’s common stock began trading on the Nasdaq Capital Market under the symbol “LIS” on December 16, 2026 Oak Ridge, T.N., Dec. 17, 2026 (GLOBE NEWSWIRE) -- LIS Technologies Inc. (NASDAQ: LIS) (“LIS” or the “Company”), a U.S.-based nuclear fuel technology company advancing its patented, U.S.-origin CRISLA laser-based uranium enrichment platform and associated proprietary capabilities to…",
-          "url": "https://finnhub.io/api/news?id=65651bae2b500c8f1f143f151ef173e06007bb6ac10d226fdc7e0aa42844eea5",
-          "published_at": "2026-12-17T21:00:00+00:00",
-          "sentiment": 0.0,
-          "evidence_type": "Professional reporting",
-          "fingerprint": "0235a3d6ceb0",
-          "display_relevance": 0.62,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 61.9,
-          "market_attention_score": 28.7,
-          "signal_score": 66.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 66.0,
-          "discovery_score": 61.9
-        }
-      ]
-    },
-    {
-      "ticker": "BHLL",
-      "company_name": "Bunker Hill Silver Corp.",
-      "signal_score": 65.5,
-      "market_attention_score": 31.1,
-      "discovery_score": 57.3,
-      "confidence_score": 79.8,
-      "primary_catalyst": "Bunker Hill Silver Corp. (0001407583) (Filer)",
-      "catalyst_category": "Major contract",
-      "why_it_matters": "5 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:21:23-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 118,
-      "change": {
-        "signal_delta": -2.0,
-        "discovery_delta": -1.5
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 5
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 18,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 13.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Bunker Hill Mining Corp",
-        "industry": "Metals & Mining",
-        "country": "CA",
-        "exchange": "TORONTO STOCK EXCHANGE",
-        "ipo_date": "2008-09-22",
-        "weburl": "https://bunkerhillmining.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942978038726.png",
-        "market_cap": 86142604.0,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": null,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": 1.3835,
-        "debt_equity": 11.683,
-        "beta": 3.4778178
-      },
-      "profile": {
-        "name": "Bunker Hill Mining Corp",
-        "description": "TSX:BNKR | OTCQB:BHLL | Bunker Hill is a U.S. silver and critical minerals company anchored by the historic Bunker Hill Mine in Idaho’s Silver Valley.",
-        "industry": "Metals & Mining",
-        "country": "CA",
-        "exchange": "TORONTO STOCK EXCHANGE",
-        "website": "https://bunkerhillmining.com/",
-        "products_markets": [
-          "Mining"
-        ],
-        "source": "Company website"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "BHLL",
-          "company_name": "Bunker Hill Silver Corp.",
-          "source": "SEC EDGAR",
-          "title": "Bunker Hill Silver Corp. (0001407583) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057499 Size: 710 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1407583/000149315226057499/0001493152-26-057499-index.htm",
-          "published_at": "2026-12-18T17:21:23-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "b724186f2f00",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-11",
-          "discovery_score": 58.8,
-          "market_attention_score": 30.6,
-          "signal_score": 67.5
-        },
-        {
-          "date": "2026-12-19",
-          "discovery_score": 57.3,
-          "market_attention_score": 31.1,
-          "signal_score": 65.5
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 65.5,
-          "discovery_score": 57.3
-        }
-      ]
-    },
-    {
-      "ticker": "CTTH",
-      "company_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
-      "signal_score": 65.5,
-      "market_attention_score": 28.9,
-      "discovery_score": 57.3,
-      "confidence_score": 67.8,
-      "primary_catalyst": "CTT PHARMACEUTICAL HOLDINGS, INC. (0001035422) (Filer)",
-      "catalyst_category": "Major contract",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:08:16-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 88,
-      "change": {
-        "signal_delta": 14.5,
-        "discovery_delta": 9.3
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 2
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 18,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 13.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "CTT Pharmaceutical Holdings Inc",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "OTC MARKETS",
-        "ipo_date": "1997-04-18",
-        "weburl": "https://www.cttpharmaceuticals.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959017226.png",
-        "market_cap": 6151667.0,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": 6.1132,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": 6.1935,
-        "debt_equity": 0,
-        "beta": 0.53753066
-      },
-      "profile": {
-        "name": "CTT Pharmaceutical Holdings Inc",
-        "description": "CTT Pharmaceutical Holdings Inc is a publicly traded company operating in the Pharmaceuticals industry with company information identifying US as its home market.",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "OTC MARKETS",
-        "website": "https://www.cttpharmaceuticals.com/",
-        "products_markets": [
-          "Therapeutics"
-        ],
-        "source": "Structured company profile"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "CTTH",
-          "company_name": "CTT PHARMACEUTICAL HOLDINGS, INC.",
-          "source": "SEC EDGAR",
-          "title": "CTT PHARMACEUTICAL HOLDINGS, INC. (0001035422) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001477932-26-007634 Size: 126 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226007634/0001477932-26-007634-index.htm",
-          "published_at": "2026-12-18T17:08:16-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "82d2e9418f76",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-10-30",
-          "discovery_score": 48.0,
-          "market_attention_score": 21.8,
-          "signal_score": 51.0
-        },
-        {
-          "date": "2026-12-19",
-          "discovery_score": 65.3,
-          "market_attention_score": 29.3,
-          "signal_score": 66.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 65.5,
-          "discovery_score": 57.3
+          "signal_score": 60.0,
+          "discovery_score": 50.3
         }
       ]
     },
     {
       "ticker": "CPRT",
       "company_name": "COPART INC",
-      "signal_score": 65.0,
-      "market_attention_score": 27.4,
-      "discovery_score": 61.1,
+      "signal_score": 59.5,
+      "market_attention_score": 23.1,
+      "discovery_score": 45.1,
       "confidence_score": 79.8,
       "primary_catalyst": "COPART INC (0000900075) (Filer)",
       "catalyst_category": "Capacity expansion",
       "why_it_matters": "3 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T22:20:00+00:00",
       "new_to_radar": false,
       "days_on_radar": 124,
@@ -2642,24 +2587,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 12,
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
-        "attention_lift": 16.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.6,
         "catalyst_strength": 9.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -2745,429 +2690,30 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 65.0,
-          "discovery_score": 61.1
-        }
-      ]
-    },
-    {
-      "ticker": "WINVR",
-      "company_name": "WinVest Acquisition Corp.",
-      "signal_score": 65.0,
-      "market_attention_score": 28.8,
-      "discovery_score": 58.5,
-      "confidence_score": 62,
-      "primary_catalyst": "WinVest Acquisition Corp. (0001854463) (Filer)",
-      "catalyst_category": "M&A",
-      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:06:51-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 93,
-      "change": {
-        "signal_delta": 5.0,
-        "discovery_delta": 8.2
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 20,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.0,
-        "catalyst_strength": 15.0,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "WinVest Acquisition Corp",
-        "industry": "N/A",
-        "country": "US",
-        "exchange": "OTC MARKETS",
-        "ipo_date": "2021-09-15",
-        "weburl": "",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950811766696.png",
-        "market_cap": 39320000.0,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": 7.9672,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": 0.0125,
-        "debt_equity": 0.2629,
-        "beta": 0.021353396
-      },
-      "profile": {
-        "name": "WinVest Acquisition Corp",
-        "description": "WinVest Acquisition Corp is a publicly traded company operating in the N/A industry with company information identifying US as its home market.",
-        "industry": "N/A",
-        "country": "US",
-        "exchange": "OTC MARKETS",
-        "website": "",
-        "products_markets": [],
-        "source": "Structured company profile"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "WINVR",
-          "company_name": "WinVest Acquisition Corp.",
-          "source": "SEC EDGAR",
-          "title": "WinVest Acquisition Corp. (0001854463) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057474 Size: 269 KB Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant",
-          "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226057474/0001493152-26-057474-index.htm",
-          "published_at": "2026-12-18T17:06:51-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "beb68c6445da",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-14",
-          "discovery_score": 58.5,
-          "market_attention_score": 28.8,
-          "signal_score": 65.0
-        },
-        {
-          "date": "2026-11-15",
-          "discovery_score": 50.3,
-          "market_attention_score": 24.8,
-          "signal_score": 60.0
-        },
-        {
-          "date": "2026-11-16",
-          "discovery_score": 50.3,
-          "market_attention_score": 24.8,
-          "signal_score": 60.0
-        },
-        {
-          "date": "2026-12-19",
-          "discovery_score": 58.5,
-          "market_attention_score": 28.8,
-          "signal_score": 65.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 65.0,
-          "discovery_score": 58.5
-        }
-      ]
-    },
-    {
-      "ticker": "YHNUF",
-      "company_name": "YHN Acquisition I Ltd",
-      "signal_score": 65.0,
-      "market_attention_score": 28.8,
-      "discovery_score": 58.5,
-      "confidence_score": 62,
-      "primary_catalyst": "YHN Acquisition I Ltd (0002020987) (Filer)",
-      "catalyst_category": "M&A",
-      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:00:44-05:00",
-      "new_to_radar": true,
-      "days_on_radar": 1,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 20,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.0,
-        "catalyst_strength": 15.0,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "ipo_date": "",
-        "weburl": "",
-        "logo": "",
-        "market_cap": null,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": null,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": null,
-        "debt_equity": null,
-        "beta": null
-      },
-      "profile": {
-        "name": "YHNUF",
-        "description": "YHNUF is a publicly traded company.",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "website": "",
-        "products_markets": [],
-        "source": "Structured company profile"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "YHNUF",
-          "company_name": "YHN Acquisition I Ltd",
-          "source": "SEC EDGAR",
-          "title": "YHN Acquisition I Ltd (0002020987) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001683168-26-009672 Size: 266 KB Item 1.02: Termination of a Material Definitive Agreement Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 8.01: Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/0001683168-26-009672-index.htm",
-          "published_at": "2026-12-18T17:00:44-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "92c46900b1e8",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 58.5,
-          "market_attention_score": 28.8,
-          "signal_score": 65.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 65.0,
-          "discovery_score": 58.5
-        }
-      ]
-    },
-    {
-      "ticker": "INGM",
-      "company_name": "Ingram Micro Holding Corp",
-      "signal_score": 62.5,
-      "market_attention_score": 27.4,
-      "discovery_score": 56.6,
-      "confidence_score": 75.8,
-      "primary_catalyst": "Ingram Micro Holding Corp (0001897762) (Filer)",
-      "catalyst_category": "Partnership",
-      "why_it_matters": "4 unique credible information items from 2 independent sources. Coverage is 2.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T16:30:37-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 124,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 4
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
-        "catalyst_strength": 12,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 12.0,
-        "novelty": 19.8,
-        "source_breadth": 3.3,
-        "catalyst_strength": 9.0,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Ingram Micro Holding Corporation",
-        "industry": "Electrical Equipment",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "2024-10-24",
-        "weburl": "https://www.ingrammicro.com",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950842253586.png",
-        "market_cap": 6287434437.510303,
-        "pe_ttm": 13.2259,
-        "ps_ttm": 0.1043,
-        "pb_annual": 1.2195,
-        "revenue_growth_ttm_yoy": 14.83,
-        "eps_growth_ttm_yoy": 60.64,
-        "gross_margin_ttm": 6.57,
-        "net_margin_ttm": 0.79,
-        "current_ratio": 1.3333,
-        "debt_equity": 0.7531,
-        "beta": 1.1482816
-      },
-      "profile": {
-        "name": "Ingram Micro Holding Corporation",
-        "description": "Ingram Micro is redefining distribution to maximize value and efficiencies, becoming one of the first in distribution to transform legacy processes.",
-        "industry": "Electrical Equipment",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "website": "https://www.ingrammicro.com",
-        "products_markets": [],
-        "source": "Company website"
-      },
-      "themes": [
-        "AI infrastructure",
-        "Cybersecurity",
-        "Cloud & software"
-      ],
-      "stories": [
-        {
-          "ticker": "INGM",
-          "company_name": "Ingram Micro Holding Corp",
-          "source": "SEC EDGAR",
-          "title": "Ingram Micro Holding Corp (0001897762) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503321 Size: 139 KB Item 8.01: Other Events",
-          "url": "https://www.sec.gov/Archives/edgar/data/1897762/000119312526503321/0001193125-26-503321-index.htm",
-          "published_at": "2026-12-18T16:30:37-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "19a2721e17c7",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        },
-        {
-          "ticker": "INGM",
-          "company_name": "Ingram Micro Holding Corp",
-          "source": "Yahoo",
-          "title": "Ingram Micro Holding (INGM) Broadens AI Offering For Small Business Customers",
-          "summary": "Ingram Micro Holding (NYSE: INGM) expanded its partnership with Google Cloud to support AI adoption for small and medium-sized businesses globally. The collaboration aims to integrate Google Cloud AI services, including Gemini, into Ingram Micro's Xvantage platform for channel partners and SMB clients. Ingram Micro plans to use the broadened relationship to package Google Cloud AI tools for resellers that target non…",
-          "url": "https://finnhub.io/api/news?id=088d98707f768c836c53ae66490ba0c916c51325670f36b3ed36024d653db25f",
-          "published_at": "2026-12-16T01:14:34+00:00",
-          "sentiment": 0.0,
-          "evidence_type": "Professional reporting",
-          "fingerprint": "43ffc23bd5b3",
-          "display_relevance": 0.62,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 56.6,
-          "market_attention_score": 27.4,
-          "signal_score": 62.5
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 62.5,
-          "discovery_score": 56.6
+          "signal_score": 59.5,
+          "discovery_score": 45.1
         }
       ]
     },
     {
       "ticker": "FFR",
       "company_name": "FF EAI Robotics Ecosystem Inc.",
-      "signal_score": 61.0,
-      "market_attention_score": 26.8,
-      "discovery_score": 61.5,
+      "signal_score": 55.5,
+      "market_attention_score": 22.4,
+      "discovery_score": 45.5,
       "confidence_score": 67.8,
       "primary_catalyst": "FF EAI Robotics Ecosystem Inc. (0001460702) (Filer)",
       "catalyst_category": "IPO / listing",
       "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T21:05:00+00:00",
       "new_to_radar": false,
       "days_on_radar": 80,
       "change": {
-        "signal_delta": -7.0,
-        "discovery_delta": -5.3
+        "signal_delta": -12.5,
+        "discovery_delta": -21.3
       },
       "evidence": {
         "primary_source_count": 1,
@@ -3176,24 +2722,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 13,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 16.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.3,
         "catalyst_strength": 9.8,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -3274,30 +2820,30 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 61.0,
-          "discovery_score": 61.5
+          "signal_score": 55.5,
+          "discovery_score": 45.5
         }
       ]
     },
     {
       "ticker": "KULR",
       "company_name": "KULR Technology Group, Inc.",
-      "signal_score": 59.5,
-      "market_attention_score": 25.9,
-      "discovery_score": 52.8,
+      "signal_score": 54.5,
+      "market_attention_score": 21.9,
+      "discovery_score": 44.8,
       "confidence_score": 67.8,
       "primary_catalyst": "KULR Technology Group, Inc. (0001662684) (Filer)",
       "catalyst_category": "Capacity expansion",
       "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:25:27-05:00",
       "new_to_radar": false,
       "days_on_radar": 100,
       "change": {
-        "signal_delta": -17.1,
-        "discovery_delta": -8.9
+        "signal_delta": -22.1,
+        "discovery_delta": -16.9
       },
       "evidence": {
         "primary_source_count": 1,
@@ -3306,24 +2852,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 12,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.3,
         "catalyst_strength": 9.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -3411,30 +2957,216 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 59.5,
-          "discovery_score": 52.8
+          "signal_score": 54.5,
+          "discovery_score": 44.8
+        }
+      ]
+    },
+    {
+      "ticker": "TELO",
+      "company_name": "Telomir Pharmaceuticals, Inc.",
+      "signal_score": 53.0,
+      "market_attention_score": 21.2,
+      "discovery_score": 45.2,
+      "confidence_score": 62,
+      "primary_catalyst": "Telomir Pharmaceuticals, Inc. (0001971532) (Filer)",
+      "catalyst_category": "IPO / listing",
+      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T16:45:27-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 97,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 1,
+        "unique_story_clusters": 1
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 13,
+        "corroboration": 0.0,
+        "source_quality": 10.0,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.0,
+        "catalyst_strength": 9.8,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {},
+      "profile": {},
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "TELO",
+          "company_name": "Telomir Pharmaceuticals, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Telomir Pharmaceuticals, Inc. (0001971532) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057437 Size: 197 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1971532/000149315226057437/0001493152-26-057437-index.htm",
+          "published_at": "2026-12-18T16:45:27-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "d1c4ecf818f8",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 53.2,
+          "market_attention_score": 25.2,
+          "signal_score": 58.0
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 53.0,
+          "discovery_score": 45.2
+        }
+      ]
+    },
+    {
+      "ticker": "ABOS",
+      "company_name": "Acumen Pharmaceuticals, Inc.",
+      "signal_score": 53.0,
+      "market_attention_score": 21.2,
+      "discovery_score": 45.2,
+      "confidence_score": 62,
+      "primary_catalyst": "Acumen Pharmaceuticals, Inc. (0001576885) (Filer)",
+      "catalyst_category": "IPO / listing",
+      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T16:18:52-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 100,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 1,
+        "unique_story_clusters": 1
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 13,
+        "corroboration": 0.0,
+        "source_quality": 10.0,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.0,
+        "catalyst_strength": 9.8,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {},
+      "profile": {},
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "ABOS",
+          "company_name": "Acumen Pharmaceuticals, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Acumen Pharmaceuticals, Inc. (0001576885) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080412 Size: 4 MB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/0001628280-26-080412-index.htm",
+          "published_at": "2026-12-18T16:18:52-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "1b001ca1aaa7",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "discovery_score": 53.2,
+          "market_attention_score": 25.2,
+          "signal_score": 58.0
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 53.0,
+          "discovery_score": 45.2
         }
       ]
     },
     {
       "ticker": "FGCPP",
       "company_name": "FG Communities Holdings Inc.",
-      "signal_score": 59.5,
-      "market_attention_score": 24.4,
-      "discovery_score": 53.5,
+      "signal_score": 51.5,
+      "market_attention_score": 20.4,
+      "discovery_score": 41.5,
       "confidence_score": 67.8,
       "primary_catalyst": "FG Communities Holdings Inc. (0001591890) (Filer)",
       "catalyst_category": "Capital return",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 2.0× the stored baseline.",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:14:16-05:00",
       "new_to_radar": false,
       "days_on_radar": 66,
       "change": {
-        "signal_delta": -11.0,
-        "discovery_delta": -8.5
+        "signal_delta": -19.0,
+        "discovery_delta": -20.5
       },
       "evidence": {
         "primary_source_count": 1,
@@ -3443,24 +3175,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 9,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 12.0,
+        "attention_lift": 0.0,
         "novelty": 19.0,
         "source_breadth": 3.3,
         "catalyst_strength": 6.8,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -3552,210 +3284,24 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 59.5,
-          "discovery_score": 53.5
-        }
-      ]
-    },
-    {
-      "ticker": "TELO",
-      "company_name": "Telomir Pharmaceuticals, Inc.",
-      "signal_score": 58.0,
-      "market_attention_score": 25.2,
-      "discovery_score": 53.2,
-      "confidence_score": 62,
-      "primary_catalyst": "Telomir Pharmaceuticals, Inc. (0001971532) (Filer)",
-      "catalyst_category": "IPO / listing",
-      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T16:45:27-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 97,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 13,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.0,
-        "catalyst_strength": 9.8,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {},
-      "profile": {},
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "TELO",
-          "company_name": "Telomir Pharmaceuticals, Inc.",
-          "source": "SEC EDGAR",
-          "title": "Telomir Pharmaceuticals, Inc. (0001971532) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057437 Size: 197 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1971532/000149315226057437/0001493152-26-057437-index.htm",
-          "published_at": "2026-12-18T16:45:27-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "d1c4ecf818f8",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 53.2,
-          "market_attention_score": 25.2,
-          "signal_score": 58.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 58.0,
-          "discovery_score": 53.2
-        }
-      ]
-    },
-    {
-      "ticker": "ABOS",
-      "company_name": "Acumen Pharmaceuticals, Inc.",
-      "signal_score": 58.0,
-      "market_attention_score": 25.2,
-      "discovery_score": 53.2,
-      "confidence_score": 62,
-      "primary_catalyst": "Acumen Pharmaceuticals, Inc. (0001576885) (Filer)",
-      "catalyst_category": "IPO / listing",
-      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T16:18:52-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 100,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 13,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.0,
-        "catalyst_strength": 9.8,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {},
-      "profile": {},
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "ABOS",
-          "company_name": "Acumen Pharmaceuticals, Inc.",
-          "source": "SEC EDGAR",
-          "title": "Acumen Pharmaceuticals, Inc. (0001576885) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001628280-26-080412 Size: 4 MB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1576885/000162828026080412/0001628280-26-080412-index.htm",
-          "published_at": "2026-12-18T16:18:52-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "1b001ca1aaa7",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 53.2,
-          "market_attention_score": 25.2,
-          "signal_score": 58.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 58.0,
-          "discovery_score": 53.2
+          "signal_score": 51.5,
+          "discovery_score": 41.5
         }
       ]
     },
     {
       "ticker": "PLBY",
       "company_name": "Playboy, Inc.",
-      "signal_score": 56.5,
-      "market_attention_score": 22.9,
-      "discovery_score": 52.1,
+      "signal_score": 48.5,
+      "market_attention_score": 18.9,
+      "discovery_score": 40.1,
       "confidence_score": 67.8,
       "primary_catalyst": "Playboy, Inc. (0001803914) (Filer)",
       "catalyst_category": "Other material development",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 2.0× the stored baseline.",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
+      "attention_status": "Normal",
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:19:06-05:00",
       "new_to_radar": false,
       "days_on_radar": 109,
@@ -3770,24 +3316,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 6,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 12.0,
+        "attention_lift": 0.0,
         "novelty": 19.8,
         "source_breadth": 3.3,
         "catalyst_strength": 4.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -3831,349 +3377,24 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 56.5,
-          "discovery_score": 52.1
-        }
-      ]
-    },
-    {
-      "ticker": "KUST",
-      "company_name": "KUSTOM ENTERTAINMENT, INC.",
-      "signal_score": 54.0,
-      "market_attention_score": 21.8,
-      "discovery_score": 51.8,
-      "confidence_score": 62,
-      "primary_catalyst": "KUSTOM ENTERTAINMENT, INC. (0001342958) (Filer)",
-      "catalyst_category": "Other material development",
-      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 2.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:00:40-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 110,
-      "change": {
-        "signal_delta": -1.5,
-        "discovery_delta": 6.4
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
-        "catalyst_strength": 6,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 12.0,
-        "novelty": 19.8,
-        "source_breadth": 3.0,
-        "catalyst_strength": 4.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Kustom Entertainment Inc",
-        "industry": "Electrical Equipment",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2005-02-22",
-        "weburl": "https://www.digitalallyinc.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DGLY.png",
-        "market_cap": 1477695.0129655383,
-        "pe_ttm": null,
-        "ps_ttm": 0.1191,
-        "pb_annual": 0.2953,
-        "revenue_growth_ttm_yoy": -35.04,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": -2.93,
-        "net_margin_ttm": -65.17,
-        "current_ratio": 0.858,
-        "debt_equity": 0.2927,
-        "beta": 1.4035052
-      },
-      "profile": {
-        "name": "Kustom Entertainment Inc",
-        "description": "Explore Digital Ally body cameras, in-car video systems, fleet video management, and event security solutions. Contact our sales and support team.",
-        "industry": "Electrical Equipment",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.digitalallyinc.com/",
-        "products_markets": [],
-        "source": "Company website"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "KUST",
-          "company_name": "KUSTOM ENTERTAINMENT, INC.",
-          "source": "SEC EDGAR",
-          "title": "KUSTOM ENTERTAINMENT, INC. (0001342958) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001493152-26-057459 Size: 254 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1342958/000149315226057459/0001493152-26-057459-index.htm",
-          "published_at": "2026-12-18T17:00:40-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "e2734792f6cf",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-06",
-          "discovery_score": 45.4,
-          "market_attention_score": 22.4,
-          "signal_score": 55.5
-        },
-        {
-          "date": "2026-12-07",
-          "discovery_score": 45.4,
-          "market_attention_score": 22.4,
-          "signal_score": 55.5
-        },
-        {
-          "date": "2026-12-19",
-          "discovery_score": 51.8,
-          "market_attention_score": 21.8,
-          "signal_score": 54.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 54.0,
-          "discovery_score": 51.8
-        }
-      ]
-    },
-    {
-      "ticker": "CFTR-PA",
-      "company_name": "Cantor Fitzgerald Income Trust, Inc.",
-      "signal_score": 54.0,
-      "market_attention_score": 21.8,
-      "discovery_score": 51.7,
-      "confidence_score": 62,
-      "primary_catalyst": "Cantor Fitzgerald Income Trust, Inc. (0001666244) (Filer)",
-      "catalyst_category": "Other material development",
-      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 2.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T17:00:16-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 78,
-      "change": {
-        "signal_delta": 3.0,
-        "discovery_delta": 3.7
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
-        "catalyst_strength": 6,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 12.0,
-        "novelty": 19.7,
-        "source_breadth": 3.0,
-        "catalyst_strength": 4.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.13,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {},
-      "profile": {},
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "CFTR-PA",
-          "company_name": "Cantor Fitzgerald Income Trust, Inc.",
-          "source": "SEC EDGAR",
-          "title": "Cantor Fitzgerald Income Trust, Inc. (0001666244) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503386 Size: 155 KB Item 1.01: Entry into a Material Definitive Agreement",
-          "url": "https://www.sec.gov/Archives/edgar/data/1666244/000119312526503386/0001193125-26-503386-index.htm",
-          "published_at": "2026-12-18T17:00:16-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "2a670ecb67aa",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-04",
-          "discovery_score": 48.0,
-          "market_attention_score": 21.8,
-          "signal_score": 51.0
-        },
-        {
-          "date": "2026-12-19",
-          "discovery_score": 51.7,
-          "market_attention_score": 21.8,
-          "signal_score": 54.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 54.0,
-          "discovery_score": 51.7
-        }
-      ]
-    },
-    {
-      "ticker": "WHR-PA",
-      "company_name": "WHIRLPOOL CORP /DE/",
-      "signal_score": 54.0,
-      "market_attention_score": 21.8,
-      "discovery_score": 51.8,
-      "confidence_score": 62,
-      "primary_catalyst": "WHIRLPOOL CORP /DE/ (0000106640) (Filer)",
-      "catalyst_category": "Other material development",
-      "why_it_matters": "1 unique credible information item from 1 independent source. Coverage is 2.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-18T16:15:32-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 61,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
-        "catalyst_strength": 6,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 12.0,
-        "novelty": 19.8,
-        "source_breadth": 3.0,
-        "catalyst_strength": 4.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {},
-      "profile": {},
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "WHR-PA",
-          "company_name": "WHIRLPOOL CORP /DE/",
-          "source": "SEC EDGAR",
-          "title": "WHIRLPOOL CORP /DE/ (0000106640) (Filer)",
-          "summary": "Filed: 2026-12-18 AccNo: 0000106640-26-000080 Size: 197 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/106640/000010664026000080/0000106640-26-000080-index.htm",
-          "published_at": "2026-12-18T16:15:32-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "1883ab7662c8",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-19",
-          "discovery_score": 51.8,
-          "market_attention_score": 21.8,
-          "signal_score": 54.0
-        },
-        {
-          "date": "2026-12-19",
-          "signal_score": 54.0,
-          "discovery_score": 51.8
+          "signal_score": 48.5,
+          "discovery_score": 40.1
         }
       ]
     },
     {
       "ticker": "DRTTF",
       "company_name": "DIRTT ENVIRONMENTAL SOLUTIONS LTD",
-      "signal_score": 53.5,
-      "market_attention_score": 22.9,
-      "discovery_score": 48.3,
+      "signal_score": 48.5,
+      "market_attention_score": 18.9,
+      "discovery_score": 40.3,
       "confidence_score": 67.8,
       "primary_catalyst": "DIRTT ENVIRONMENTAL SOLUTIONS LTD (0001340476) (Filer)",
       "catalyst_category": "Other material development",
       "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:15:14-05:00",
       "new_to_radar": false,
       "days_on_radar": 88,
@@ -4188,24 +3409,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 6,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.3,
         "catalyst_strength": 4.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -4249,24 +3470,24 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 53.5,
-          "discovery_score": 48.3
+          "signal_score": 48.5,
+          "discovery_score": 40.3
         }
       ]
     },
     {
       "ticker": "RTB",
       "company_name": "RTB Digital, Inc.",
-      "signal_score": 53.5,
-      "market_attention_score": 22.9,
-      "discovery_score": 48.3,
+      "signal_score": 48.5,
+      "market_attention_score": 18.9,
+      "discovery_score": 40.3,
       "confidence_score": 67.8,
       "primary_catalyst": "RTB Digital, Inc. (0001419275) (Filer)",
       "catalyst_category": "Other material development",
       "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:05:28-05:00",
       "new_to_radar": false,
       "days_on_radar": 123,
@@ -4281,24 +3502,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 6,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.3,
         "catalyst_strength": 4.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -4371,24 +3592,153 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 53.5,
-          "discovery_score": 48.3
+          "signal_score": 48.5,
+          "discovery_score": 40.3
+        }
+      ]
+    },
+    {
+      "ticker": "DARE",
+      "company_name": "Dare Bioscience, Inc.",
+      "signal_score": 48.5,
+      "market_attention_score": 18.9,
+      "discovery_score": 40.3,
+      "confidence_score": 67.8,
+      "primary_catalyst": "Dare Bioscience, Inc. (0001401914) (Filer)",
+      "catalyst_category": "Other material development",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:05:57+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 117,
+      "change": {
+        "signal_delta": -12.0,
+        "discovery_delta": -8.8
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 2,
+        "unique_story_clusters": 2
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 6,
+        "corroboration": 5.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.3,
+        "catalyst_strength": 4.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.1
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Dare Bioscience Inc",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2014-04-10",
+        "weburl": "https://www.darebioscience.com",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DARE.png",
+        "market_cap": 9373302.003772791,
+        "pe_ttm": null,
+        "ps_ttm": 6.2743,
+        "pb_annual": 9.7017,
+        "revenue_growth_ttm_yoy": 4996.86,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": 26.42,
+        "net_margin_ttm": -749.82,
+        "current_ratio": 1.1426,
+        "debt_equity": 2.4248,
+        "beta": 1.2453115
+      },
+      "profile": {
+        "name": "Dare Bioscience Inc",
+        "description": "At Daré Bioscience, women’s health is our mission. From clinical trials and non-hormonal contraception to therapies for menopause and vaginal dryness to vaginal health, our research is evidence-based and built exclusively for women.",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.darebioscience.com",
+        "products_markets": [
+          "Therapeutics"
+        ],
+        "source": "Company website"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "DARE",
+          "company_name": "Dare Bioscience, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Dare Bioscience, Inc. (0001401914) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001401914-26-000062 Size: 162 KB Item 8.01: Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1401914/000140191426000062/0001401914-26-000062-index.htm",
+          "published_at": "2026-12-18T17:05:12-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "265d475394a6",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-25",
+          "discovery_score": 57.3,
+          "market_attention_score": 28.9,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-11-26",
+          "discovery_score": 49.1,
+          "market_attention_score": 24.9,
+          "signal_score": 60.5
+        },
+        {
+          "date": "2026-12-19",
+          "signal_score": 48.5,
+          "discovery_score": 40.3
         }
       ]
     },
     {
       "ticker": "ADIS",
       "company_name": "Aedis Energy Inc.",
-      "signal_score": 51.0,
-      "market_attention_score": 21.8,
-      "discovery_score": 48.0,
+      "signal_score": 46.0,
+      "market_attention_score": 17.8,
+      "discovery_score": 40.0,
       "confidence_score": 62,
       "primary_catalyst": "Aedis Energy Inc. (0001883984) (Filer)",
       "catalyst_category": "Other material development",
       "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-18T17:26:24-05:00",
       "new_to_radar": true,
       "days_on_radar": 1,
@@ -4403,24 +3753,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
+        "coverage_acceleration": 0.0,
         "catalyst_strength": 6,
         "corroboration": 0.0,
         "source_quality": 10.0,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.0
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
+        "attention_lift": 0.0,
         "novelty": 20.0,
         "source_breadth": 3.0,
         "catalyst_strength": 4.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.0
       },
       "baseline": {
@@ -4464,8 +3814,182 @@
         },
         {
           "date": "2026-12-19",
-          "signal_score": 51.0,
-          "discovery_score": 48.0
+          "signal_score": 46.0,
+          "discovery_score": 40.0
+        }
+      ]
+    },
+    {
+      "ticker": "OXSQG",
+      "company_name": "Oxford Square Capital Corp.",
+      "signal_score": 46.0,
+      "market_attention_score": 17.8,
+      "discovery_score": 40.0,
+      "confidence_score": 62,
+      "primary_catalyst": "Oxford Square Capital Corp. (0001259429) (Filer)",
+      "catalyst_category": "Other material development",
+      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:19:59-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 96,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 1,
+        "unique_story_clusters": 1
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 6,
+        "corroboration": 0.0,
+        "source_quality": 10.0,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.0,
+        "catalyst_strength": 4.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {},
+      "profile": {},
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "OXSQG",
+          "company_name": "Oxford Square Capital Corp.",
+          "source": "SEC EDGAR",
+          "title": "Oxford Square Capital Corp. (0001259429) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001213900-26-130998 Size: 248 KB Item 8.01: Other Events",
+          "url": "https://www.sec.gov/Archives/edgar/data/1259429/000121390026130998/0001213900-26-130998-index.htm",
+          "published_at": "2026-12-18T17:19:59-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "5929afa12947",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "signal_score": 46.0,
+          "discovery_score": 40.0
+        }
+      ]
+    },
+    {
+      "ticker": "HCTI",
+      "company_name": "Healthcare Triangle, Inc.",
+      "signal_score": 46.0,
+      "market_attention_score": 17.8,
+      "discovery_score": 40.0,
+      "confidence_score": 62,
+      "primary_catalyst": "Healthcare Triangle, Inc. (0001839285) (Filer)",
+      "catalyst_category": "Other material development",
+      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 0,
+      "latest_event_at": "2026-12-18T17:15:23-05:00",
+      "new_to_radar": false,
+      "days_on_radar": 103,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 1,
+        "unique_story_clusters": 1
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 6,
+        "corroboration": 0.0,
+        "source_quality": 10.0,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 20.0,
+        "source_breadth": 3.0,
+        "catalyst_strength": 4.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
+        "weighted_source_breadth": 1.0
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {},
+      "profile": {},
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "HCTI",
+          "company_name": "Healthcare Triangle, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Healthcare Triangle, Inc. (0001839285) (Filer)",
+          "summary": "Filed: 2026-12-18 AccNo: 0001213900-26-130992 Size: 190 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/1839285/000121390026130992/0001213900-26-130992-index.htm",
+          "published_at": "2026-12-18T17:15:23-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "bb8ca1dec780",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "signal_score": 46.0,
+          "discovery_score": 40.0
         }
       ]
     }
