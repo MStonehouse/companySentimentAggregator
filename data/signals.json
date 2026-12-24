@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T01:36:08.865248+00:00",
+    "generated_at": "2026-12-24T19:36:00.831811+00:00",
     "companies_scanned": 74,
     "sources_enabled": {
       "sec_edgar": true,
@@ -17,15 +17,19 @@
   },
   "rankings": {
     "market_leaders": [
-      "GSHD",
       "WYFI",
-      "IONS",
-      "CGC",
+      "CTXR",
       "CMRC",
-      "CLDWW",
       "MIRA",
+      "GSHD",
+      "CGC",
+      "CTOR",
+      "IONS",
+      "CLDWW",
+      "FFAI",
+      "DJCO",
+      "CABO",
       "LGCY",
-      "NCPLW",
       "NMPAR",
       "DMAAR",
       "KACQ-UN",
@@ -33,69 +37,65 @@
       "GTN-A",
       "XAIR",
       "SCATR",
-      "DJCO",
-      "FFAI",
-      "KAPA",
-      "CABO",
-      "DTSS",
+      "NCPLW",
       "ZVIA",
+      "KAPA",
+      "DTSS",
+      "BTBT",
+      "RIME",
       "OGEN",
       "BGDE",
       "SUIG",
-      "RIME",
-      "BTCS",
-      "CVRX",
-      "CTOR",
-      "CTXR"
+      "BTCS"
     ],
     "emerging_signals": [
-      "GSHD",
-      "NCPLW",
-      "DJCO",
-      "FFAI",
       "CMRC",
-      "IONS",
       "CTXR",
+      "GSHD",
+      "DJCO",
       "MIRA",
+      "WYFI",
+      "ZVIA",
+      "FFAI",
+      "CGC",
+      "NCPLW",
+      "CTOR",
       "CLDWW",
       "NMPAR",
       "KACQ-UN",
       "SGST",
-      "ZVIA",
+      "RIME",
       "OGEN",
       "CABO",
-      "CGC",
       "KAPA",
       "DMAAR",
       "GTN-A",
       "XAIR",
       "SCATR",
-      "WYFI",
+      "IONS",
       "LGCY",
       "BGDE",
-      "CTOR",
+      "BTBT",
+      "CLW",
       "ADT",
-      "SUIG",
-      "RIME",
-      "BTCS",
-      "CVRX"
+      "SUIG"
     ]
   },
   "briefing": {
     "new_emerging": [
-      "GSHD",
-      "NCPLW",
-      "DJCO",
-      "FFAI",
       "CMRC",
-      "IONS",
       "CTXR",
-      "MIRA"
+      "GSHD",
+      "DJCO",
+      "MIRA",
+      "WYFI",
+      "ZVIA",
+      "FFAI"
     ],
     "accelerating": [
       {
         "ticker": "FFAI",
-        "delta": 22.5
+        "delta": 24.3
       },
       {
         "ticker": "CLDWW",
@@ -110,34 +110,14 @@
     ],
     "major_catalysts": [
       {
-        "ticker": "GSHD",
-        "category": "Government funding",
-        "headline": "Goosehead Insurance, Inc. (0001726978) (Filer)"
-      },
-      {
-        "ticker": "IONS",
-        "category": "Major contract",
-        "headline": "IONIS PHARMACEUTICALS INC (0000874015) (Filer)"
-      },
-      {
-        "ticker": "CLDWW",
-        "category": "Regulatory / FDA",
-        "headline": "Calidi Biotherapeutics, Inc. (0001855485) (Filer)"
-      },
-      {
-        "ticker": "CGC",
-        "category": "M&A",
-        "headline": "Canopy Growth Corp (0001737927) (Filer)"
-      },
-      {
-        "ticker": "NCPLW",
-        "category": "Government funding",
-        "headline": "Netcapital Inc. (0001414767) (Filer)"
-      },
-      {
         "ticker": "MIRA",
-        "category": "Regulatory / FDA",
+        "category": "M&A",
         "headline": "MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)"
+      },
+      {
+        "ticker": "WYFI",
+        "category": "M&A",
+        "headline": "WhiteFiber, Inc. (0002042022) (Filer)"
       },
       {
         "ticker": "CMRC",
@@ -145,9 +125,29 @@
         "headline": "Commerce.com, Inc. (0001626450) (Filer)"
       },
       {
-        "ticker": "LGCY",
+        "ticker": "GSHD",
+        "category": "Government funding",
+        "headline": "Goosehead Insurance, Inc. (0001726978) (Filer)"
+      },
+      {
+        "ticker": "CTXR",
+        "category": "M&A",
+        "headline": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)"
+      },
+      {
+        "ticker": "IONS",
+        "category": "Major contract",
+        "headline": "IONIS PHARMACEUTICALS INC (0000874015) (Filer)"
+      },
+      {
+        "ticker": "CGC",
+        "category": "M&A",
+        "headline": "Canopy Growth Corp (0001737927) (Filer)"
+      },
+      {
+        "ticker": "CLDWW",
         "category": "Regulatory / FDA",
-        "headline": "Legacy Education Inc. (0001836754) (Filer)"
+        "headline": "Calidi Biotherapeutics, Inc. (0001855485) (Filer)"
       }
     ],
     "left_emerging_top20": [
@@ -165,38 +165,17 @@
     {
       "sector": "Insurance",
       "company_count": 1,
-      "discovery_intensity": 82.3,
-      "signal_intensity": 69.5,
+      "discovery_intensity": 82.7,
+      "signal_intensity": 75.0,
       "tickers": [
         "GSHD"
       ]
     },
     {
-      "sector": "Automobiles",
-      "company_count": 1,
-      "discovery_intensity": 68.0,
-      "signal_intensity": 59.5,
-      "tickers": [
-        "FFAI"
-      ]
-    },
-    {
-      "sector": "Technology",
-      "company_count": 4,
-      "discovery_intensity": 62.8,
-      "signal_intensity": 65.4,
-      "tickers": [
-        "DJCO",
-        "CMRC",
-        "WYFI",
-        "BGDE"
-      ]
-    },
-    {
       "sector": "Pharmaceuticals",
       "company_count": 3,
-      "discovery_intensity": 62.0,
-      "signal_intensity": 63.9,
+      "discovery_intensity": 74.4,
+      "signal_intensity": 76.1,
       "tickers": [
         "CTXR",
         "MIRA",
@@ -206,10 +185,32 @@
     {
       "sector": "Beverages",
       "company_count": 1,
-      "discovery_intensity": 61.5,
-      "signal_intensity": 61.0,
+      "discovery_intensity": 69.8,
+      "signal_intensity": 66.5,
       "tickers": [
         "ZVIA"
+      ]
+    },
+    {
+      "sector": "Automobiles",
+      "company_count": 1,
+      "discovery_intensity": 69.8,
+      "signal_intensity": 66.5,
+      "tickers": [
+        "FFAI"
+      ]
+    },
+    {
+      "sector": "Technology",
+      "company_count": 5,
+      "discovery_intensity": 67.7,
+      "signal_intensity": 71.8,
+      "tickers": [
+        "CMRC",
+        "DJCO",
+        "WYFI",
+        "BGDE",
+        "BTBT"
       ]
     },
     {
@@ -226,20 +227,20 @@
     {
       "sector": "Biotechnology",
       "company_count": 4,
-      "discovery_intensity": 60.2,
-      "signal_intensity": 63.8,
+      "discovery_intensity": 60.1,
+      "signal_intensity": 67.2,
       "tickers": [
-        "IONS",
+        "CTOR",
         "OGEN",
         "KAPA",
-        "CTOR"
+        "IONS"
       ]
     },
     {
       "sector": "Media",
       "company_count": 2,
-      "discovery_intensity": 58.8,
-      "signal_intensity": 64.8,
+      "discovery_intensity": 59.6,
+      "signal_intensity": 67.8,
       "tickers": [
         "CABO",
         "GTN-A"
@@ -257,15 +258,15 @@
     {
       "sector": "Unclassified",
       "company_count": 9,
-      "discovery_intensity": 57.8,
-      "signal_intensity": 62.5,
+      "discovery_intensity": 57.9,
+      "signal_intensity": 62.7,
       "tickers": [
         "NCPLW",
         "CLDWW",
         "KACQ-UN",
+        "RIME",
         "SCATR",
-        "SUIG",
-        "RIME"
+        "CLW"
       ]
     },
     {
@@ -281,71 +282,206 @@
   ],
   "themes": [
     {
-      "theme": "Biotech & therapeutics",
-      "company_count": 4,
-      "intensity": 62.0,
-      "tickers": [
-        "IONS",
-        "CLDWW",
-        "OGEN",
-        "WYFI"
-      ]
-    },
-    {
       "theme": "AI infrastructure",
-      "company_count": 4,
-      "intensity": 61.6,
+      "company_count": 5,
+      "intensity": 72.5,
       "tickers": [
-        "FFAI",
         "CMRC",
+        "GSHD",
         "WYFI",
+        "FFAI",
         "DTSS"
       ]
     },
     {
-      "theme": "Cloud & software",
-      "company_count": 2,
-      "intensity": 67.4,
+      "theme": "Biotech & therapeutics",
+      "company_count": 4,
+      "intensity": 63.0,
       "tickers": [
-        "FFAI",
-        "CMRC"
+        "WYFI",
+        "CLDWW",
+        "OGEN",
+        "IONS"
       ]
     },
     {
-      "theme": "Robotics & automation",
-      "company_count": 1,
-      "intensity": 68.0,
+      "theme": "Cloud & software",
+      "company_count": 3,
+      "intensity": 75.5,
       "tickers": [
+        "CMRC",
+        "WYFI",
         "FFAI"
       ]
     },
     {
       "theme": "Semiconductors",
-      "company_count": 1,
-      "intensity": 53.1,
+      "company_count": 2,
+      "intensity": 69.6,
       "tickers": [
+        "CTXR",
         "DTSS"
+      ]
+    },
+    {
+      "theme": "Critical minerals",
+      "company_count": 1,
+      "intensity": 70.3,
+      "tickers": [
+        "WYFI"
+      ]
+    },
+    {
+      "theme": "Robotics & automation",
+      "company_count": 1,
+      "intensity": 69.8,
+      "tickers": [
+        "FFAI"
       ]
     }
   ],
   "general_news": [],
   "companies": [
     {
-      "ticker": "GSHD",
-      "company_name": "Goosehead Insurance, Inc.",
-      "signal_score": 69.5,
-      "market_attention_score": 33.9,
-      "discovery_score": 82.3,
+      "ticker": "CMRC",
+      "company_name": "Commerce.com, Inc.",
+      "signal_score": 80.0,
+      "market_attention_score": 35.7,
+      "discovery_score": 86.4,
+      "confidence_score": 93.8,
+      "primary_catalyst": "Commerce.com, Inc. (0001626450) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "6 unique credible information items from 4 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Accelerating leader",
+      "article_count_24h": 6,
+      "latest_event_at": "2026-12-24T13:30:56+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 121,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 4,
+        "unique_story_clusters": 6
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 7.5,
+        "catalyst_strength": 20,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 1.5,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "discovery_metrics": {
+        "attention_lift": 35.0,
+        "novelty": 20.0,
+        "source_breadth": 3.9,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 1.5,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": 380000000.0,
+        "market_cap_ratio": 1.3272,
+        "score": 20,
+        "label": "Potentially transformative",
+        "basis": "Commerce.com Heads for Wall Street Exit in $380 Million Cash Deal",
+        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
+      },
+      "fundamentals": {
+        "name": "Commerce.com, Inc.",
+        "industry": "Technology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2020-08-05",
+        "weburl": "https://www.commerce.com/faq/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BIGC.png",
+        "market_cap": 286316412.0,
+        "pe_ttm": null,
+        "ps_ttm": 0.8296,
+        "pb_annual": 8.5075,
+        "revenue_growth_ttm_yoy": 1.55,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": 76.11,
+        "net_margin_ttm": -1.96,
+        "current_ratio": 1.9814,
+        "debt_equity": 3.9907,
+        "beta": 1.1506933
+      },
+      "profile": {
+        "name": "Commerce.com, Inc.",
+        "description": "Here are some frequently asked questions about our brand, and what this means for our Commerce community.",
+        "industry": "Technology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.commerce.com/faq/",
+        "products_markets": [],
+        "source": "Company website"
+      },
+      "themes": [
+        "AI infrastructure",
+        "Cloud & software"
+      ],
+      "stories": [
+        {
+          "ticker": "CMRC",
+          "company_name": "Commerce.com, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Commerce.com, Inc. (0001626450) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508832 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.03: Material Modifications to Rights of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+          "published_at": "2026-12-23T17:22:51-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "b061824a7e3d",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 66.8,
+          "market_attention_score": 30.3,
+          "signal_score": 68.0
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 80.0,
+          "discovery_score": 86.4
+        }
+      ]
+    },
+    {
+      "ticker": "CTXR",
+      "company_name": "Citius Pharmaceuticals, Inc.",
+      "signal_score": 75.0,
+      "market_attention_score": 36.8,
+      "discovery_score": 86.1,
       "confidence_score": 87.8,
-      "primary_catalyst": "Goosehead Insurance, Inc. (0001726978) (Filer)",
-      "catalyst_category": "Government funding",
+      "primary_catalyst": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
+      "catalyst_category": "M&A",
       "why_it_matters": "8 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Breaking out",
-      "article_count_24h": 5,
-      "latest_event_at": "2026-12-23T22:35:01+00:00",
+      "attention_status": "Accelerating leader",
+      "article_count_24h": 6,
+      "latest_event_at": "2026-12-24T09:35:00+00:00",
       "new_to_radar": false,
-      "days_on_radar": 125,
+      "days_on_radar": 126,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
@@ -357,25 +493,399 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 7.0,
-        "catalyst_strength": 15,
+        "coverage_acceleration": 7.5,
+        "catalyst_strength": 20,
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.4,
-        "weighted_coverage_24h": 1.4,
+        "coverage_ratio_vs_baseline": 1.5,
+        "weighted_coverage_24h": 1.5,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
         "attention_lift": 35.0,
         "novelty": 20.0,
         "source_breadth": 3.6,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 1.5,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Citius Pharmaceuticals Inc",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2017-08-03",
+        "weburl": "https://www.citiuspharma.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CTXR.png",
+        "market_cap": 15645219.0,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": 0.3317,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": 0.6219,
+        "debt_equity": 0.0148,
+        "beta": 1.0357182
+      },
+      "profile": {
+        "name": "Citius Pharmaceuticals Inc",
+        "description": "Citius Pharmaceuticals Inc is a publicly traded company operating in the Pharmaceuticals industry with company information identifying US as its home market.",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.citiuspharma.com/",
+        "products_markets": [
+          "Therapeutics"
+        ],
+        "source": "Structured company profile"
+      },
+      "themes": [
+        "Semiconductors"
+      ],
+      "stories": [
+        {
+          "ticker": "CTXR",
+          "company_name": "Citius Pharmaceuticals, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132618 Size: 333 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm",
+          "published_at": "2026-12-23T17:20:14-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "8fcf84053cf7",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 64.3,
+          "market_attention_score": 24.4,
+          "signal_score": 54.5
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 75.0,
+          "discovery_score": 86.1
+        }
+      ]
+    },
+    {
+      "ticker": "MIRA",
+      "company_name": "MIRA PHARMACEUTICALS, INC.",
+      "signal_score": 85.2,
+      "market_attention_score": 35.7,
+      "discovery_score": 70.3,
+      "confidence_score": 93.8,
+      "primary_catalyst": "MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "6 unique credible information items from 4 independent sources. Coverage is 3.0× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Emerging",
+      "article_count_24h": 6,
+      "latest_event_at": "2026-12-24T13:30:56+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 115,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 4,
+        "unique_story_clusters": 6
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 12.7,
+        "catalyst_strength": 20,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 3.0,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "discovery_metrics": {
+        "attention_lift": 19.0,
+        "novelty": 19.8,
+        "source_breadth": 3.9,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 3.0,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "baseline": {
+        "avg_items_24h": 0.07,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "MIRA Pharmaceuticals Inc",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2023-08-03",
+        "weburl": "https://mirapharmaceuticals.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950833937676.png",
+        "market_cap": 3609697.0,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": 6.085,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": 15.7508,
+        "debt_equity": 0,
+        "beta": 2.444272
+      },
+      "profile": {
+        "name": "MIRA Pharmaceuticals Inc",
+        "description": "MIRA Pharmaceuticals develops oral therapies for CIPN, inflammatory pain, and obesity, with three programs across clinical and preclinical development.",
+        "industry": "Pharmaceuticals",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://mirapharmaceuticals.com/",
+        "products_markets": [
+          "Therapeutics"
+        ],
+        "source": "Company website"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "MIRA",
+          "company_name": "MIRA PHARMACEUTICALS, INC.",
+          "source": "SEC EDGAR",
+          "title": "MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001493152-26-058166 Size: 252 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058166/0001493152-26-058166-index.htm",
+          "published_at": "2026-12-23T16:30:35-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "003bda45eee0",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 62.8,
+          "market_attention_score": 29.3,
+          "signal_score": 69.6
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 85.2,
+          "discovery_score": 70.3
+        }
+      ]
+    },
+    {
+      "ticker": "WYFI",
+      "company_name": "WhiteFiber, Inc.",
+      "signal_score": 85.2,
+      "market_attention_score": 44.7,
+      "discovery_score": 70.3,
+      "confidence_score": 93.8,
+      "primary_catalyst": "WhiteFiber, Inc. (0002042022) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "18 unique credible information items from 4 independent sources. Coverage is 3.0× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Emerging",
+      "article_count_24h": 6,
+      "latest_event_at": "2026-12-24T09:02:07+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 127,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 4,
+        "unique_story_clusters": 18
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 12.7,
+        "catalyst_strength": 20,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 3.0,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "discovery_metrics": {
+        "attention_lift": 19.0,
+        "novelty": 19.8,
+        "source_breadth": 3.9,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 3.0,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "baseline": {
+        "avg_items_24h": 0.07,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": 500000000.0,
+        "market_cap_ratio": 1.0185,
+        "score": 20,
+        "label": "Potentially transformative",
+        "basis": "WhiteFiber Filed For $500M Mixed Shelf Offering, Including $200M At-The-Market Share Offering Program",
+        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
+      },
+      "fundamentals": {
+        "name": "WhiteFiber Inc",
+        "industry": "Technology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2025-08-07",
+        "weburl": "https://www.whitefiber.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950960895536.png",
+        "market_cap": 490920000.0,
+        "pe_ttm": null,
+        "ps_ttm": 4.8843,
+        "pb_annual": 1.253,
+        "revenue_growth_ttm_yoy": 39.43,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": 59.31,
+        "net_margin_ttm": -132.17,
+        "current_ratio": 2.0327,
+        "debt_equity": 0,
+        "beta": 4.730897
+      },
+      "profile": {
+        "name": "WhiteFiber Inc",
+        "description": "High-performance Infrastructure solutions for AI/ML.",
+        "industry": "Technology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.whitefiber.com/",
+        "products_markets": [],
+        "source": "Company website"
+      },
+      "themes": [
+        "AI infrastructure",
+        "Biotech & therapeutics",
+        "Critical minerals",
+        "Cloud & software"
+      ],
+      "stories": [
+        {
+          "ticker": "WYFI",
+          "company_name": "WhiteFiber, Inc.",
+          "source": "SEC EDGAR",
+          "title": "WhiteFiber, Inc. (0002042022) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132512 Size: 199 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/0001213900-26-132512-index.htm",
+          "published_at": "2026-12-23T16:26:45-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "cba20b1e874d",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 58.4,
+          "market_attention_score": 32.5,
+          "signal_score": 69.5
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 85.2,
+          "discovery_score": 70.3
+        }
+      ]
+    },
+    {
+      "ticker": "GSHD",
+      "company_name": "Goosehead Insurance, Inc.",
+      "signal_score": 75.0,
+      "market_attention_score": 35.5,
+      "discovery_score": 82.7,
+      "confidence_score": 93.8,
+      "primary_catalyst": "Goosehead Insurance, Inc. (0001726978) (Filer)",
+      "catalyst_category": "Government funding",
+      "why_it_matters": "9 unique credible information items from 4 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Accelerating leader",
+      "article_count_24h": 6,
+      "latest_event_at": "2026-12-24T12:49:21+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 125,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 4,
+        "unique_story_clusters": 9
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 7.5,
+        "catalyst_strength": 15,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 1.5,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
+      },
+      "discovery_metrics": {
+        "attention_lift": 35.0,
+        "novelty": 20.0,
+        "source_breadth": 3.9,
         "catalyst_strength": 11.2,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.4,
-        "weighted_coverage_24h": 1.4,
-        "weighted_source_breadth": 1.2
+        "coverage_ratio_vs_baseline": 1.5,
+        "weighted_coverage_24h": 1.5,
+        "weighted_source_breadth": 1.3
       },
       "baseline": {
         "avg_items_24h": 0.0,
@@ -420,7 +930,9 @@
         "products_markets": [],
         "source": "Company website"
       },
-      "themes": [],
+      "themes": [
+        "AI infrastructure"
+      ],
       "stories": [
         {
           "ticker": "GSHD",
@@ -440,24 +952,415 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 69.5,
-          "discovery_score": 82.3
+          "discovery_score": 82.3,
+          "market_attention_score": 33.9,
+          "signal_score": 69.5
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 75.0,
+          "discovery_score": 82.7
+        }
+      ]
+    },
+    {
+      "ticker": "CTOR",
+      "company_name": "CITIUS ONCOLOGY, INC.",
+      "signal_score": 72.5,
+      "market_attention_score": 31.5,
+      "discovery_score": 62.8,
+      "confidence_score": 87.8,
+      "primary_catalyst": "CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
+      "catalyst_category": "Earnings / guidance",
+      "why_it_matters": "6 unique credible information items from 3 independent sources. Coverage is 2.6× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Emerging",
+      "article_count_24h": 4,
+      "latest_event_at": "2026-12-24T04:21:45+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 63,
+      "change": {
+        "signal_delta": 2.5,
+        "discovery_delta": 1.4
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 3,
+        "unique_story_clusters": 6
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 11.0,
+        "catalyst_strength": 14,
+        "corroboration": 10.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 2.6,
+        "weighted_coverage_24h": 1.3,
+        "weighted_source_breadth": 1.2
+      },
+      "discovery_metrics": {
+        "attention_lift": 16.5,
+        "novelty": 19.7,
+        "source_breadth": 3.6,
+        "catalyst_strength": 10.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 2.6,
+        "weighted_coverage_24h": 1.3,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.13,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Citius Oncology Inc",
+        "industry": "Biotechnology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2022-10-14",
+        "weburl": "https://citiusonc.com",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950902512016.png",
+        "market_cap": 59003919.0,
+        "pe_ttm": null,
+        "ps_ttm": null,
+        "pb_annual": 3.7786,
+        "revenue_growth_ttm_yoy": null,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": null,
+        "net_margin_ttm": null,
+        "current_ratio": 0.5565,
+        "debt_equity": 0.0847,
+        "beta": 3.358719
+      },
+      "profile": {
+        "name": "Citius Oncology Inc",
+        "description": "Citius Oncology Inc is a publicly traded company operating in the Biotechnology industry with company information identifying US as its home market.",
+        "industry": "Biotechnology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://citiusonc.com",
+        "products_markets": [
+          "Biotechnology"
+        ],
+        "source": "Structured company profile"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "CTOR",
+          "company_name": "CITIUS ONCOLOGY, INC.",
+          "source": "SEC EDGAR",
+          "title": "CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132617 Size: 323 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
+          "published_at": "2026-12-23T17:20:14-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "bad4d9ab4977",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        },
+        {
+          "ticker": "CTOR",
+          "company_name": "CITIUS ONCOLOGY, INC.",
+          "source": "Yahoo",
+          "title": "Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update",
+          "summary": "Citius Oncology, Inc. (\"Citius Oncology\" or the \"Company\") (Nasdaq: CTOR), an oncology-focused biopharmaceutical company and majority-owned subsidiary of Citius Pharmaceuticals, Inc. (\"Citius Pharma\") (Nasdaq: CTXR), today reported financial results for the fiscal year ended September 30, 2026, and provided a business update.",
+          "url": "https://finnhub.io/api/news?id=3058be143437fc5a34cc7ffb7aa4c52999dcdc5b44a8810ce9872c57ab6a1591",
+          "published_at": "2026-12-23T22:15:00+00:00",
+          "sentiment": 0.0,
+          "evidence_type": "Professional reporting",
+          "fingerprint": "8bdcab1ef9cb",
+          "display_relevance": 0.62,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "discovery_score": 61.4,
+          "market_attention_score": 29.4,
+          "signal_score": 70.0
+        },
+        {
+          "date": "2026-12-24",
+          "discovery_score": 55.1,
+          "market_attention_score": 24.4,
+          "signal_score": 58.6
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 72.5,
+          "discovery_score": 62.8
+        }
+      ]
+    },
+    {
+      "ticker": "DJCO",
+      "company_name": "DAILY JOURNAL CORP",
+      "signal_score": 67.5,
+      "market_attention_score": 29.6,
+      "discovery_score": 70.6,
+      "confidence_score": 83.8,
+      "primary_catalyst": "DAILY JOURNAL CORP (0000783412) (Filer)",
+      "catalyst_category": "Earnings / guidance",
+      "why_it_matters": "4 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Emerging",
+      "article_count_24h": 3,
+      "latest_event_at": "2026-12-23T22:25:26+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 128,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 3,
+        "unique_story_clusters": 4
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 6.0,
+        "catalyst_strength": 14,
+        "corroboration": 10.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 1.2,
+        "weighted_coverage_24h": 1.2,
+        "weighted_source_breadth": 1.2
+      },
+      "discovery_metrics": {
+        "attention_lift": 24.0,
+        "novelty": 20.0,
+        "source_breadth": 3.6,
+        "catalyst_strength": 10.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 1.2,
+        "weighted_coverage_24h": 1.2,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Daily Journal Corp",
+        "industry": "Technology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "1986-06-11",
+        "weburl": "https://www.dailyjournal.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DJCO.png",
+        "market_cap": 627533116.0,
+        "pe_ttm": 5.5961,
+        "ps_ttm": 6.4267,
+        "pb_annual": 1.6384,
+        "revenue_growth_ttm_yoy": 23.35,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": 90.64,
+        "net_margin_ttm": -11.63,
+        "current_ratio": 13.8944,
+        "debt_equity": 0.0587,
+        "beta": 0.91536474
+      },
+      "profile": {
+        "name": "Daily Journal Corp",
+        "description": "The Daily Journal has more journalists covering the California legal profession than any other publication. Comprehensive coverage of litigation, arbitration, and mediation results from California state and federal trial courts for attorneys and legal professionals.",
+        "industry": "Technology",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.dailyjournal.com/",
+        "products_markets": [],
+        "source": "Company website"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "DJCO",
+          "company_name": "DAILY JOURNAL CORP",
+          "source": "SEC EDGAR",
+          "title": "DAILY JOURNAL CORP (0000783412) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001437749-26-040702 Size: 360 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+          "published_at": "2026-12-23T17:17:58-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "bce15eb5e096",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 70.3,
+          "market_attention_score": 28.4,
+          "signal_score": 62.5
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 67.5,
+          "discovery_score": 70.6
+        }
+      ]
+    },
+    {
+      "ticker": "CABO",
+      "company_name": "Cable One, Inc.",
+      "signal_score": 70.6,
+      "market_attention_score": 29.1,
+      "discovery_score": 60.8,
+      "confidence_score": 83.8,
+      "primary_catalyst": "Cable One, Inc. (0001632127) (Filer)",
+      "catalyst_category": "IPO / listing",
+      "why_it_matters": "4 unique credible information items from 3 independent sources. Coverage is 2.4× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Emerging",
+      "article_count_24h": 3,
+      "latest_event_at": "2026-12-24T01:58:28+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 105,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 3,
+        "unique_story_clusters": 4
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 10.1,
+        "catalyst_strength": 13,
+        "corroboration": 10.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 2.4,
+        "weighted_coverage_24h": 1.2,
+        "weighted_source_breadth": 1.2
+      },
+      "discovery_metrics": {
+        "attention_lift": 15.2,
+        "novelty": 19.8,
+        "source_breadth": 3.6,
+        "catalyst_strength": 9.8,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 2.4,
+        "weighted_coverage_24h": 1.2,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.07,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Cable One Inc",
+        "industry": "Media",
+        "country": "US",
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "ipo_date": "2015-06-11",
+        "weburl": "https://www.cableone.biz",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CABO.png",
+        "market_cap": 16359668.0,
+        "pe_ttm": null,
+        "ps_ttm": 0.0117,
+        "pb_annual": 0.4436,
+        "revenue_growth_ttm_yoy": -8.34,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": 72.44,
+        "net_margin_ttm": -112.2,
+        "current_ratio": 0.4038,
+        "debt_equity": 2.2406,
+        "beta": 0.70411706
+      },
+      "profile": {
+        "name": "Cable One Inc",
+        "description": "The Cable One family of brands provides customers with a wide array of connectivity and entertainment services, including Gigabit Internet speeds, advanced WiFi, and video.",
+        "industry": "Media",
+        "country": "US",
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "website": "https://www.cableone.biz",
+        "products_markets": [],
+        "source": "Company website"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "CABO",
+          "company_name": "Cable One, Inc.",
+          "source": "SEC EDGAR",
+          "title": "Cable One, Inc. (0001632127) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0000950157-26-001383 Size: 201 KB Item 2.04: Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/0000950157-26-001383-index.htm",
+          "published_at": "2026-12-23T16:58:33-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "b61782e0fdb9",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 59.0,
+          "market_attention_score": 27.6,
+          "signal_score": 64.6
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 70.6,
+          "discovery_score": 60.8
         }
       ]
     },
     {
       "ticker": "IONS",
       "company_name": "IONIS PHARMACEUTICALS INC",
-      "signal_score": 71.0,
-      "market_attention_score": 31.2,
-      "discovery_score": 65.6,
+      "signal_score": 70.5,
+      "market_attention_score": 30.8,
+      "discovery_score": 57.6,
       "confidence_score": 83.8,
       "primary_catalyst": "IONIS PHARMACEUTICALS INC (0000874015) (Filer)",
       "catalyst_category": "Major contract",
       "why_it_matters": "4 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
+      "attention_status": "Normal",
+      "article_count_24h": 1,
       "latest_event_at": "2026-12-23T17:27:01-05:00",
       "new_to_radar": false,
       "days_on_radar": 127,
@@ -472,24 +1375,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.5,
+        "coverage_acceleration": 5.0,
         "catalyst_strength": 18,
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 1.0,
+        "weighted_coverage_24h": 1.0,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
-        "attention_lift": 16.0,
+        "attention_lift": 8.0,
         "novelty": 20.0,
         "source_breadth": 3.6,
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.1,
-        "weighted_coverage_24h": 1.1,
+        "coverage_ratio_vs_baseline": 1.0,
+        "weighted_coverage_24h": 1.0,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -560,172 +1463,63 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 71.0,
-          "discovery_score": 65.6
-        }
-      ]
-    },
-    {
-      "ticker": "NCPLW",
-      "company_name": "Netcapital Inc.",
-      "signal_score": 63.5,
-      "market_attention_score": 28.9,
-      "discovery_score": 71.0,
-      "confidence_score": 71.8,
-      "primary_catalyst": "Netcapital Inc. (0001414767) (Filer)",
-      "catalyst_category": "Government funding",
-      "why_it_matters": "3 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 3,
-      "latest_event_at": "2026-12-23T22:00:00+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 113,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 3
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 6.0,
-        "catalyst_strength": 15,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 24.0,
-        "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 11.2,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "ipo_date": "",
-        "weburl": "",
-        "logo": "",
-        "market_cap": null,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": null,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": null,
-        "debt_equity": null,
-        "beta": 2.5763109
-      },
-      "profile": {
-        "name": "NCPLW",
-        "description": "NCPLW is a publicly traded company.",
-        "industry": "",
-        "country": "",
-        "exchange": "",
-        "website": "",
-        "products_markets": [],
-        "source": "Structured company profile"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "NCPLW",
-          "company_name": "Netcapital Inc.",
-          "source": "SEC EDGAR",
-          "title": "Netcapital Inc. (0001414767) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001493152-26-058176 Size: 270 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226058176/0001493152-26-058176-index.htm",
-          "published_at": "2026-12-23T16:40:40-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "f68405ad6a06",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
+          "discovery_score": 65.6,
+          "market_attention_score": 31.2,
+          "signal_score": 71.0
+        },
         {
           "date": "2026-12-24",
-          "signal_score": 63.5,
-          "discovery_score": 71.0
+          "signal_score": 70.5,
+          "discovery_score": 57.6
         }
       ]
     },
     {
-      "ticker": "DJCO",
-      "company_name": "DAILY JOURNAL CORP",
-      "signal_score": 62.5,
+      "ticker": "ZVIA",
+      "company_name": "Zevia PBC",
+      "signal_score": 66.5,
       "market_attention_score": 28.4,
-      "discovery_score": 70.3,
-      "confidence_score": 71.8,
-      "primary_catalyst": "DAILY JOURNAL CORP (0000783412) (Filer)",
-      "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "3 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
+      "discovery_score": 69.8,
+      "confidence_score": 79.8,
+      "primary_catalyst": "Zevia PBC (0001854139) (Filer)",
+      "catalyst_category": "IPO / listing",
+      "why_it_matters": "3 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Emerging",
       "article_count_24h": 3,
-      "latest_event_at": "2026-12-23T22:25:26+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 128,
+      "latest_event_at": "2026-12-24T03:18:24+00:00",
+      "new_to_radar": true,
+      "days_on_radar": 1,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
       },
       "evidence": {
         "primary_source_count": 1,
-        "independent_sources": 2,
+        "independent_sources": 3,
         "unique_story_clusters": 3
       },
       "metrics": {
         "primary_evidence": 25,
         "coverage_acceleration": 6.0,
-        "catalyst_strength": 14,
-        "corroboration": 5.0,
+        "catalyst_strength": 13,
+        "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
         "coverage_ratio_vs_baseline": 1.2,
         "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
+        "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
         "attention_lift": 24.0,
         "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 10.5,
+        "source_breadth": 3.6,
+        "catalyst_strength": 9.8,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
         "coverage_ratio_vs_baseline": 1.2,
         "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
+        "weighted_source_breadth": 1.2
       },
       "baseline": {
         "avg_items_24h": 0.0,
@@ -741,48 +1535,50 @@
         "caution": "No reliably extractable event value found."
       },
       "fundamentals": {
-        "name": "Daily Journal Corp",
-        "industry": "Technology",
+        "name": "Zevia PBC",
+        "industry": "Beverages",
         "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "1986-06-11",
-        "weburl": "https://www.dailyjournal.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DJCO.png",
-        "market_cap": 627533116.0,
-        "pe_ttm": 5.5961,
-        "ps_ttm": 6.4267,
-        "pb_annual": 1.6384,
-        "revenue_growth_ttm_yoy": 23.35,
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "ipo_date": "2021-07-22",
+        "weburl": "https://www.zevia.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950810776856.png",
+        "market_cap": 64769999.99999999,
+        "pe_ttm": null,
+        "ps_ttm": 0.5693,
+        "pb_annual": 3.4093,
+        "revenue_growth_ttm_yoy": 8.88,
         "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 90.64,
-        "net_margin_ttm": -11.63,
-        "current_ratio": 13.8944,
-        "debt_equity": 0.0587,
-        "beta": 0.91536474
+        "gross_margin_ttm": 49.54,
+        "net_margin_ttm": -4.79,
+        "current_ratio": 2.0779,
+        "debt_equity": 0,
+        "beta": 1.0931773
       },
       "profile": {
-        "name": "Daily Journal Corp",
-        "description": "The Daily Journal has more journalists covering the California legal profession than any other publication. Comprehensive coverage of litigation, arbitration, and mediation results from California state and federal trial courts for attorneys and legal professionals.",
-        "industry": "Technology",
+        "name": "Zevia PBC",
+        "description": "Zevia creates a variety of zero sugar soda and energy drinks with real ingredients",
+        "industry": "Beverages",
         "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.dailyjournal.com/",
-        "products_markets": [],
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "website": "https://www.zevia.com/",
+        "products_markets": [
+          "Energy"
+        ],
         "source": "Company website"
       },
       "themes": [],
       "stories": [
         {
-          "ticker": "DJCO",
-          "company_name": "DAILY JOURNAL CORP",
+          "ticker": "ZVIA",
+          "company_name": "Zevia PBC",
           "source": "SEC EDGAR",
-          "title": "DAILY JOURNAL CORP (0000783412) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001437749-26-040702 Size: 360 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
-          "published_at": "2026-12-23T17:17:58-05:00",
+          "title": "Zevia PBC (0001854139) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001437749-26-040700 Size: 190 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1854139/000143774926040700/0001437749-26-040700-index.htm",
+          "published_at": "2026-12-23T17:16:14-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "bce15eb5e096",
+          "fingerprint": "bb88aab6d7da",
           "display_relevance": 1.0,
           "display_relevant": true
         }
@@ -790,8 +1586,177 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 62.5,
-          "discovery_score": 70.3
+          "discovery_score": 61.5,
+          "market_attention_score": 26.8,
+          "signal_score": 61.0
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 66.5,
+          "discovery_score": 69.8
+        }
+      ]
+    },
+    {
+      "ticker": "FFAI",
+      "company_name": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
+      "signal_score": 66.5,
+      "market_attention_score": 29.9,
+      "discovery_score": 69.8,
+      "confidence_score": 87.8,
+      "primary_catalyst": "FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)",
+      "catalyst_category": "IPO / listing",
+      "why_it_matters": "5 unique credible information items from 3 independent sources. This company is new to the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Emerging",
+      "article_count_24h": 3,
+      "latest_event_at": "2026-12-24T09:11:36+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 126,
+      "change": {
+        "signal_delta": 6.0,
+        "discovery_delta": 24.3
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 3,
+        "unique_story_clusters": 5
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 6.0,
+        "catalyst_strength": 13,
+        "corroboration": 10.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 1.2,
+        "weighted_coverage_24h": 1.2,
+        "weighted_source_breadth": 1.2
+      },
+      "discovery_metrics": {
+        "attention_lift": 24.0,
+        "novelty": 20.0,
+        "source_breadth": 3.6,
+        "catalyst_strength": 9.8,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 1.2,
+        "weighted_coverage_24h": 1.2,
+        "weighted_source_breadth": 1.2
+      },
+      "baseline": {
+        "avg_items_24h": 0.0,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Faraday Future Intelligent Electric Inc",
+        "industry": "Automobiles",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2020-07-24",
+        "weburl": "https://www.ff.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950748507876.png",
+        "market_cap": 894023.0,
+        "pe_ttm": null,
+        "ps_ttm": 0.3403,
+        "pb_annual": 0.5639,
+        "revenue_growth_ttm_yoy": 309.19,
+        "eps_growth_ttm_yoy": null,
+        "gross_margin_ttm": -1761.63,
+        "net_margin_ttm": -4453.22,
+        "current_ratio": 0.4625,
+        "debt_equity": 0.8438,
+        "beta": 6.7953577
+      },
+      "profile": {
+        "name": "Faraday Future Intelligent Electric Inc",
+        "description": "\"We endeavor to make modern life more connected, more intuitive, more effortless.\" - Faraday Future",
+        "industry": "Automobiles",
+        "country": "US",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://www.ff.com/",
+        "products_markets": [
+          "Automotive"
+        ],
+        "source": "Company website"
+      },
+      "themes": [
+        "AI infrastructure",
+        "Robotics & automation",
+        "Cloud & software"
+      ],
+      "stories": [
+        {
+          "ticker": "FFAI",
+          "company_name": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
+          "source": "SEC EDGAR",
+          "title": "FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132608 Size: 214 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026132608/0001213900-26-132608-index.htm",
+          "published_at": "2026-12-23T17:16:13-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "602c3acb0aea",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-10-26",
+          "discovery_score": 74.8,
+          "market_attention_score": 31.4,
+          "signal_score": 68.5
+        },
+        {
+          "date": "2026-11-07",
+          "discovery_score": 62.5,
+          "market_attention_score": 30.1,
+          "signal_score": 69.6
+        },
+        {
+          "date": "2026-11-08",
+          "discovery_score": 48.5,
+          "market_attention_score": 25.6,
+          "signal_score": 60.5
+        },
+        {
+          "date": "2026-12-05",
+          "discovery_score": 62.9,
+          "market_attention_score": 30.4,
+          "signal_score": 72.0
+        },
+        {
+          "date": "2026-12-06",
+          "discovery_score": 46.3,
+          "market_attention_score": 24.8,
+          "signal_score": 61.5
+        },
+        {
+          "date": "2026-12-07",
+          "discovery_score": 45.5,
+          "market_attention_score": 24.7,
+          "signal_score": 60.5
+        },
+        {
+          "date": "2026-12-24",
+          "discovery_score": 68.0,
+          "market_attention_score": 27.7,
+          "signal_score": 59.5
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 66.5,
+          "discovery_score": 69.8
         }
       ]
     },
@@ -925,276 +1890,33 @@
         },
         {
           "date": "2026-12-24",
+          "discovery_score": 62.6,
+          "market_attention_score": 30.1,
+          "signal_score": 69.6
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 69.6,
           "discovery_score": 62.6
         }
       ]
     },
     {
-      "ticker": "MIRA",
-      "company_name": "MIRA PHARMACEUTICALS, INC.",
-      "signal_score": 69.6,
-      "market_attention_score": 29.3,
-      "discovery_score": 62.8,
-      "confidence_score": 67.8,
-      "primary_catalyst": "MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)",
-      "catalyst_category": "Regulatory / FDA",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 2.2× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 2,
-      "latest_event_at": "2026-12-23T21:30:00+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 115,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 2
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 9.1,
-        "catalyst_strength": 18,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.2,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 13.7,
-        "novelty": 19.8,
-        "source_breadth": 3.3,
-        "catalyst_strength": 13.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.2,
-        "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "MIRA Pharmaceuticals Inc",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2023-08-03",
-        "weburl": "https://mirapharmaceuticals.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950833937676.png",
-        "market_cap": 3609697.0,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": 6.085,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": 15.7508,
-        "debt_equity": 0,
-        "beta": 2.444272
-      },
-      "profile": {
-        "name": "MIRA Pharmaceuticals Inc",
-        "description": "MIRA Pharmaceuticals develops oral therapies for CIPN, inflammatory pain, and obesity, with three programs across clinical and preclinical development.",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://mirapharmaceuticals.com/",
-        "products_markets": [
-          "Therapeutics"
-        ],
-        "source": "Company website"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "MIRA",
-          "company_name": "MIRA PHARMACEUTICALS, INC.",
-          "source": "SEC EDGAR",
-          "title": "MIRA PHARMACEUTICALS, INC. (0001904286) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001493152-26-058166 Size: 252 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058166/0001493152-26-058166-index.htm",
-          "published_at": "2026-12-23T16:30:35-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "003bda45eee0",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-24",
-          "signal_score": 69.6,
-          "discovery_score": 62.8
-        }
-      ]
-    },
-    {
-      "ticker": "WYFI",
-      "company_name": "WhiteFiber, Inc.",
-      "signal_score": 69.5,
-      "market_attention_score": 32.5,
-      "discovery_score": 58.4,
-      "confidence_score": 87.8,
-      "primary_catalyst": "WhiteFiber, Inc. (0002042022) (Filer)",
-      "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "9 unique credible information items from 3 independent sources. Coverage is 2.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-23T16:26:45-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 127,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 9
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 8.0,
-        "catalyst_strength": 14,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 12.0,
-        "novelty": 19.8,
-        "source_breadth": 3.6,
-        "catalyst_strength": 10.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "WhiteFiber Inc",
-        "industry": "Technology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2025-08-07",
-        "weburl": "https://www.whitefiber.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950960895536.png",
-        "market_cap": 490920000.0,
-        "pe_ttm": null,
-        "ps_ttm": 4.8843,
-        "pb_annual": 1.253,
-        "revenue_growth_ttm_yoy": 39.43,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 59.31,
-        "net_margin_ttm": -132.17,
-        "current_ratio": 2.0327,
-        "debt_equity": 0,
-        "beta": 4.730897
-      },
-      "profile": {
-        "name": "WhiteFiber Inc",
-        "description": "High-performance Infrastructure solutions for AI/ML.",
-        "industry": "Technology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.whitefiber.com/",
-        "products_markets": [],
-        "source": "Company website"
-      },
-      "themes": [
-        "AI infrastructure",
-        "Biotech & therapeutics"
-      ],
-      "stories": [
-        {
-          "ticker": "WYFI",
-          "company_name": "WhiteFiber, Inc.",
-          "source": "SEC EDGAR",
-          "title": "WhiteFiber, Inc. (0002042022) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132512 Size: 199 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/0001213900-26-132512-index.htm",
-          "published_at": "2026-12-23T16:26:45-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "cba20b1e874d",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        },
-        {
-          "ticker": "WYFI",
-          "company_name": "WhiteFiber, Inc.",
-          "source": "Yahoo",
-          "title": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center",
-          "summary": "WhiteFiber, Inc. (Nasdaq: WYFI) (\"WhiteFiber\" or the \"Company\"), a provider of artificial intelligence infrastructure solutions, today announced that its indirect wholly owned subsidiary, Enovum NC-1 Bidco, LLC, received $200 million in initial term loan funding led by Stonepeak Credit, the credit investing arm of Stonepeak, a leading alternative investment firm specializing in infrastructure, with participation fro…",
-          "url": "https://finnhub.io/api/news?id=e31fe05fac58a39aa6b3b44e012713250320cd33eb57038018cc4573d94fdf38",
-          "published_at": "2026-12-22T21:30:00+00:00",
-          "sentiment": 0.0,
-          "evidence_type": "Professional reporting",
-          "fingerprint": "7b711abb2501",
-          "display_relevance": 0.62,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-24",
-          "signal_score": 69.5,
-          "discovery_score": 58.4
-        }
-      ]
-    },
-    {
-      "ticker": "CMRC",
-      "company_name": "Commerce.com, Inc.",
+      "ticker": "CGC",
+      "company_name": "Canopy Growth Corp",
       "signal_score": 68.0,
-      "market_attention_score": 30.3,
+      "market_attention_score": 31.8,
       "discovery_score": 66.8,
-      "confidence_score": 67.8,
-      "primary_catalyst": "Commerce.com, Inc. (0001626450) (Filer)",
+      "confidence_score": 75.8,
+      "primary_catalyst": "Canopy Growth Corp (0001737927) (Filer)",
       "catalyst_category": "M&A",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
+      "why_it_matters": "4 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Emerging",
       "article_count_24h": 2,
-      "latest_event_at": "2026-12-23T22:15:00+00:00",
+      "latest_event_at": "2026-12-23T22:00:00+00:00",
       "new_to_radar": false,
-      "days_on_radar": 121,
+      "days_on_radar": 128,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
@@ -1202,7 +1924,7 @@
       "evidence": {
         "primary_source_count": 1,
         "independent_sources": 2,
-        "unique_story_clusters": 2
+        "unique_story_clusters": 4
       },
       "metrics": {
         "primary_evidence": 25,
@@ -1232,225 +1954,87 @@
         "maturity": "established"
       },
       "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
+        "estimated_event_value": 100000000.0,
+        "market_cap_ratio": 0.3749,
+        "score": 17,
+        "label": "Very material",
+        "basis": "Tilray's Latest Turnaround Bet Comes on Tap",
+        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
       },
       "fundamentals": {
-        "name": "Commerce.com, Inc.",
-        "industry": "Technology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2020-08-05",
-        "weburl": "https://www.commerce.com/faq/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BIGC.png",
-        "market_cap": 286316412.0,
+        "name": "Canopy Growth Corporation",
+        "industry": "Pharmaceuticals",
+        "country": "CA",
+        "exchange": "TORONTO STOCK EXCHANGE",
+        "ipo_date": "2010-06-04",
+        "weburl": "https://www.canopygrowth.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WEED.TO.png",
+        "market_cap": 266709999.99999997,
         "pe_ttm": null,
-        "ps_ttm": 0.8296,
-        "pb_annual": 8.5075,
-        "revenue_growth_ttm_yoy": 1.55,
+        "ps_ttm": 0.8238,
+        "pb_annual": 0.8626,
+        "revenue_growth_ttm_yoy": 10.67,
         "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 76.11,
-        "net_margin_ttm": -1.96,
-        "current_ratio": 1.9814,
-        "debt_equity": 3.9907,
-        "beta": 1.1506933
+        "gross_margin_ttm": 27.63,
+        "net_margin_ttm": -89.2,
+        "current_ratio": 3.3417,
+        "debt_equity": 0.3526,
+        "beta": 1.8690333
       },
       "profile": {
-        "name": "Commerce.com, Inc.",
-        "description": "Here are some frequently asked questions about our brand, and what this means for our Commerce community.",
-        "industry": "Technology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.commerce.com/faq/",
-        "products_markets": [],
+        "name": "Canopy Growth Corp",
+        "description": "Committed to Bettering Lives Through Cannabis For the patient finding relief, the person rediscovering balance, the consumer who expects better. We’re building the cannabis company you deserve — principled, disciplined, […]",
+        "industry": "Pharmaceuticals",
+        "country": "CA",
+        "exchange": "TORONTO STOCK EXCHANGE",
+        "website": "https://www.canopygrowth.com/",
+        "products_markets": [
+          "Therapeutics"
+        ],
         "source": "Company website"
       },
-      "themes": [
-        "AI infrastructure",
-        "Cloud & software"
-      ],
+      "themes": [],
       "stories": [
         {
-          "ticker": "CMRC",
-          "company_name": "Commerce.com, Inc.",
+          "ticker": "CGC",
+          "company_name": "Canopy Growth Corp",
           "source": "SEC EDGAR",
-          "title": "Commerce.com, Inc. (0001626450) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508832 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.03: Material Modifications to Rights of Security Holders Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
-          "published_at": "2026-12-23T17:22:51-05:00",
+          "title": "Canopy Growth Corp (0001737927) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001104659-26-140670 Size: 213 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1737927/000110465926140670/0001104659-26-140670-index.htm",
+          "published_at": "2026-12-23T17:08:11-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "b061824a7e3d",
+          "fingerprint": "e2b7088eb522",
           "display_relevance": 1.0,
+          "display_relevant": true
+        },
+        {
+          "ticker": "CGC",
+          "company_name": "Canopy Growth Corp",
+          "source": "Yahoo",
+          "title": "Canopy Growth Announces Chief Financial Officer Transition Plan",
+          "summary": "SMITHS FALLS, Ontario, December 23, 2026--Canopy Growth Corporation (\"Canopy Growth\", \"our\", \"we\" or the \"Company\") (TSX: WEED) (Nasdaq: CGC), a leading global company committed to bettering lives through cannabis, today announced that Thomas Stewart, Chief Financial Officer, will be departing the Company on January 15, 2027 (the \"Departure Date\"), to pursue a new career opportunity outside of the cannabis industry…",
+          "url": "https://finnhub.io/api/news?id=78fb0bb9640f79f3b3af820aacf50e673aee42142887488fe79ef8e2b45160d6",
+          "published_at": "2026-12-23T22:00:00+00:00",
+          "sentiment": 0.0,
+          "evidence_type": "Professional reporting",
+          "fingerprint": "f41e5c8e42ad",
+          "display_relevance": 0.62,
           "display_relevant": true
         }
       ],
       "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 58.8,
+          "market_attention_score": 30.6,
+          "signal_score": 67.5
+        },
         {
           "date": "2026-12-24",
           "signal_score": 68.0,
           "discovery_score": 66.8
-        }
-      ]
-    },
-    {
-      "ticker": "FFAI",
-      "company_name": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
-      "signal_score": 59.5,
-      "market_attention_score": 27.7,
-      "discovery_score": 68.0,
-      "confidence_score": 75.8,
-      "primary_catalyst": "FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)",
-      "catalyst_category": "Product / technology",
-      "why_it_matters": "4 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Emerging",
-      "article_count_24h": 3,
-      "latest_event_at": "2026-12-23T22:00:00+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 126,
-      "change": {
-        "signal_delta": -1.0,
-        "discovery_delta": 22.5
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 4
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 6.0,
-        "catalyst_strength": 11,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 24.0,
-        "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 8.2,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Faraday Future Intelligent Electric Inc",
-        "industry": "Automobiles",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2020-07-24",
-        "weburl": "https://www.ff.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950748507876.png",
-        "market_cap": 894023.0,
-        "pe_ttm": null,
-        "ps_ttm": 0.3403,
-        "pb_annual": 0.5639,
-        "revenue_growth_ttm_yoy": 309.19,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": -1761.63,
-        "net_margin_ttm": -4453.22,
-        "current_ratio": 0.4625,
-        "debt_equity": 0.8438,
-        "beta": 6.7953577
-      },
-      "profile": {
-        "name": "Faraday Future Intelligent Electric Inc",
-        "description": "\"We endeavor to make modern life more connected, more intuitive, more effortless.\" - Faraday Future",
-        "industry": "Automobiles",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.ff.com/",
-        "products_markets": [
-          "Automotive"
-        ],
-        "source": "Company website"
-      },
-      "themes": [
-        "AI infrastructure",
-        "Robotics & automation",
-        "Cloud & software"
-      ],
-      "stories": [
-        {
-          "ticker": "FFAI",
-          "company_name": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
-          "source": "SEC EDGAR",
-          "title": "FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132608 Size: 214 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026132608/0001213900-26-132608-index.htm",
-          "published_at": "2026-12-23T17:16:13-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "602c3acb0aea",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-10-26",
-          "discovery_score": 74.8,
-          "market_attention_score": 31.4,
-          "signal_score": 68.5
-        },
-        {
-          "date": "2026-11-07",
-          "discovery_score": 62.5,
-          "market_attention_score": 30.1,
-          "signal_score": 69.6
-        },
-        {
-          "date": "2026-11-08",
-          "discovery_score": 48.5,
-          "market_attention_score": 25.6,
-          "signal_score": 60.5
-        },
-        {
-          "date": "2026-12-05",
-          "discovery_score": 62.9,
-          "market_attention_score": 30.4,
-          "signal_score": 72.0
-        },
-        {
-          "date": "2026-12-06",
-          "discovery_score": 46.3,
-          "market_attention_score": 24.8,
-          "signal_score": 61.5
-        },
-        {
-          "date": "2026-12-07",
-          "discovery_score": 45.5,
-          "market_attention_score": 24.7,
-          "signal_score": 60.5
-        },
-        {
-          "date": "2026-12-24",
-          "signal_score": 59.5,
-          "discovery_score": 68.0
         }
       ]
     },
@@ -1567,6 +2151,12 @@
           "discovery_score": 58.5,
           "market_attention_score": 28.8,
           "signal_score": 65.0
+        },
+        {
+          "date": "2026-12-24",
+          "discovery_score": 62.3,
+          "market_attention_score": 28.8,
+          "signal_score": 68.0
         },
         {
           "date": "2026-12-24",
@@ -1691,6 +2281,12 @@
         },
         {
           "date": "2026-12-24",
+          "discovery_score": 62.3,
+          "market_attention_score": 28.8,
+          "signal_score": 68.0
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 68.0,
           "discovery_score": 62.3
         }
@@ -1806,125 +2402,14 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 68.0,
-          "discovery_score": 62.3
-        }
-      ]
-    },
-    {
-      "ticker": "CGC",
-      "company_name": "Canopy Growth Corp",
-      "signal_score": 67.5,
-      "market_attention_score": 30.6,
-      "discovery_score": 58.8,
-      "confidence_score": 71.8,
-      "primary_catalyst": "Canopy Growth Corp (0001737927) (Filer)",
-      "catalyst_category": "M&A",
-      "why_it_matters": "3 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-23T17:08:11-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 128,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 3
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 20,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.3,
-        "catalyst_strength": 15.0,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": 100000000.0,
-        "market_cap_ratio": 0.3749,
-        "score": 17,
-        "label": "Very material",
-        "basis": "Tilray's Latest Turnaround Bet Comes on Tap",
-        "caution": "Automated estimate from amounts mentioned in coverage; verify context at the source."
-      },
-      "fundamentals": {
-        "name": "Canopy Growth Corporation",
-        "industry": "Pharmaceuticals",
-        "country": "CA",
-        "exchange": "TORONTO STOCK EXCHANGE",
-        "ipo_date": "2010-06-04",
-        "weburl": "https://www.canopygrowth.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WEED.TO.png",
-        "market_cap": 266709999.99999997,
-        "pe_ttm": null,
-        "ps_ttm": 0.8238,
-        "pb_annual": 0.8626,
-        "revenue_growth_ttm_yoy": 10.67,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 27.63,
-        "net_margin_ttm": -89.2,
-        "current_ratio": 3.3417,
-        "debt_equity": 0.3526,
-        "beta": 1.8690333
-      },
-      "profile": {
-        "name": "Canopy Growth Corp",
-        "description": "Committed to Bettering Lives Through Cannabis For the patient finding relief, the person rediscovering balance, the consumer who expects better. We’re building the cannabis company you deserve — principled, disciplined, […]",
-        "industry": "Pharmaceuticals",
-        "country": "CA",
-        "exchange": "TORONTO STOCK EXCHANGE",
-        "website": "https://www.canopygrowth.com/",
-        "products_markets": [
-          "Therapeutics"
-        ],
-        "source": "Company website"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "CGC",
-          "company_name": "Canopy Growth Corp",
-          "source": "SEC EDGAR",
-          "title": "Canopy Growth Corp (0001737927) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001104659-26-140670 Size: 213 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1737927/000110465926140670/0001104659-26-140670-index.htm",
-          "published_at": "2026-12-23T17:08:11-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "e2b7088eb522",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
+          "discovery_score": 62.3,
+          "market_attention_score": 28.8,
+          "signal_score": 68.0
+        },
         {
           "date": "2026-12-24",
-          "signal_score": 67.5,
-          "discovery_score": 58.8
+          "signal_score": 68.0,
+          "discovery_score": 62.3
         }
       ]
     },
@@ -2064,6 +2549,12 @@
         },
         {
           "date": "2026-12-24",
+          "discovery_score": 57.3,
+          "market_attention_score": 28.9,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 65.5,
           "discovery_score": 57.3
         }
@@ -2179,6 +2670,12 @@
       "history": [
         {
           "date": "2026-12-24",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 65.0,
           "discovery_score": 58.5
         }
@@ -2292,6 +2789,12 @@
         }
       ],
       "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
         {
           "date": "2026-12-24",
           "signal_score": 65.0,
@@ -2418,6 +2921,12 @@
         },
         {
           "date": "2026-12-24",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 65.0,
           "discovery_score": 58.5
         }
@@ -2503,6 +3012,12 @@
         }
       ],
       "history": [
+        {
+          "date": "2026-12-24",
+          "discovery_score": 58.5,
+          "market_attention_score": 28.8,
+          "signal_score": 65.0
+        },
         {
           "date": "2026-12-24",
           "signal_score": 65.0,
@@ -2659,60 +3174,66 @@
         },
         {
           "date": "2026-12-24",
+          "discovery_score": 58.5,
+          "market_attention_score": 27.6,
+          "signal_score": 64.6
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 64.6,
           "discovery_score": 58.5
         }
       ]
     },
     {
-      "ticker": "CABO",
-      "company_name": "Cable One, Inc.",
+      "ticker": "BTBT",
+      "company_name": "Bit Digital, Inc",
       "signal_score": 64.6,
-      "market_attention_score": 27.6,
-      "discovery_score": 59.0,
-      "confidence_score": 71.8,
-      "primary_catalyst": "Cable One, Inc. (0001632127) (Filer)",
-      "catalyst_category": "IPO / listing",
-      "why_it_matters": "3 unique credible information items from 2 independent sources. Coverage is 2.2× the stored baseline.",
+      "market_attention_score": 26.9,
+      "discovery_score": 55.3,
+      "confidence_score": 87.8,
+      "primary_catalyst": "Bit Digital, Inc (0001710350) (Filer)",
+      "catalyst_category": "Analyst action",
+      "why_it_matters": "5 unique credible information items from 3 independent sources. Coverage is 2.2× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Above baseline",
       "article_count_24h": 2,
-      "latest_event_at": "2026-12-23T21:30:00+00:00",
+      "latest_event_at": "2026-12-23T23:01:37+00:00",
       "new_to_radar": false,
-      "days_on_radar": 105,
+      "days_on_radar": 126,
       "change": {
-        "signal_delta": null,
-        "discovery_delta": null
+        "signal_delta": 5.1,
+        "discovery_delta": -9.3
       },
       "evidence": {
         "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 3
+        "independent_sources": 3,
+        "unique_story_clusters": 5
       },
       "metrics": {
         "primary_evidence": 25,
         "coverage_acceleration": 9.1,
-        "catalyst_strength": 13,
-        "corroboration": 5.0,
+        "catalyst_strength": 8,
+        "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
         "coverage_ratio_vs_baseline": 2.2,
         "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.1
+        "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
         "attention_lift": 13.7,
-        "novelty": 19.8,
-        "source_breadth": 3.3,
-        "catalyst_strength": 9.8,
+        "novelty": 19.5,
+        "source_breadth": 3.6,
+        "catalyst_strength": 6.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
         "coverage_ratio_vs_baseline": 2.2,
         "weighted_coverage_24h": 1.1,
-        "weighted_source_breadth": 1.1
+        "weighted_source_breadth": 1.2
       },
       "baseline": {
-        "avg_items_24h": 0.07,
+        "avg_items_24h": 0.2,
         "days_available": 30,
         "maturity": "established"
       },
@@ -2725,57 +3246,63 @@
         "caution": "No reliably extractable event value found."
       },
       "fundamentals": {
-        "name": "Cable One Inc",
-        "industry": "Media",
+        "name": "Bit Digital, Inc.",
+        "industry": "Technology",
         "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "2015-06-11",
-        "weburl": "https://www.cableone.biz",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CABO.png",
-        "market_cap": 16359668.0,
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "ipo_date": "2018-03-20",
+        "weburl": "https://bit-digital.com/",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/BTBT.png",
+        "market_cap": 191297982.3824271,
         "pe_ttm": null,
-        "ps_ttm": 0.0117,
-        "pb_annual": 0.4436,
-        "revenue_growth_ttm_yoy": -8.34,
+        "ps_ttm": 1.6016,
+        "pb_annual": 0.845,
+        "revenue_growth_ttm_yoy": 11.28,
         "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 72.44,
-        "net_margin_ttm": -112.2,
-        "current_ratio": 0.4038,
-        "debt_equity": 2.2406,
-        "beta": 0.70411706
+        "gross_margin_ttm": 46.32,
+        "net_margin_ttm": -346.4,
+        "current_ratio": 6.3881,
+        "debt_equity": 0.1523,
+        "beta": 3.65675
       },
       "profile": {
-        "name": "Cable One Inc",
-        "description": "The Cable One family of brands provides customers with a wide array of connectivity and entertainment services, including Gigabit Internet speeds, advanced WiFi, and video.",
-        "industry": "Media",
+        "name": "Bit Digital, Inc.",
+        "description": "Bit Digital is a publicly traded digital asset platform focused on Ethereum-native treasury and staking strategies. The Company began accumulating and staking ETH in 2022 and now operates one of the largest institutional Ethereum staking infrastructures globally. Bit Digital’s platform includes advanced validator operations, institutional-grade custody, active protocol governance, and yield optimization. Through strategic partnerships across the Ethereum ecosystem, Bit Digital aims to deliver exposure to secure, scalable, and compliant access to onchain yield.",
+        "industry": "Technology",
         "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "website": "https://www.cableone.biz",
+        "exchange": "NASDAQ NMS - GLOBAL MARKET",
+        "website": "https://bit-digital.com/",
         "products_markets": [],
         "source": "Company website"
       },
       "themes": [],
       "stories": [
         {
-          "ticker": "CABO",
-          "company_name": "Cable One, Inc.",
+          "ticker": "BTBT",
+          "company_name": "Bit Digital, Inc",
           "source": "SEC EDGAR",
-          "title": "Cable One, Inc. (0001632127) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0000950157-26-001383 Size: 201 KB Item 2.04: Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/0000950157-26-001383-index.htm",
-          "published_at": "2026-12-23T16:58:33-05:00",
+          "title": "Bit Digital, Inc (0001710350) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132535 Size: 219 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026132535/0001213900-26-132535-index.htm",
+          "published_at": "2026-12-23T16:32:26-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "b61782e0fdb9",
+          "fingerprint": "b02e6d0f3184",
           "display_relevance": 1.0,
           "display_relevant": true
         }
       ],
       "history": [
         {
+          "date": "2026-12-11",
+          "discovery_score": 64.6,
+          "market_attention_score": 25.6,
+          "signal_score": 59.5
+        },
+        {
           "date": "2026-12-24",
           "signal_score": 64.6,
-          "discovery_score": 59.0
+          "discovery_score": 55.3
         }
       ]
     },
@@ -2864,27 +3391,33 @@
       "history": [
         {
           "date": "2026-12-24",
+          "discovery_score": 53.1,
+          "market_attention_score": 27.1,
+          "signal_score": 64.5
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 64.5,
           "discovery_score": 53.1
         }
       ]
     },
     {
-      "ticker": "CTXR",
-      "company_name": "Citius Pharmaceuticals, Inc.",
-      "signal_score": 54.5,
-      "market_attention_score": 24.4,
-      "discovery_score": 64.3,
+      "ticker": "NCPLW",
+      "company_name": "Netcapital Inc.",
+      "signal_score": 63.0,
+      "market_attention_score": 28.6,
+      "discovery_score": 63.0,
       "confidence_score": 71.8,
-      "primary_catalyst": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
-      "catalyst_category": "Other material development",
+      "primary_catalyst": "Netcapital Inc. (0001414767) (Filer)",
+      "catalyst_category": "Government funding",
       "why_it_matters": "3 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Emerging",
-      "article_count_24h": 3,
-      "latest_event_at": "2026-12-23T22:15:00+00:00",
+      "article_count_24h": 2,
+      "latest_event_at": "2026-12-23T22:00:00+00:00",
       "new_to_radar": false,
-      "days_on_radar": 126,
+      "days_on_radar": 113,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
@@ -2896,24 +3429,24 @@
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 6.0,
-        "catalyst_strength": 6,
+        "coverage_acceleration": 5.5,
+        "catalyst_strength": 15,
         "corroboration": 5.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
+        "coverage_ratio_vs_baseline": 1.1,
+        "weighted_coverage_24h": 1.1,
         "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 24.0,
+        "attention_lift": 16.0,
         "novelty": 20.0,
         "source_breadth": 3.3,
-        "catalyst_strength": 4.5,
+        "catalyst_strength": 11.2,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.2,
-        "weighted_coverage_24h": 1.2,
+        "coverage_ratio_vs_baseline": 1.1,
+        "weighted_coverage_24h": 1.1,
         "weighted_source_breadth": 1.1
       },
       "baseline": {
@@ -2930,50 +3463,48 @@
         "caution": "No reliably extractable event value found."
       },
       "fundamentals": {
-        "name": "Citius Pharmaceuticals Inc",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2017-08-03",
-        "weburl": "https://www.citiuspharma.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CTXR.png",
-        "market_cap": 15645219.0,
+        "name": "",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "ipo_date": "",
+        "weburl": "",
+        "logo": "",
+        "market_cap": null,
         "pe_ttm": null,
         "ps_ttm": null,
-        "pb_annual": 0.3317,
+        "pb_annual": null,
         "revenue_growth_ttm_yoy": null,
         "eps_growth_ttm_yoy": null,
         "gross_margin_ttm": null,
         "net_margin_ttm": null,
-        "current_ratio": 0.6219,
-        "debt_equity": 0.0148,
-        "beta": 1.0357182
+        "current_ratio": null,
+        "debt_equity": null,
+        "beta": 2.5763109
       },
       "profile": {
-        "name": "Citius Pharmaceuticals Inc",
-        "description": "Citius Pharmaceuticals Inc is a publicly traded company operating in the Pharmaceuticals industry with company information identifying US as its home market.",
-        "industry": "Pharmaceuticals",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://www.citiuspharma.com/",
-        "products_markets": [
-          "Therapeutics"
-        ],
+        "name": "NCPLW",
+        "description": "NCPLW is a publicly traded company.",
+        "industry": "",
+        "country": "",
+        "exchange": "",
+        "website": "",
+        "products_markets": [],
         "source": "Structured company profile"
       },
       "themes": [],
       "stories": [
         {
-          "ticker": "CTXR",
-          "company_name": "Citius Pharmaceuticals, Inc.",
+          "ticker": "NCPLW",
+          "company_name": "Netcapital Inc.",
           "source": "SEC EDGAR",
-          "title": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132618 Size: 333 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm",
-          "published_at": "2026-12-23T17:20:14-05:00",
+          "title": "Netcapital Inc. (0001414767) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001493152-26-058176 Size: 270 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226058176/0001493152-26-058176-index.htm",
+          "published_at": "2026-12-23T16:40:40-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "8fcf84053cf7",
+          "fingerprint": "f68405ad6a06",
           "display_relevance": 1.0,
           "display_relevant": true
         }
@@ -2981,30 +3512,36 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 54.5,
-          "discovery_score": 64.3
+          "discovery_score": 71.0,
+          "market_attention_score": 28.9,
+          "signal_score": 63.5
+        },
+        {
+          "date": "2026-12-24",
+          "signal_score": 63.0,
+          "discovery_score": 63.0
         }
       ]
     },
     {
-      "ticker": "ZVIA",
-      "company_name": "Zevia PBC",
+      "ticker": "RIME",
+      "company_name": "Algorhythm Holdings, Inc.",
       "signal_score": 61.0,
       "market_attention_score": 26.8,
       "discovery_score": 61.5,
       "confidence_score": 67.8,
-      "primary_catalyst": "Zevia PBC (0001854139) (Filer)",
+      "primary_catalyst": "Algorhythm Holdings, Inc. (0000923601) (Filer)",
       "catalyst_category": "IPO / listing",
       "why_it_matters": "2 unique credible information items from 2 independent sources. This company is new to the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Emerging",
       "article_count_24h": 2,
-      "latest_event_at": "2026-12-23T22:15:00+00:00",
-      "new_to_radar": true,
-      "days_on_radar": 1,
+      "latest_event_at": "2026-12-24T13:30:56+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 128,
       "change": {
-        "signal_delta": null,
-        "discovery_delta": null
+        "signal_delta": 7.0,
+        "discovery_delta": 9.7
       },
       "evidence": {
         "primary_source_count": 1,
@@ -3046,56 +3583,44 @@
         "basis": "",
         "caution": "No reliably extractable event value found."
       },
-      "fundamentals": {
-        "name": "Zevia PBC",
-        "industry": "Beverages",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "2021-07-22",
-        "weburl": "https://www.zevia.com/",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950810776856.png",
-        "market_cap": 64769999.99999999,
-        "pe_ttm": null,
-        "ps_ttm": 0.5693,
-        "pb_annual": 3.4093,
-        "revenue_growth_ttm_yoy": 8.88,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": 49.54,
-        "net_margin_ttm": -4.79,
-        "current_ratio": 2.0779,
-        "debt_equity": 0,
-        "beta": 1.0931773
-      },
-      "profile": {
-        "name": "Zevia PBC",
-        "description": "Zevia creates a variety of zero sugar soda and energy drinks with real ingredients",
-        "industry": "Beverages",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "website": "https://www.zevia.com/",
-        "products_markets": [
-          "Energy"
-        ],
-        "source": "Company website"
-      },
+      "fundamentals": {},
+      "profile": {},
       "themes": [],
       "stories": [
         {
-          "ticker": "ZVIA",
-          "company_name": "Zevia PBC",
+          "ticker": "RIME",
+          "company_name": "Algorhythm Holdings, Inc.",
           "source": "SEC EDGAR",
-          "title": "Zevia PBC (0001854139) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001437749-26-040700 Size: 190 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1854139/000143774926040700/0001437749-26-040700-index.htm",
-          "published_at": "2026-12-23T17:16:14-05:00",
+          "title": "Algorhythm Holdings, Inc. (0000923601) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001493152-26-058201 Size: 206 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+          "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226058201/0001493152-26-058201-index.htm",
+          "published_at": "2026-12-23T17:00:24-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "bb88aab6d7da",
+          "fingerprint": "e115c9b89d3f",
           "display_relevance": 1.0,
           "display_relevant": true
         }
       ],
       "history": [
+        {
+          "date": "2026-11-25",
+          "discovery_score": 55.9,
+          "market_attention_score": 25.4,
+          "signal_score": 61.5
+        },
+        {
+          "date": "2026-12-08",
+          "discovery_score": 51.8,
+          "market_attention_score": 21.8,
+          "signal_score": 54.0
+        },
+        {
+          "date": "2026-12-24",
+          "discovery_score": 53.2,
+          "market_attention_score": 25.2,
+          "signal_score": 58.0
+        },
         {
           "date": "2026-12-24",
           "signal_score": 61.0,
@@ -3218,6 +3743,12 @@
           "discovery_score": 54.6,
           "market_attention_score": 28.1,
           "signal_score": 66.5
+        },
+        {
+          "date": "2026-12-24",
+          "discovery_score": 55.9,
+          "market_attention_score": 25.4,
+          "signal_score": 61.5
         },
         {
           "date": "2026-12-24",
@@ -3354,145 +3885,14 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 61.0,
-          "discovery_score": 61.5
-        }
-      ]
-    },
-    {
-      "ticker": "CTOR",
-      "company_name": "CITIUS ONCOLOGY, INC.",
-      "signal_score": 58.6,
-      "market_attention_score": 24.4,
-      "discovery_score": 55.1,
-      "confidence_score": 71.8,
-      "primary_catalyst": "CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
-      "catalyst_category": "Other material development",
-      "why_it_matters": "3 unique credible information items from 2 independent sources. Coverage is 2.4× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Above baseline",
-      "article_count_24h": 3,
-      "latest_event_at": "2026-12-23T22:15:00+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 63,
-      "change": {
-        "signal_delta": -11.4,
-        "discovery_delta": -6.3
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 3
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 10.1,
-        "catalyst_strength": 6,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 2.4,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 15.2,
-        "novelty": 19.7,
-        "source_breadth": 3.3,
-        "catalyst_strength": 4.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 2.4,
-        "weighted_coverage_24h": 1.2,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.13,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Citius Oncology Inc",
-        "industry": "Biotechnology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "ipo_date": "2022-10-14",
-        "weburl": "https://citiusonc.com",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/950902512016.png",
-        "market_cap": 46620775.36828008,
-        "pe_ttm": null,
-        "ps_ttm": null,
-        "pb_annual": 3.7786,
-        "revenue_growth_ttm_yoy": null,
-        "eps_growth_ttm_yoy": null,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": null,
-        "current_ratio": 0.5565,
-        "debt_equity": 0.0847,
-        "beta": 3.4104142
-      },
-      "profile": {
-        "name": "Citius Oncology Inc",
-        "description": "Citius Oncology Inc is a publicly traded company operating in the Biotechnology industry with company information identifying US as its home market.",
-        "industry": "Biotechnology",
-        "country": "US",
-        "exchange": "NASDAQ NMS - GLOBAL MARKET",
-        "website": "https://citiusonc.com",
-        "products_markets": [
-          "Biotechnology"
-        ],
-        "source": "Structured company profile"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "CTOR",
-          "company_name": "CITIUS ONCOLOGY, INC.",
-          "source": "SEC EDGAR",
-          "title": "CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132617 Size: 323 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
-          "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
-          "published_at": "2026-12-23T17:20:14-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "bad4d9ab4977",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        },
-        {
-          "ticker": "CTOR",
-          "company_name": "CITIUS ONCOLOGY, INC.",
-          "source": "Yahoo",
-          "title": "Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update",
-          "summary": "Citius Oncology, Inc. (\"Citius Oncology\" or the \"Company\") (Nasdaq: CTOR), an oncology-focused biopharmaceutical company and majority-owned subsidiary of Citius Pharmaceuticals, Inc. (\"Citius Pharma\") (Nasdaq: CTXR), today reported financial results for the fiscal year ended September 30, 2026, and provided a business update.",
-          "url": "https://finnhub.io/api/news?id=3058be143437fc5a34cc7ffb7aa4c52999dcdc5b44a8810ce9872c57ab6a1591",
-          "published_at": "2026-12-23T22:15:00+00:00",
-          "sentiment": 0.0,
-          "evidence_type": "Professional reporting",
-          "fingerprint": "8bdcab1ef9cb",
-          "display_relevance": 0.62,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-12-10",
-          "discovery_score": 61.4,
-          "market_attention_score": 29.4,
-          "signal_score": 70.0
+          "discovery_score": 61.5,
+          "market_attention_score": 26.8,
+          "signal_score": 61.0
         },
         {
           "date": "2026-12-24",
-          "signal_score": 58.6,
-          "discovery_score": 55.1
+          "signal_score": 61.0,
+          "discovery_score": 61.5
         }
       ]
     },
@@ -3578,102 +3978,9 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 58.0,
-          "discovery_score": 53.2
-        }
-      ]
-    },
-    {
-      "ticker": "RIME",
-      "company_name": "Algorhythm Holdings, Inc.",
-      "signal_score": 58.0,
-      "market_attention_score": 25.2,
-      "discovery_score": 53.2,
-      "confidence_score": 62,
-      "primary_catalyst": "Algorhythm Holdings, Inc. (0000923601) (Filer)",
-      "catalyst_category": "IPO / listing",
-      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-23T17:00:24-05:00",
-      "new_to_radar": false,
-      "days_on_radar": 128,
-      "change": {
-        "signal_delta": 4.0,
-        "discovery_delta": 1.4
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 13,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.0,
-        "catalyst_strength": 9.8,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
-      },
-      "baseline": {
-        "avg_items_24h": 0.0,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {},
-      "profile": {},
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "RIME",
-          "company_name": "Algorhythm Holdings, Inc.",
-          "source": "SEC EDGAR",
-          "title": "Algorhythm Holdings, Inc. (0000923601) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001493152-26-058201 Size: 206 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-          "url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226058201/0001493152-26-058201-index.htm",
-          "published_at": "2026-12-23T17:00:24-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "e115c9b89d3f",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
-        {
-          "date": "2026-11-25",
-          "discovery_score": 55.9,
-          "market_attention_score": 25.4,
-          "signal_score": 61.5
-        },
-        {
-          "date": "2026-12-08",
-          "discovery_score": 51.8,
-          "market_attention_score": 21.8,
-          "signal_score": 54.0
+          "discovery_score": 53.2,
+          "market_attention_score": 25.2,
+          "signal_score": 58.0
         },
         {
           "date": "2026-12-24",
@@ -3764,60 +4071,66 @@
       "history": [
         {
           "date": "2026-12-24",
+          "discovery_score": 53.2,
+          "market_attention_score": 25.2,
+          "signal_score": 58.0
+        },
+        {
+          "date": "2026-12-24",
           "signal_score": 58.0,
           "discovery_score": 53.2
         }
       ]
     },
     {
-      "ticker": "CVRX",
-      "company_name": "CVRx, Inc.",
-      "signal_score": 58.0,
-      "market_attention_score": 25.2,
-      "discovery_score": 53.2,
-      "confidence_score": 62,
-      "primary_catalyst": "CVRx, Inc. (0001235912) (Filer)",
-      "catalyst_category": "IPO / listing",
-      "why_it_matters": "1 unique credible information item from 1 independent source. This company is new to the stored baseline.",
+      "ticker": "CLW",
+      "company_name": "Clearwater Paper Corp",
+      "signal_score": 57.6,
+      "market_attention_score": 23.3,
+      "discovery_score": 53.8,
+      "confidence_score": 67.8,
+      "primary_catalyst": "Clearwater Paper Corp (0001441236) (Filer)",
+      "catalyst_category": "Other material development",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 2.2× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 1,
-      "latest_event_at": "2026-12-23T16:15:26-05:00",
+      "attention_status": "Above baseline",
+      "article_count_24h": 2,
+      "latest_event_at": "2026-12-24T01:08:28+00:00",
       "new_to_radar": false,
-      "days_on_radar": 128,
+      "days_on_radar": 95,
       "change": {
         "signal_delta": null,
         "discovery_delta": null
       },
       "evidence": {
         "primary_source_count": 1,
-        "independent_sources": 1,
-        "unique_story_clusters": 1
+        "independent_sources": 2,
+        "unique_story_clusters": 2
       },
       "metrics": {
         "primary_evidence": 25,
-        "coverage_acceleration": 5.0,
-        "catalyst_strength": 13,
-        "corroboration": 0.0,
-        "source_quality": 10.0,
+        "coverage_acceleration": 9.1,
+        "catalyst_strength": 6,
+        "corroboration": 5.0,
+        "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
+        "coverage_ratio_vs_baseline": 2.2,
+        "weighted_coverage_24h": 1.1,
+        "weighted_source_breadth": 1.1
       },
       "discovery_metrics": {
-        "attention_lift": 8.0,
-        "novelty": 20.0,
-        "source_breadth": 3.0,
-        "catalyst_strength": 9.8,
+        "attention_lift": 13.7,
+        "novelty": 19.8,
+        "source_breadth": 3.3,
+        "catalyst_strength": 4.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 1.0,
-        "weighted_coverage_24h": 1.0,
-        "weighted_source_breadth": 1.0
+        "coverage_ratio_vs_baseline": 2.2,
+        "weighted_coverage_24h": 1.1,
+        "weighted_source_breadth": 1.1
       },
       "baseline": {
-        "avg_items_24h": 0.0,
+        "avg_items_24h": 0.07,
         "days_available": 30,
         "maturity": "established"
       },
@@ -3834,16 +4147,16 @@
       "themes": [],
       "stories": [
         {
-          "ticker": "CVRX",
-          "company_name": "CVRx, Inc.",
+          "ticker": "CLW",
+          "company_name": "Clearwater Paper Corp",
           "source": "SEC EDGAR",
-          "title": "CVRx, Inc. (0001235912) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001104659-26-140611 Size: 193 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-          "url": "https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/0001104659-26-140611-index.htm",
-          "published_at": "2026-12-23T16:15:26-05:00",
+          "title": "Clearwater Paper Corp (0001441236) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001628280-26-081156 Size: 265 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1441236/000162828026081156/0001628280-26-081156-index.htm",
+          "published_at": "2026-12-23T16:33:09-05:00",
           "sentiment": 0.0,
           "evidence_type": "SEC filing",
-          "fingerprint": "11ce03a2579a",
+          "fingerprint": "cb751c4a376b",
           "display_relevance": 1.0,
           "display_relevant": true
         }
@@ -3851,8 +4164,8 @@
       "history": [
         {
           "date": "2026-12-24",
-          "signal_score": 58.0,
-          "discovery_score": 53.2
+          "signal_score": 57.6,
+          "discovery_score": 53.8
         }
       ]
     },
@@ -3993,6 +4306,12 @@
           "discovery_score": 66.1,
           "market_attention_score": 32.6,
           "signal_score": 77.6
+        },
+        {
+          "date": "2026-12-24",
+          "discovery_score": 53.5,
+          "market_attention_score": 23.3,
+          "signal_score": 57.6
         },
         {
           "date": "2026-12-24",

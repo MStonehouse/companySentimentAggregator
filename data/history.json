@@ -4800,21 +4800,21 @@
       "BCAX": 1,
       "BGDE": 1,
       "BLNK": 1,
-      "BTBT": 1,
+      "BTBT": 2,
       "BTCS": 1,
       "BURUW": 1,
       "BYSI": 1,
-      "CABO": 2,
+      "CABO": 3,
       "CACI": 1,
       "CDRE": 1,
-      "CGC": 1,
+      "CGC": 2,
       "CHD": 1,
       "CLDWW": 2,
-      "CLW": 1,
-      "CMRC": 2,
+      "CLW": 2,
+      "CMRC": 6,
       "CNSP": 1,
-      "CTOR": 3,
-      "CTXR": 3,
+      "CTOR": 4,
+      "CTXR": 6,
       "CVM": 1,
       "CVRX": 1,
       "DJCO": 3,
@@ -4825,9 +4825,9 @@
       "FFAI": 3,
       "FGCPP": 1,
       "FTH": 1,
-      "GSHD": 5,
+      "GSHD": 6,
       "GTN-A": 1,
-      "IONS": 2,
+      "IONS": 1,
       "ISPC": 1,
       "JEF": 1,
       "JUNS": 1,
@@ -4836,16 +4836,16 @@
       "LFST": 1,
       "LGCY": 1,
       "MINR": 1,
-      "MIRA": 2,
+      "MIRA": 6,
       "MORN": 1,
-      "NCPLW": 3,
+      "NCPLW": 2,
       "NKTR": 1,
       "NMPAR": 1,
       "NRDS": 1,
       "OGEN": 2,
       "RGP": 1,
       "RILYZ": 1,
-      "RIME": 1,
+      "RIME": 2,
       "RLMD": 1,
       "RWTS": 1,
       "RXST": 1,
@@ -4860,10 +4860,10 @@
       "TRLV": 1,
       "UPXI": 1,
       "WHD": 1,
-      "WYFI": 1,
+      "WYFI": 6,
       "WYNN": 1,
       "XAIR": 1,
-      "ZVIA": 2
+      "ZVIA": 3
     }
   },
   "first_seen": {
@@ -14824,48 +14824,48 @@
     },
     "2026-12-24": {
       "emerging_signals": [
-        "GSHD",
-        "NCPLW",
-        "DJCO",
-        "FFAI",
         "CMRC",
-        "IONS",
         "CTXR",
+        "GSHD",
+        "DJCO",
         "MIRA",
+        "WYFI",
+        "ZVIA",
+        "FFAI",
+        "CGC",
+        "NCPLW",
+        "CTOR",
         "CLDWW",
         "NMPAR",
         "KACQ-UN",
         "SGST",
-        "ZVIA",
+        "RIME",
         "OGEN",
         "CABO",
-        "CGC",
         "KAPA",
-        "DMAAR",
-        "GTN-A",
-        "XAIR"
+        "DMAAR"
       ],
       "market_leaders": [
-        "GSHD",
         "WYFI",
-        "IONS",
-        "CGC",
+        "CTXR",
         "CMRC",
-        "CLDWW",
         "MIRA",
+        "GSHD",
+        "CGC",
+        "CTOR",
+        "IONS",
+        "CLDWW",
+        "FFAI",
+        "DJCO",
+        "CABO",
         "LGCY",
-        "NCPLW",
         "NMPAR",
         "DMAAR",
         "KACQ-UN",
         "SGST",
         "GTN-A",
         "XAIR",
-        "SCATR",
-        "DJCO",
-        "FFAI",
-        "KAPA",
-        "CABO"
+        "SCATR"
       ]
     }
   },
@@ -24531,50 +24531,55 @@
         "market_attention_score": 25.4,
         "signal_score": 61.5
       },
+      "BTBT": {
+        "discovery_score": 55.3,
+        "market_attention_score": 26.9,
+        "signal_score": 64.6
+      },
       "BTCS": {
         "discovery_score": 53.2,
         "market_attention_score": 25.2,
         "signal_score": 58.0
       },
       "CABO": {
-        "discovery_score": 59.0,
-        "market_attention_score": 27.6,
-        "signal_score": 64.6
+        "discovery_score": 60.8,
+        "market_attention_score": 29.1,
+        "signal_score": 70.6
       },
       "CGC": {
-        "discovery_score": 58.8,
-        "market_attention_score": 30.6,
-        "signal_score": 67.5
+        "discovery_score": 66.8,
+        "market_attention_score": 31.8,
+        "signal_score": 68.0
       },
       "CLDWW": {
         "discovery_score": 62.6,
         "market_attention_score": 30.1,
         "signal_score": 69.6
       },
+      "CLW": {
+        "discovery_score": 53.8,
+        "market_attention_score": 23.3,
+        "signal_score": 57.6
+      },
       "CMRC": {
-        "discovery_score": 66.8,
-        "market_attention_score": 30.3,
-        "signal_score": 68.0
+        "discovery_score": 86.4,
+        "market_attention_score": 35.7,
+        "signal_score": 80.0
       },
       "CTOR": {
-        "discovery_score": 55.1,
-        "market_attention_score": 24.4,
-        "signal_score": 58.6
+        "discovery_score": 62.8,
+        "market_attention_score": 31.5,
+        "signal_score": 72.5
       },
       "CTXR": {
-        "discovery_score": 64.3,
-        "market_attention_score": 24.4,
-        "signal_score": 54.5
-      },
-      "CVRX": {
-        "discovery_score": 53.2,
-        "market_attention_score": 25.2,
-        "signal_score": 58.0
+        "discovery_score": 86.1,
+        "market_attention_score": 36.8,
+        "signal_score": 75.0
       },
       "DJCO": {
-        "discovery_score": 70.3,
-        "market_attention_score": 28.4,
-        "signal_score": 62.5
+        "discovery_score": 70.6,
+        "market_attention_score": 29.6,
+        "signal_score": 67.5
       },
       "DMAAR": {
         "discovery_score": 58.5,
@@ -24587,14 +24592,14 @@
         "signal_score": 64.5
       },
       "FFAI": {
-        "discovery_score": 68.0,
-        "market_attention_score": 27.7,
-        "signal_score": 59.5
+        "discovery_score": 69.8,
+        "market_attention_score": 29.9,
+        "signal_score": 66.5
       },
       "GSHD": {
-        "discovery_score": 82.3,
-        "market_attention_score": 33.9,
-        "signal_score": 69.5
+        "discovery_score": 82.7,
+        "market_attention_score": 35.5,
+        "signal_score": 75.0
       },
       "GTN-A": {
         "discovery_score": 58.5,
@@ -24602,9 +24607,9 @@
         "signal_score": 65.0
       },
       "IONS": {
-        "discovery_score": 65.6,
-        "market_attention_score": 31.2,
-        "signal_score": 71.0
+        "discovery_score": 57.6,
+        "market_attention_score": 30.8,
+        "signal_score": 70.5
       },
       "KACQ-UN": {
         "discovery_score": 62.3,
@@ -24622,14 +24627,14 @@
         "signal_score": 65.5
       },
       "MIRA": {
-        "discovery_score": 62.8,
-        "market_attention_score": 29.3,
-        "signal_score": 69.6
+        "discovery_score": 70.3,
+        "market_attention_score": 35.7,
+        "signal_score": 85.2
       },
       "NCPLW": {
-        "discovery_score": 71.0,
-        "market_attention_score": 28.9,
-        "signal_score": 63.5
+        "discovery_score": 63.0,
+        "market_attention_score": 28.6,
+        "signal_score": 63.0
       },
       "NMPAR": {
         "discovery_score": 62.3,
@@ -24642,9 +24647,9 @@
         "signal_score": 61.0
       },
       "RIME": {
-        "discovery_score": 53.2,
-        "market_attention_score": 25.2,
-        "signal_score": 58.0
+        "discovery_score": 61.5,
+        "market_attention_score": 26.8,
+        "signal_score": 61.0
       },
       "SCATR": {
         "discovery_score": 58.5,
@@ -24662,9 +24667,9 @@
         "signal_score": 58.0
       },
       "WYFI": {
-        "discovery_score": 58.4,
-        "market_attention_score": 32.5,
-        "signal_score": 69.5
+        "discovery_score": 70.3,
+        "market_attention_score": 44.7,
+        "signal_score": 85.2
       },
       "XAIR": {
         "discovery_score": 58.5,
@@ -24672,9 +24677,9 @@
         "signal_score": 65.0
       },
       "ZVIA": {
-        "discovery_score": 61.5,
-        "market_attention_score": 26.8,
-        "signal_score": 61.0
+        "discovery_score": 69.8,
+        "market_attention_score": 28.4,
+        "signal_score": 66.5
       }
     }
   }
