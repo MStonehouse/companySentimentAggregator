@@ -4783,10 +4783,10 @@
       "CACI": 0,
       "CDRE": 0,
       "CGC": 0,
-      "CHD": 0,
+      "CHD": 1,
       "CLDWW": 0,
       "CLW": 0,
-      "CMRC": 0,
+      "CMRC": 1,
       "CNSP": 0,
       "CTOR": 0,
       "CTXR": 0,
@@ -4800,7 +4800,7 @@
       "FFAI": 0,
       "FGCPP": 0,
       "FTH": 0,
-      "GSHD": 1,
+      "GSHD": 0,
       "GTN-A": 0,
       "IONS": 0,
       "ISPC": 0,
@@ -4820,7 +4820,7 @@
       "OGEN": 0,
       "RGP": 0,
       "RILYZ": 0,
-      "RIME": 0,
+      "RIME": 1,
       "RLMD": 0,
       "RWTS": 0,
       "RXST": 0,
@@ -4828,7 +4828,7 @@
       "SCATR": 0,
       "SGST": 0,
       "SLND-WT": 0,
-      "SLVM": 0,
+      "SLVM": 1,
       "SRXH": 0,
       "SUIG": 0,
       "TEGO": 0,
@@ -14823,8 +14823,8 @@
       "market_leaders": [
         "CMRC",
         "CTXR",
-        "GSHD",
         "CHD",
+        "GSHD",
         "RLMD",
         "RIME",
         "CABO",
@@ -24496,11 +24496,6 @@
       }
     },
     "2026-12-26": {
-      "AM": {
-        "discovery_score": 40.1,
-        "market_attention_score": 18.9,
-        "signal_score": 48.5
-      },
       "AMPG": {
         "discovery_score": 42.4,
         "market_attention_score": 20.4,
@@ -24527,13 +24522,13 @@
         "signal_score": 48.5
       },
       "CHD": {
-        "discovery_score": 50.9,
-        "market_attention_score": 28.6,
-        "signal_score": 67.5
+        "discovery_score": 51.2,
+        "market_attention_score": 30.1,
+        "signal_score": 72.5
       },
       "CMRC": {
         "discovery_score": 50.4,
-        "market_attention_score": 31.2,
+        "market_attention_score": 32.4,
         "signal_score": 72.5
       },
       "CTOR": {
@@ -24573,7 +24568,7 @@
       },
       "GSHD": {
         "discovery_score": 45.7,
-        "market_attention_score": 29.4,
+        "market_attention_score": 28.9,
         "signal_score": 66.5
       },
       "GTN-A": {
@@ -24613,7 +24608,7 @@
       },
       "RIME": {
         "discovery_score": 49.1,
-        "market_attention_score": 26.8,
+        "market_attention_score": 27.9,
         "signal_score": 65.5
       },
       "RLMD": {
@@ -24630,6 +24625,11 @@
         "discovery_score": 50.3,
         "market_attention_score": 24.8,
         "signal_score": 60.0
+      },
+      "SLVM": {
+        "discovery_score": 40.1,
+        "market_attention_score": 19.3,
+        "signal_score": 48.5
       },
       "SRXH": {
         "discovery_score": 44.2,

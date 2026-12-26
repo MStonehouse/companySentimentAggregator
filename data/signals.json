@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T01:25:27.569712+00:00",
+    "generated_at": "2026-12-26T18:14:03.872490+00:00",
     "companies_scanned": 74,
     "sources_enabled": {
       "sec_edgar": true,
@@ -19,8 +19,8 @@
     "market_leaders": [
       "CMRC",
       "CTXR",
-      "GSHD",
       "CHD",
+      "GSHD",
       "RLMD",
       "RIME",
       "CABO",
@@ -78,7 +78,7 @@
       "DTSS",
       "AMPG",
       "IONS",
-      "AM"
+      "SLVM"
     ]
   },
   "briefing": {
@@ -104,14 +104,14 @@
         "headline": "Commerce.com, Inc. (0001626450) (Filer)"
       },
       {
-        "ticker": "CTXR",
-        "category": "M&A",
-        "headline": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)"
-      },
-      {
         "ticker": "CHD",
         "category": "M&A",
         "headline": "CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer)"
+      },
+      {
+        "ticker": "CTXR",
+        "category": "M&A",
+        "headline": "Citius Pharmaceuticals, Inc. (0001506251) (Filer)"
       },
       {
         "ticker": "RLMD",
@@ -173,8 +173,8 @@
     {
       "sector": "Consumer products",
       "company_count": 2,
-      "discovery_intensity": 50.0,
-      "signal_intensity": 66.5,
+      "discovery_intensity": 50.2,
+      "signal_intensity": 69.0,
       "tickers": [
         "CHD",
         "RIME"
@@ -212,20 +212,6 @@
       ]
     },
     {
-      "sector": "Unclassified",
-      "company_count": 6,
-      "discovery_intensity": 46.1,
-      "signal_intensity": 55.4,
-      "tickers": [
-        "KACQ-UN",
-        "NCPLW",
-        "SUIG",
-        "BTCS",
-        "CVRX",
-        "DTSS"
-      ]
-    },
-    {
       "sector": "Insurance",
       "company_count": 1,
       "discovery_intensity": 45.7,
@@ -253,24 +239,35 @@
       ]
     },
     {
+      "sector": "Unclassified",
+      "company_count": 7,
+      "discovery_intensity": 45.2,
+      "signal_intensity": 54.4,
+      "tickers": [
+        "KACQ-UN",
+        "NCPLW",
+        "SUIG",
+        "BTCS",
+        "CVRX",
+        "DTSS"
+      ]
+    },
+    {
+      "sector": "Energy",
+      "company_count": 1,
+      "discovery_intensity": 44.9,
+      "signal_intensity": 59.5,
+      "tickers": [
+        "AR"
+      ]
+    },
+    {
       "sector": "Food Products",
       "company_count": 1,
       "discovery_intensity": 44.2,
       "signal_intensity": 58.5,
       "tickers": [
         "SRXH"
-      ]
-    },
-    {
-      "sector": "Biotechnology",
-      "company_count": 4,
-      "discovery_intensity": 43.9,
-      "signal_intensity": 55.2,
-      "tickers": [
-        "CTOR",
-        "OGEN",
-        "KAPA",
-        "IONS"
       ]
     }
   ],
@@ -287,21 +284,22 @@
       ]
     },
     {
+      "theme": "Semiconductors",
+      "company_count": 3,
+      "intensity": 44.7,
+      "tickers": [
+        "CTXR",
+        "DTSS",
+        "SLVM"
+      ]
+    },
+    {
       "theme": "Biotech & therapeutics",
       "company_count": 2,
       "intensity": 47.3,
       "tickers": [
         "RLMD",
         "OGEN"
-      ]
-    },
-    {
-      "theme": "Semiconductors",
-      "company_count": 2,
-      "intensity": 47.0,
-      "tickers": [
-        "CTXR",
-        "DTSS"
       ]
     },
     {
@@ -319,16 +317,16 @@
       "ticker": "CMRC",
       "company_name": "Commerce.com, Inc.",
       "signal_score": 72.5,
-      "market_attention_score": 31.2,
+      "market_attention_score": 32.4,
       "discovery_score": 50.4,
       "confidence_score": 93.8,
       "primary_catalyst": "Commerce.com, Inc. (0001626450) (Filer)",
       "catalyst_category": "M&A",
-      "why_it_matters": "8 unique credible information items from 4 independent sources. Coverage is 0.0× the stored baseline.",
+      "why_it_matters": "9 unique credible information items from 4 independent sources. Coverage is 0.2× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 0,
-      "latest_event_at": "2026-12-24T15:30:25+00:00",
+      "article_count_24h": 1,
+      "latest_event_at": "2026-12-26T00:11:44+00:00",
       "new_to_radar": false,
       "days_on_radar": 123,
       "change": {
@@ -338,7 +336,7 @@
       "evidence": {
         "primary_source_count": 1,
         "independent_sources": 4,
-        "unique_story_clusters": 8
+        "unique_story_clusters": 9
       },
       "metrics": {
         "primary_evidence": 25,
@@ -347,8 +345,8 @@
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
         "weighted_source_breadth": 1.3
       },
       "discovery_metrics": {
@@ -358,8 +356,8 @@
         "catalyst_strength": 15.0,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
         "weighted_source_breadth": 1.3
       },
       "baseline": {
@@ -440,8 +438,135 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 50.4,
+          "market_attention_score": 31.2,
+          "signal_score": 72.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 72.5,
           "discovery_score": 50.4
+        }
+      ]
+    },
+    {
+      "ticker": "CHD",
+      "company_name": "CHURCH & DWIGHT CO INC /DE/",
+      "signal_score": 72.5,
+      "market_attention_score": 30.1,
+      "discovery_score": 51.2,
+      "confidence_score": 93.8,
+      "primary_catalyst": "CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer)",
+      "catalyst_category": "M&A",
+      "why_it_matters": "6 unique credible information items from 4 independent sources. Coverage is 0.2× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 1,
+      "latest_event_at": "2026-12-26T07:24:09+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 131,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 4,
+        "unique_story_clusters": 6
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 20,
+        "corroboration": 15.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.3
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 19.8,
+        "source_breadth": 3.9,
+        "catalyst_strength": 15.0,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.3
+      },
+      "baseline": {
+        "avg_items_24h": 0.07,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {
+        "name": "Church & Dwight Co., Inc.",
+        "industry": "Consumer products",
+        "country": "US",
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "ipo_date": "1980-03-17",
+        "weburl": "https://churchdwight.com",
+        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CHD.png",
+        "market_cap": 26140548813.0,
+        "pe_ttm": 33.7384,
+        "ps_ttm": 4.1854,
+        "pb_annual": 5.031,
+        "revenue_growth_ttm_yoy": 1.7,
+        "eps_growth_ttm_yoy": 2.26,
+        "gross_margin_ttm": 46.09,
+        "net_margin_ttm": 12.41,
+        "current_ratio": 1.0663,
+        "debt_equity": 0.551,
+        "beta": 0.41578424
+      },
+      "profile": {
+        "name": "Church & Dwight Co., Inc.",
+        "description": "Church and Dwight has brought you many products for home goods, personal care, health, and global consumer products all around the world.",
+        "industry": "Consumer products",
+        "country": "US",
+        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
+        "website": "https://churchdwight.com",
+        "products_markets": [],
+        "source": "Company website"
+      },
+      "themes": [],
+      "stories": [
+        {
+          "ticker": "CHD",
+          "company_name": "CHURCH & DWIGHT CO INC /DE/",
+          "source": "SEC EDGAR",
+          "title": "CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508751 Size: 273 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+          "url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526508751/0001193125-26-508751-index.htm",
+          "published_at": "2026-12-23T17:00:08-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "bca57d66bf2a",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "discovery_score": 50.9,
+          "market_attention_score": 28.6,
+          "signal_score": 67.5
+        },
+        {
+          "date": "2026-12-26",
+          "signal_score": 72.5,
+          "discovery_score": 51.2
         }
       ]
     },
@@ -571,123 +696,14 @@
         },
         {
           "date": "2026-12-26",
-          "signal_score": 67.5,
-          "discovery_score": 50.1
-        }
-      ]
-    },
-    {
-      "ticker": "CHD",
-      "company_name": "CHURCH & DWIGHT CO INC /DE/",
-      "signal_score": 67.5,
-      "market_attention_score": 28.6,
-      "discovery_score": 50.9,
-      "confidence_score": 87.8,
-      "primary_catalyst": "CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer)",
-      "catalyst_category": "M&A",
-      "why_it_matters": "5 unique credible information items from 3 independent sources. Coverage is 0.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 0,
-      "latest_event_at": "2026-12-24T16:45:00+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 131,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 3,
-        "unique_story_clusters": 5
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 0.0,
-        "catalyst_strength": 20,
-        "corroboration": 10.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
-        "weighted_source_breadth": 1.2
-      },
-      "discovery_metrics": {
-        "attention_lift": 0.0,
-        "novelty": 19.8,
-        "source_breadth": 3.6,
-        "catalyst_strength": 15.0,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
-        "weighted_source_breadth": 1.2
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Church & Dwight Co., Inc.",
-        "industry": "Consumer products",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "1980-03-17",
-        "weburl": "https://churchdwight.com",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/CHD.png",
-        "market_cap": 26140548813.0,
-        "pe_ttm": 33.7384,
-        "ps_ttm": 4.1854,
-        "pb_annual": 5.031,
-        "revenue_growth_ttm_yoy": 1.7,
-        "eps_growth_ttm_yoy": 2.26,
-        "gross_margin_ttm": 46.09,
-        "net_margin_ttm": 12.41,
-        "current_ratio": 1.0663,
-        "debt_equity": 0.551,
-        "beta": 0.41578424
-      },
-      "profile": {
-        "name": "Church & Dwight Co., Inc.",
-        "description": "Church and Dwight has brought you many products for home goods, personal care, health, and global consumer products all around the world.",
-        "industry": "Consumer products",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "website": "https://churchdwight.com",
-        "products_markets": [],
-        "source": "Company website"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "CHD",
-          "company_name": "CHURCH & DWIGHT CO INC /DE/",
-          "source": "SEC EDGAR",
-          "title": "CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508751 Size: 273 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/313927/000119312526508751/0001193125-26-508751-index.htm",
-          "published_at": "2026-12-23T17:00:08-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "bca57d66bf2a",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
+          "discovery_score": 50.1,
+          "market_attention_score": 30.8,
+          "signal_score": 67.5
+        },
         {
           "date": "2026-12-26",
           "signal_score": 67.5,
-          "discovery_score": 50.9
+          "discovery_score": 50.1
         }
       ]
     },
@@ -695,15 +711,15 @@
       "ticker": "GSHD",
       "company_name": "Goosehead Insurance, Inc.",
       "signal_score": 66.5,
-      "market_attention_score": 29.4,
+      "market_attention_score": 28.9,
       "discovery_score": 45.7,
       "confidence_score": 93.8,
       "primary_catalyst": "Goosehead Insurance, Inc. (0001726978) (Filer)",
       "catalyst_category": "Earnings / guidance",
-      "why_it_matters": "9 unique credible information items from 4 independent sources. Coverage is 0.2× the stored baseline.",
+      "why_it_matters": "9 unique credible information items from 4 independent sources. Coverage is 0.0× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 1,
+      "article_count_24h": 0,
       "latest_event_at": "2026-12-25T01:44:56+00:00",
       "new_to_radar": false,
       "days_on_radar": 127,
@@ -723,8 +739,8 @@
         "corroboration": 15.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.3
       },
       "discovery_metrics": {
@@ -734,8 +750,8 @@
         "catalyst_strength": 10.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.2,
-        "weighted_coverage_24h": 0.1,
+        "coverage_ratio_vs_baseline": 0.0,
+        "weighted_coverage_24h": 0,
         "weighted_source_breadth": 1.3
       },
       "baseline": {
@@ -812,6 +828,12 @@
           "discovery_score": 46.6,
           "market_attention_score": 32.1,
           "signal_score": 67.5
+        },
+        {
+          "date": "2026-12-26",
+          "discovery_score": 45.7,
+          "market_attention_score": 29.4,
+          "signal_score": 66.5
         },
         {
           "date": "2026-12-26",
@@ -941,6 +963,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 49.4,
+          "market_attention_score": 28.3,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 65.5,
           "discovery_score": 49.4
         }
@@ -950,16 +978,16 @@
       "ticker": "RIME",
       "company_name": "Algorhythm Holdings, Inc.",
       "signal_score": 65.5,
-      "market_attention_score": 26.8,
+      "market_attention_score": 27.9,
       "discovery_score": 49.1,
-      "confidence_score": 83.8,
+      "confidence_score": 87.8,
       "primary_catalyst": "Algorhythm Holdings, Inc. (0000923601) (Filer)",
       "catalyst_category": "Major contract",
-      "why_it_matters": "4 unique credible information items from 3 independent sources. Coverage is 0.0× the stored baseline.",
+      "why_it_matters": "5 unique credible information items from 3 independent sources. Coverage is 0.2× the stored baseline.",
       "sentiment_label": "Mixed / neutral",
       "attention_status": "Normal",
-      "article_count_24h": 0,
-      "latest_event_at": "2026-12-24T22:00:24+00:00",
+      "article_count_24h": 1,
+      "latest_event_at": "2026-12-25T22:00:17+00:00",
       "new_to_radar": false,
       "days_on_radar": 130,
       "change": {
@@ -969,7 +997,7 @@
       "evidence": {
         "primary_source_count": 1,
         "independent_sources": 3,
-        "unique_story_clusters": 4
+        "unique_story_clusters": 5
       },
       "metrics": {
         "primary_evidence": 25,
@@ -978,8 +1006,8 @@
         "corroboration": 10.0,
         "source_quality": 7.5,
         "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
         "weighted_source_breadth": 1.2
       },
       "discovery_metrics": {
@@ -989,8 +1017,8 @@
         "catalyst_strength": 13.5,
         "primary_evidence": 10.0,
         "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
         "weighted_source_breadth": 1.2
       },
       "baseline": {
@@ -1076,6 +1104,12 @@
           "date": "2026-12-25",
           "discovery_score": 49.3,
           "market_attention_score": 27.2,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-26",
+          "discovery_score": 49.1,
+          "market_attention_score": 26.8,
           "signal_score": 65.5
         },
         {
@@ -1203,6 +1237,12 @@
           "date": "2026-12-25",
           "discovery_score": 48.9,
           "market_attention_score": 27.6,
+          "signal_score": 65.5
+        },
+        {
+          "date": "2026-12-26",
+          "discovery_score": 48.9,
+          "market_attention_score": 26.8,
           "signal_score": 65.5
         },
         {
@@ -1356,6 +1396,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 45.9,
+          "market_attention_score": 26.3,
+          "signal_score": 61.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 61.5,
           "discovery_score": 45.9
         }
@@ -1477,6 +1523,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 46.1,
+          "market_attention_score": 24.8,
+          "signal_score": 61.5
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 46.1,
           "market_attention_score": 24.8,
           "signal_score": 61.5
@@ -1612,6 +1664,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 45.4,
+          "market_attention_score": 23.6,
+          "signal_score": 60.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 60.5,
           "discovery_score": 45.4
         }
@@ -1730,12 +1788,6 @@
       ],
       "history": [
         {
-          "date": "2026-10-26",
-          "discovery_score": 74.8,
-          "market_attention_score": 31.4,
-          "signal_score": 68.5
-        },
-        {
           "date": "2026-11-07",
           "discovery_score": 62.5,
           "market_attention_score": 30.1,
@@ -1773,6 +1825,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 45.4,
+          "market_attention_score": 24.3,
+          "signal_score": 60.5
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 45.4,
           "market_attention_score": 24.3,
           "signal_score": 60.5
@@ -1912,6 +1970,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 50.2,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 60.0,
           "discovery_score": 50.2
         }
@@ -2033,6 +2097,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 50.3,
           "market_attention_score": 24.8,
           "signal_score": 60.0
@@ -2172,6 +2242,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 50.2,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 60.0,
           "discovery_score": 50.2
         }
@@ -2299,6 +2375,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 60.0,
           "discovery_score": 50.3
         }
@@ -2420,6 +2502,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 50.3,
           "market_attention_score": 24.8,
           "signal_score": 60.0
@@ -2562,6 +2650,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 60.0,
           "discovery_score": 50.3
         }
@@ -2683,6 +2777,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 50.3,
+          "market_attention_score": 24.8,
+          "signal_score": 60.0
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 50.3,
           "market_attention_score": 24.8,
           "signal_score": 60.0
@@ -2812,6 +2912,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 44.9,
+          "market_attention_score": 23.1,
+          "signal_score": 59.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 59.5,
           "discovery_score": 44.9
         }
@@ -2930,6 +3036,12 @@
           "discovery_score": 46.7,
           "market_attention_score": 28.9,
           "signal_score": 66.5
+        },
+        {
+          "date": "2026-12-26",
+          "discovery_score": 44.2,
+          "market_attention_score": 24.8,
+          "signal_score": 58.5
         },
         {
           "date": "2026-12-26",
@@ -3054,6 +3166,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 46.7,
+          "market_attention_score": 24.1,
+          "signal_score": 57.5
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 46.7,
           "market_attention_score": 24.1,
           "signal_score": 57.5
@@ -3226,6 +3344,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 44.5,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 55.5,
           "discovery_score": 44.5
         }
@@ -3333,6 +3457,12 @@
         },
         {
           "date": "2026-12-25",
+          "discovery_score": 45.4,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 45.4,
           "market_attention_score": 22.4,
           "signal_score": 55.5
@@ -3484,6 +3614,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 45.2,
+          "market_attention_score": 22.4,
+          "signal_score": 55.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 55.5,
           "discovery_score": 45.2
         }
@@ -3586,6 +3722,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 43.9,
+          "market_attention_score": 21.4,
+          "signal_score": 53.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 53.5,
           "discovery_score": 43.9
         }
@@ -3685,6 +3827,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 53.0,
           "discovery_score": 45.1
         }
@@ -3772,6 +3920,12 @@
       "history": [
         {
           "date": "2026-12-25",
+          "discovery_score": 45.1,
+          "market_attention_score": 21.2,
+          "signal_score": 53.0
+        },
+        {
+          "date": "2026-12-26",
           "discovery_score": 45.1,
           "market_attention_score": 21.2,
           "signal_score": 53.0
@@ -3915,6 +4069,12 @@
         },
         {
           "date": "2026-12-26",
+          "discovery_score": 42.4,
+          "market_attention_score": 20.4,
+          "signal_score": 51.5
+        },
+        {
+          "date": "2026-12-26",
           "signal_score": 51.5,
           "discovery_score": 42.4
         }
@@ -4043,6 +4203,101 @@
           "market_attention_score": 24.8,
           "signal_score": 61.5
         },
+        {
+          "date": "2026-12-26",
+          "discovery_score": 40.1,
+          "market_attention_score": 19.6,
+          "signal_score": 48.5
+        },
+        {
+          "date": "2026-12-26",
+          "signal_score": 48.5,
+          "discovery_score": 40.1
+        }
+      ]
+    },
+    {
+      "ticker": "SLVM",
+      "company_name": "Sylvamo Corp",
+      "signal_score": 48.5,
+      "market_attention_score": 19.3,
+      "discovery_score": 40.1,
+      "confidence_score": 67.8,
+      "primary_catalyst": "Sylvamo Corp (0001856485) (Filer)",
+      "catalyst_category": "Other material development",
+      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 0.2× the stored baseline.",
+      "sentiment_label": "Mixed / neutral",
+      "attention_status": "Normal",
+      "article_count_24h": 1,
+      "latest_event_at": "2026-12-26T09:05:22+00:00",
+      "new_to_radar": false,
+      "days_on_radar": 116,
+      "change": {
+        "signal_delta": null,
+        "discovery_delta": null
+      },
+      "evidence": {
+        "primary_source_count": 1,
+        "independent_sources": 2,
+        "unique_story_clusters": 2
+      },
+      "metrics": {
+        "primary_evidence": 25,
+        "coverage_acceleration": 0.0,
+        "catalyst_strength": 6,
+        "corroboration": 5.0,
+        "source_quality": 7.5,
+        "sentiment_signal": 5.0,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.1
+      },
+      "discovery_metrics": {
+        "attention_lift": 0.0,
+        "novelty": 19.8,
+        "source_breadth": 3.3,
+        "catalyst_strength": 4.5,
+        "primary_evidence": 10.0,
+        "sentiment": 2.5,
+        "coverage_ratio_vs_baseline": 0.2,
+        "weighted_coverage_24h": 0.1,
+        "weighted_source_breadth": 1.1
+      },
+      "baseline": {
+        "avg_items_24h": 0.07,
+        "days_available": 30,
+        "maturity": "established"
+      },
+      "materiality": {
+        "estimated_event_value": null,
+        "market_cap_ratio": null,
+        "score": 5,
+        "label": "Unquantified",
+        "basis": "",
+        "caution": "No reliably extractable event value found."
+      },
+      "fundamentals": {},
+      "profile": {},
+      "themes": [
+        "Semiconductors"
+      ],
+      "stories": [
+        {
+          "ticker": "SLVM",
+          "company_name": "Sylvamo Corp",
+          "source": "SEC EDGAR",
+          "title": "Sylvamo Corp (0001856485) (Filer)",
+          "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508813 Size: 274 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits",
+          "url": "https://www.sec.gov/Archives/edgar/data/1856485/000119312526508813/0001193125-26-508813-index.htm",
+          "published_at": "2026-12-23T17:15:39-05:00",
+          "sentiment": 0.0,
+          "evidence_type": "SEC filing",
+          "fingerprint": "19fb74148b4c",
+          "display_relevance": 1.0,
+          "display_relevant": true
+        }
+      ],
+      "history": [
         {
           "date": "2026-12-26",
           "signal_score": 48.5,
@@ -4188,125 +4443,14 @@
         },
         {
           "date": "2026-12-26",
-          "signal_score": 48.5,
-          "discovery_score": 40.0
-        }
-      ]
-    },
-    {
-      "ticker": "AM",
-      "company_name": "Antero Midstream Corp",
-      "signal_score": 48.5,
-      "market_attention_score": 18.9,
-      "discovery_score": 40.1,
-      "confidence_score": 67.8,
-      "primary_catalyst": "Antero Midstream Corp (0001623925) (Filer)",
-      "catalyst_category": "Other material development",
-      "why_it_matters": "2 unique credible information items from 2 independent sources. Coverage is 0.0× the stored baseline.",
-      "sentiment_label": "Mixed / neutral",
-      "attention_status": "Normal",
-      "article_count_24h": 0,
-      "latest_event_at": "2026-12-24T02:48:30+00:00",
-      "new_to_radar": false,
-      "days_on_radar": 126,
-      "change": {
-        "signal_delta": null,
-        "discovery_delta": null
-      },
-      "evidence": {
-        "primary_source_count": 1,
-        "independent_sources": 2,
-        "unique_story_clusters": 2
-      },
-      "metrics": {
-        "primary_evidence": 25,
-        "coverage_acceleration": 0.0,
-        "catalyst_strength": 6,
-        "corroboration": 5.0,
-        "source_quality": 7.5,
-        "sentiment_signal": 5.0,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
-        "weighted_source_breadth": 1.1
-      },
-      "discovery_metrics": {
-        "attention_lift": 0.0,
-        "novelty": 19.8,
-        "source_breadth": 3.3,
-        "catalyst_strength": 4.5,
-        "primary_evidence": 10.0,
-        "sentiment": 2.5,
-        "coverage_ratio_vs_baseline": 0.0,
-        "weighted_coverage_24h": 0,
-        "weighted_source_breadth": 1.1
-      },
-      "baseline": {
-        "avg_items_24h": 0.07,
-        "days_available": 30,
-        "maturity": "established"
-      },
-      "materiality": {
-        "estimated_event_value": null,
-        "market_cap_ratio": null,
-        "score": 5,
-        "label": "Unquantified",
-        "basis": "",
-        "caution": "No reliably extractable event value found."
-      },
-      "fundamentals": {
-        "name": "Antero Midstream Corporation",
-        "industry": "Energy",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "ipo_date": "2017-05-04",
-        "weburl": "https://www.anteromidstream.com",
-        "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AM.png",
-        "market_cap": 9849485911.066349,
-        "pe_ttm": 24.5772,
-        "ps_ttm": 7.9652,
-        "pb_annual": 4.2965,
-        "revenue_growth_ttm_yoy": 6.87,
-        "eps_growth_ttm_yoy": -11.4,
-        "gross_margin_ttm": null,
-        "net_margin_ttm": 32.41,
-        "current_ratio": 3.4074,
-        "debt_equity": 1.6341,
-        "beta": 0.70572
-      },
-      "profile": {
-        "name": "Antero Midstream Corp",
-        "description": "Antero Midstream Corp is a publicly traded company operating in the Energy industry with company information identifying US as its home market.",
-        "industry": "Energy",
-        "country": "US",
-        "exchange": "NEW YORK STOCK EXCHANGE, INC.",
-        "website": "https://www.anteromidstream.com",
-        "products_markets": [
-          "Energy"
-        ],
-        "source": "Structured company profile"
-      },
-      "themes": [],
-      "stories": [
-        {
-          "ticker": "AM",
-          "company_name": "Antero Midstream Corp",
-          "source": "SEC EDGAR",
-          "title": "Antero Midstream Corp (0001623925) (Filer)",
-          "summary": "Filed: 2026-12-23 AccNo: 0001104659-26-140667 Size: 190 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-          "url": "https://www.sec.gov/Archives/edgar/data/1623925/000110465926140667/0001104659-26-140667-index.htm",
-          "published_at": "2026-12-23T17:06:39-05:00",
-          "sentiment": 0.0,
-          "evidence_type": "SEC filing",
-          "fingerprint": "9f31f687ef90",
-          "display_relevance": 1.0,
-          "display_relevant": true
-        }
-      ],
-      "history": [
+          "discovery_score": 40.0,
+          "market_attention_score": 19.6,
+          "signal_score": 48.5
+        },
         {
           "date": "2026-12-26",
           "signal_score": 48.5,
-          "discovery_score": 40.1
+          "discovery_score": 40.0
         }
       ]
     }
