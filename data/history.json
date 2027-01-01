@@ -4720,7 +4720,7 @@
       "CETY": 1,
       "CHGA": 1,
       "CIVB": 1,
-      "CRCL": 4,
+      "CRCL": 2,
       "CREX": 1,
       "CRMTQ": 2,
       "DAIO": 1,
@@ -4738,9 +4738,9 @@
       "GLU-PA": 1,
       "GNPX": 1,
       "GNT-PA": 1,
-      "GPRO": 1,
+      "GPRO": 2,
       "GRX": 1,
-      "GTE": 1,
+      "GTE": 2,
       "GUT-PC": 1,
       "HEPA": 1,
       "HLSQ": 1,
@@ -4777,9 +4777,9 @@
       "RMXI": 1,
       "SDHIR": 1,
       "SEGG": 1,
-      "SLXNW": 3,
+      "SLXNW": 1,
       "SMA": 1,
-      "SOR": 1,
+      "SOR": 2,
       "TAOX": 1,
       "TONT-WT": 1,
       "TXNM": 1,
@@ -14784,11 +14784,12 @@
     },
     "2027-01-01": {
       "emerging_signals": [
-        "SLXNW",
-        "CRCL",
         "GPRO",
         "SDHIR",
         "CRMTQ",
+        "SLXNW",
+        "CRCL",
+        "SOR",
         "PULM",
         "ZDPY",
         "JWSMF",
@@ -14800,17 +14801,16 @@
         "NNVC",
         "MBOT",
         "DCOY",
+        "GTE",
         "IHRT",
-        "SEGG",
-        "ABR-PF",
-        "DLPN"
+        "SEGG"
       ],
       "market_leaders": [
-        "CRCL",
         "GPRO",
-        "SLXNW",
+        "CRCL",
         "NNVC",
         "EOLS",
+        "SLXNW",
         "PULM",
         "ZDPY",
         "JWSMF",
@@ -14821,11 +14821,11 @@
         "ASPI",
         "CRMTQ",
         "IHRT",
+        "SOR",
         "PNBK",
         "SEGG",
         "ABR-PF",
-        "MBOT",
-        "DCOY"
+        "MBOT"
       ]
     }
   },
@@ -24592,9 +24592,9 @@
         "signal_score": 54.0
       },
       "CRCL": {
-        "discovery_score": 63.0,
+        "discovery_score": 60.1,
         "market_attention_score": 35.2,
-        "signal_score": 72.5
+        "signal_score": 70.6
       },
       "CRMTQ": {
         "discovery_score": 61.5,
@@ -24627,14 +24627,14 @@
         "signal_score": 65.5
       },
       "GPRO": {
-        "discovery_score": 62.9,
-        "market_attention_score": 33.3,
-        "signal_score": 75.5
+        "discovery_score": 64.6,
+        "market_attention_score": 35.2,
+        "signal_score": 76.6
       },
       "GTE": {
-        "discovery_score": 51.5,
-        "market_attention_score": 21.8,
-        "signal_score": 54.0
+        "discovery_score": 53.5,
+        "market_attention_score": 23.3,
+        "signal_score": 57.6
       },
       "HLSQ": {
         "discovery_score": 48.0,
@@ -24662,9 +24662,9 @@
         "signal_score": 61.0
       },
       "MGRX": {
-        "discovery_score": 48.0,
-        "market_attention_score": 21.8,
-        "signal_score": 51.0
+        "discovery_score": 48.3,
+        "market_attention_score": 22.9,
+        "signal_score": 53.5
       },
       "NNVC": {
         "discovery_score": 56.9,
@@ -24717,14 +24717,14 @@
         "signal_score": 58.0
       },
       "SLXNW": {
-        "discovery_score": 63.5,
-        "market_attention_score": 29.9,
-        "signal_score": 69.6
+        "discovery_score": 60.4,
+        "market_attention_score": 29.1,
+        "signal_score": 67.5
       },
       "SOR": {
-        "discovery_score": 48.3,
-        "market_attention_score": 22.9,
-        "signal_score": 53.5
+        "discovery_score": 58.9,
+        "market_attention_score": 25.9,
+        "signal_score": 62.0
       },
       "VIPZ": {
         "discovery_score": 48.0,
